@@ -1,1 +1,25 @@
 source_term	meaning_or_contrast	chosen_zh	rejected	status	decision_id
+Gebrauchswert	物品能满足人的某种需要的实际用处，或有用物品本身；与价值/交换价值区分	使用价值（行文解释处可直接说“实际用处/有用物品”）	效用价值 / 财货	approved	v22-T01
+Tauschwert	一种商品能按什么比例换另一种商品的表现形式；与背后的“价值”区分	交换价值	价值（混同）	approved	v22-T02
+Wert	商品里凝结的一般人类劳动；与交换价值、价格严格区分	价值	价格（混同）	approved	v22-T03
+Wertsubstanz / Wertgröße	价值的实质（耗费了无差别的人类劳动）与价值的大小（由社会必要劳动时间决定）；优先用动词短语直白表达，不硬堆“价值实体”	价值由什么构成（耗费的人类劳动） / 价值量（价值大小）	句中硬塞“价值实体（……）”	approved	v22-T04
+Waarenkörper / Gut / gespenstige Gegenständlichkeit / Gallerte	避免一切劝退普通读者的编译局硬译词，直接用自然中文讲清“具体物品 vs 撇开外观后只剩耗费的人类劳动”	有用物品（商品本身） / 看不见具体外观、只剩耗费的人类劳动	商品体 / 一件财货 / 幽灵般的客观存在 / 凝成的冻胶	approved	v22-T05
+gesellschaftlich notwendige Arbeitszeit	在现有正常生产条件、社会平均熟练程度和劳动强度下生产某物品所需时间	社会必要劳动时间	平均劳动时间	approved	v22-T06
+relative Wertform / Äquivalentform	等式左边主动拿别人来衡量自己价值的位置 vs 右边充当价值镜子的位置（必须先用麻布和上衣说清各自在干什么，再带出名称）	相对价值形式 / 等价形式	不加实例直接抛术语	approved	v22-T07
+Fetischcharakter der Ware / erscheint als	人与人的劳动交换关系在市场上客观呈现为物与物的交换属性；点明这是市场运行的客观现象，而非某人主观眼花看错	商品的拜物教性质 / 表现为（呈现为、看起来天然具有）	给人一种错觉 / 人们误以为	approved	v22-T08
+Personifikation / Charaktermaske	资本家或地主在经济体系里只是处在特定位置上、替特定阶级关系和利益行事的角色	处在特定的经济位置上、代表特定阶级关系和利益（扮演的经济角色）	经济范畴的人格化 / 经济角色面具	approved	v22-T09
+Arbeitskraft / Arbeit	人的劳动能力（工人卖给资本家的东西）vs 实际干活耗费的劳动（创造价值但本身不是商品；他人引文引号内说“劳动”时如实保留“劳动”）	劳动力 / 劳动	引文内擅改“劳动”为“劳动力”	approved	v22-T10
+Arbeitsprozeß / Wertbildungsprozeß / Verwertungsprozeß	制造有用物品的劳动过程 vs 一般形成价值的过程 vs 让资本生出剩余价值的价值增殖过程	劳动过程 / 价值形成过程 / 价值增殖过程	价值增值（错字）	approved	v22-T11
+konstantes Kapital / variables Kapital	买厂房机器原料、只把原有价值转进产品的不变资本 vs 买劳动力、能在生产中带来剩余价值的可变资本	不变资本 / 可变资本	固定资本/流动资本	approved	v22-T12
+Produktenwert / Wertprodukt	产品总价值（旧转移价值＋新创造价值） vs 工人当期新创造出来的价值	产品总价值 / 新创造的价值	二者混用“产品价值”	approved	v22-T13
+Mehrwert / Mehrprodukt / Mehrarbeit / notwendige Arbeit	剩余价值 / 剩余产品 / 剩余劳动 / 必要劳动（挣回工人自身劳动力价值的那段劳动）	剩余价值 / 剩余产品 / 剩余劳动 / 必要劳动	超额价值	approved	v22-T14
+absoluter / relativer / Extra-Mehrwert	靠延长工时榨取的绝对剩余价值 vs 靠提高生产力缩短必要劳动时间的相对剩余价值 vs 个别企业技术领先多赚的超额剩余价值	绝对剩余价值 / 相对剩余价值 / 超额剩余价值	额外剩余价值	approved	v22-T15
+Manufaktur	机器大工业出现前，把工匠集中到同一手工工场、仍靠手工工具分工合作的生产方式（首现点明无机器，与机器“工厂”区分）	工场手工业（手工工场）	直接简称“工厂”	approved	v22-T16
+Anarchie der Produktion	全社会各家企业盲目竞争、无人统筹的无序状态（与单个工厂内部老板严格专制形成反差）	全社会生产的无政府状态（盲目无序竞争）	生产没计划（漏掉与厂内专制的反差）	approved	v22-T17
+„Abstinenz“	西尼尔把资本家赚取利润美化成克制个人享乐的“节欲”，马克思跨章带引号反讽	“节欲”（“节欲论”）	无引号的正面“节俭/牺牲”	approved	v22-T18
+technische / Wert- / organische Zusammensetzung	生产资料与活劳动的实际技术配比 vs 不变资本与可变资本的金额比例 vs 由技术配比决定的价值比例（有机构成）	技术构成 / 价值构成 / 资本有机构成	把技术构成与价值构成画等号	approved	v22-T19
+Konzentration / Zentralisation	单个资本靠自己积累越滚越大（积聚） vs 直接吞并或合并现成资本（集中）	资本积聚 / 资本集中	二者混译	approved	v22-T20
+industrielle Reservearmee / relative Übervölkerung	资本主义生产自己制造出来的失业半失业大军（流动、潜在、停滞三种形态）	产业后备军 / 相对过剩人口	（避免不加解释直抛“拉撒路阶层”）	approved	v22-T21
+ursprüngliche Akkumulation / individuelles Eigentum	所谓原始积累 / 在协作和共同占有生产资料基础上重新建立个人所有制（不是恢复私有制）	所谓原始积累 / 重新建立个人所有制	恢复原来的私有制	approved	v22-T22
+Pfd. St. / sh. / d. / Quarter / Bushel / Ctr.	英国旧钱币与重量容量：真实算账首次出现时用极简短句交代换算（1英镑=20先令=240便士；1夸特=8蒲式耳；1英担=112磅≈51公斤）；假设性布匹例子直接用“码”不加考据注	英镑 / 先令 / 便士 / 夸特 / 蒲式耳 / 英担 / 码	厄尔布 / 公担 / 假设例子硬上“埃尔”考据注	approved	v22-U01
+Proudhon / Ricardo / Roscher / J. St. Mill / Arkwright / Cherbuliez / Verri / Galiani / Quesnay / Sismondi / Petty / Senior / Ure / Bentham / Wakefield	全书统一常见人名译法	蒲鲁东 / 李嘉图 / 罗雪尔 / 约翰·斯图亚特·穆勒 / 阿克莱特 / 舍尔比利埃 / 维里 / 加利安尼 / 魁奈 / 西斯蒙第 / 配第 / 西尼尔 / 尤尔 / 边沁 / 韦克菲尔德	普鲁东 / 里嘉多 / 罗舍 / 密尔 / 谢尔比利埃 / 加利亚尼	approved	v22-P01

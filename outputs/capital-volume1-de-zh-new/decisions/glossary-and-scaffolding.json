@@ -1,0 +1,52 @@
+{
+  "standard_version": "reader-edition-v22",
+  "edition_lineage": "carbon-retranslation-v22",
+  "translator_label": "本轮重译",
+  "forbidden_substrings": [
+    {"pattern": "普鲁东", "reason": "统一译为“蒲鲁东”（Proudhon）"},
+    {"pattern": "里嘉多", "reason": "统一译为“李嘉图”（Ricardo）"},
+    {"pattern": "罗舍", "reason": "统一译为“罗雪尔”（Roscher）", "allow_context": []},
+    {"pattern": "斯图亚特·密尔", "reason": "统一译为“斯图亚特·穆勒”（J. S. Mill）"},
+    {"pattern": "谢尔比利埃", "reason": "统一译为“舍尔比利埃”（Cherbuliez）"},
+    {"pattern": "加利亚尼", "reason": "统一译为“加利安尼”（Galiani）"},
+    {"pattern": "厄尔布", "reason": "排印衍字错误，Elle 统一译为“埃尔”（首现可注长度）"},
+    {"pattern": "自身增值", "reason": "Verwertung 统一使用“增殖”（自身增殖/价值增殖/资本增殖），不用“增值”"},
+    {"pattern": "价值增值", "reason": "统一使用“价值增殖”，不用“价值增值”"},
+    {"pattern": "资本增值", "reason": "统一使用“资本增殖”，不用“资本增值”"},
+    {"pattern": "见第281页", "reason": "不得保留德文第四版纸书裸页码，须转换为中文读者版对应章节（如第十章）"},
+    {"pattern": "第281页讨论", "reason": "不得保留德文第四版纸书裸页码，须转换为中文读者版对应章节（如第十章）"},
+    {"pattern": "见第405页", "reason": "不得保留德文第四版纸书裸页码，须转换为中文读者版对应章节（如本章第二节注109a）"},
+    {"pattern": "见第295页", "reason": "不得保留德文第四版纸书裸页码，须转换为中文读者版对应章节（如第八章第六节）"},
+    {"pattern": "前面第460页", "reason": "不得保留德文第四版纸书裸页码，须转换为中文读者版对应章节（如第十三章第八、九节）"}
+  ],
+  "unit_source_patches": {
+    "fm02": {
+      "note": "MEGA II/10 序跋按印刷页重新编号，第12页与第14页各有一个注 1)。中文 Markdown 内必须连续编号为 [^1]（参见我的《政治经济学批判》第39页）和 [^2]（德国庸俗经济学中那些满嘴胡话的人……），严禁重复使用两个 [^1]！"
+    },
+    "ch01-s04": {
+      "note": "MEGA II/10 第82页跨章切分导致 ch01s04/source/de-1890.txt 末尾正文保留了道格培里引文后的注号 36)，但注36的德文原文落在了 ch02/source/de-1890.txt 的 [note-001]。重译 ch01-s04 时必须完整补回注 [^36]！",
+      "extra_german_footnotes": [
+        "36) Der Verfasser der „Observations“ und S. Bailey beschuldigen Ricardo, er habe den Tauschwerth aus einem nur Relativen in etwas Absolutes verwandelt. Umgekehrt. Er hat die Scheinrelativität, die diese Dinge, Diamant und Perlen z. B., als Tauschwerthe besitzen, auf das hinter dem Schein verborgene wahre Verhältniß reducirt, auf ihre Relativität als bloße Ausdrücke menschlicher Arbeit. Wenn die Ricardianer dem Bailey grob, aber nicht schlagend antworten, so nur, weil sie bei Ricardo selbst keinen Aufschluß über den inneren Zusammenhang zwischen Werth und Werthform oder Tauschwerth fanden."
+      ]
+    },
+    "ch02-s01": {
+      "note": "ch02/source/de-1890.txt 底部的 [note-001] 36) 属于第一章第四节末尾，第二章正文实际从注 37) 开始（至 49) 共 13 条脚注）。"
+    },
+    "ch07-s01": {
+      "note": "1890年德文第四版雅各布小麦表第二行 Dünger (Weizen) 系排字工受上一行 Samen (Weizen) 影响产生的重文误植（1867第一版、法文版 Engrais、英文版 Manure 及下文 für Samen und Dünger 均无 Weizen），中文表应译为“肥料”而不可机械译作“肥料（小麦）”。"
+    },
+    "ch15-s01": {
+      "note": "保留 D0016/2026-07-30 算术校勘：固定6先令总额下劳动力价格降至3先令8便士、3先令6便士、3先令2便士时，依马克思亲订法文版互补关系，剩余价值校正为2先令4便士、2先令6便士、2先令10便士（并随文提示1先令=12便士）。注 9b) 中的 S. 281 须转换为“第十章讨论过的情况”，并补齐“——恩格斯”署名。"
+    },
+    "ch22-s04": {
+      "note": "德文版 p0004 中的 (S. Kap. XV, 8, c.) 系沿用法文版章次留下的未改笔误，对应本德译本的“第十三章第八节（现代家庭劳动）”，不可误写为第十五章。"
+    },
+    "ch23-s05": {
+      "note": "ch23s05/source/de-1890.txt 受 MEGAdigital XML target=XXX 影响，将爱尔兰部分的注 186b) 和 186c) 误抽成了第18章的 64a)。重译本节时严禁输出 [^64a]，必须按权威 MEGA II/10 XML 还原 [^186b] 与 [^186c]！同时注 [^100] 只有最后一句“这是紧接着爆发的危机的前奏”是恩格斯第四版补注，须用括号与马克思1867年3月原注分开。",
+      "extra_german_footnotes": [
+        "186b) [附于 p0110 末句 daß das absolute Bevölkerungsniveau von Jahr zu Jahr sinkt 之后] Für die Zeit von 1851 bis 1874 beläuft sich die Gesammtzahl der Auswanderer auf 2 325 922.",
+        "186c) [附于 p0111 耕种不超过100英亩的中小租地农场主仍约占总数五分之四之后] Note z. 2. Ausg. Nach einer Tabelle in Murphy’s: „Ireland, Industrial, Political, and Social, 1870“, bilden 94,6 % des Bodens Pachten bis zu 100 acres, und 5,4 % Pachten über 100 acres."
+      ]
+    }
+  }
+}

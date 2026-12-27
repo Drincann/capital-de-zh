@@ -1,0 +1,71 @@
+{
+  "version_id": "ch01-s01-v12",
+  "unit_id": "ch01-s01",
+  "edition_lineage": "carbon-retranslation-v22",
+  "standard_version": "reader-edition-v22",
+  "translator_label": "本轮重译",
+  "compared_against": "ch01-s01-v10",
+  "created_at": "2026-12-25T16:42:46.474697+00:00",
+  "overview": "本节重译彻底清除残留的外语从句腔、公文套话与陌生典故隔阂，并修正四处核心问题：复原从撇开使用价值推导出抽象人类劳动的因果锁链；纠正将“共通的社会实质”误作“共同社会劳动”的概念混淆；恢复巴西钻石矿例证的原书归纳语序并顺通全部12条脚注；在首次出现“码、夸特、英担、蒲式耳”及“什一税”处补齐直观说明。",
+  "highlights": [
+    "彻底口语化顺通全文与12条脚注，消除长定语、被动腔和术语绕口令",
+    "复原从撇开使用价值到抽象人类劳动的因果链，纠正“共同社会劳动”概念混淆",
+    "为码、夸特、英担、蒲式耳、多边形、什一税及历史人物补齐零背景直观提示"
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "category": "概念复原",
+      "title": "厘清需求来源“不影响它成为商品”并恢复生活资料与生产资料界定",
+      "anchor_text": "既可以作为生活资料直接供人享用，也可以作为生产资料间接派上用场。",
+      "old_text": "这里暂时不问这种需要来自生理欲望还是想象，也不问商品是直接供人生活享用，还是用来生产别的东西。",
+      "source_ref": "MEGA II/10 p.37–38 / ändert nichts an der Sache ... als Lebensmittel ... als Produktionsmittel",
+      "why": "旧译将 ändert nichts an der Sache 误译为“这里暂时不问”，给人造成后文还会追问欲望来源的错觉；同时用“生理欲望”取代了同注2巴尔本引文（身体的饥饿、心灵的胃口）呼应的“填饱肚子与想象”，并删去了全书首次成对出场的核心范畴“生活资料”与“生产资料”。新译用地道现代中文予以复原并就地界定。"
+    },
+    {
+      "id": "n2",
+      "category": "算账与单位",
+      "title": "补齐“夸特、英担、蒲式耳”直观公制换算并顺通交换价值表现形式推导",
+      "anchor_text": "但既然这些不同数量的鞋油（x）、丝绸（y）、黄金（z）都是1夸特小麦的交换价值",
+      "old_text": "比如，一夸特小麦可以换若干鞋油、若干丝绸或若干黄金……一夸特小麦 = 若干英担铁。",
+      "source_ref": "MEGA II/10 p.39 / ein Quarter Weizen ... x Stiefelwichse, y Seide, z Gold / 1 Quarter Weizen = a Ctr. Eisen",
+      "why": "旧译在英国旧制度量衡“夸特、英担、蒲式耳”全书首次出场时未给任何量级说明，且将定量符号 x、y、z、a 泛化为“若干”。新译在不打断主谓语的句末位置给出直观公制换算（约290升、约51公斤、约145升），自然带出定量符号，并把“既然同一种东西能表现为多种交换比例，交换价值就只是表现形式”的推理桥梁补足点透。"
+    },
+    {
+      "id": "n3",
+      "category": "逻辑搭桥",
+      "title": "修复从撇开使用价值推导出抽象人类劳动的因果桥段",
+      "anchor_text": "产品本身那些具体有用的性质一消失，造出它的劳动也就不再分具体门类；",
+      "old_text": "它们只剩下一个共同点：都是劳动产品。与此同时，我们也不再区分木工、建筑、纺纱等具体劳动。",
+      "source_ref": "MEGA II/10 p.40 / Jedoch ist uns auch das Arbeitsprodukt bereits in der Hand verwandelt ... Mit dem nützlichen Charakter der Arbeitsprodukte verschwindet...",
+      "why": "旧译删去了“就连劳动产品本身也在我们手里变了样”的关键过渡，并用并列连词“与此同时”硬接“撇开使用价值”与“不再区分具体劳动”，把严密的因果必然压扁成两条平行假设。新译完整复原因果推导链，并在“抽象人类劳动”首次出场时顺手点破“撇开了具体干活方式”的直观含义。"
+    },
+    {
+      "id": "n4",
+      "category": "概念复原",
+      "title": "纠正“共同社会劳动”的概念混淆，用大白话讲清价值的社会实质",
+      "anchor_text": "这种人类劳动是所有商品共通的社会实质。这些物品凝结着这种人类劳动，就具有了价值，也就是商品价值。",
+      "old_text": "各种商品都是这种共同社会劳动的凝结。这就是它们的价值，也就是商品价值。",
+      "source_ref": "MEGA II/10 p.40 / dieselbe gespenstige Gegenständlichkeit ... Als Krystalle dieser ihnen gemeinschaftlichen gesellschaftlichen Substanz sind sie Werthe",
+      "why": "旧译将 gemeinschaftlichen gesellschaftlichen Substanz（共通的社会实质/内容）误译为“共同社会劳动”，混淆了商品价值的社会实质（无差别人类劳动）与直接的共同社会劳动（商品生产恰恰是彼此独立的私人劳动）。新译既纠正了这一概念偏差，又彻底摒弃“幽灵般的客观存在”“冻胶”等劝退普通读者的硬译词。"
+    },
+    {
+      "id": "n5",
+      "category": "底本校勘",
+      "title": "还原巴西钻石矿例证的原书语序，理顺采矿劳动总价值与市面卖价的反差",
+      "anchor_text": "但这八十年采出的钻石总卖价，反倒还赶不上甘蔗园或咖啡园一年半产出的总卖价。",
+      "old_text": "另外，这些劳动所形成的价值，未必会在实际售价中完全表现出来。雅各布就曾怀疑……只是没有在售价中充分体现出来。",
+      "source_ref": "MEGA II/10 p.42 / Jacob bezweifelt ... Nach Eschwege hatte 1823 ... Mit reichhaltigeren Gruben ... Allgemein:",
+      "why": "旧译擅自调换雅各布与埃施韦格例证的位置并添写两句原文所无的议论，切断了后文向一般规律的归纳过渡。新译严格恢复德文第四版与法文版原序，为雅各布、埃施韦格补上极简身份说明，并将西式后置让步从句顺回句首，让“八十年采钻耗费劳动和价值远大于甘蔗园一年半，总卖价却反而更低”的反差一目了然。"
+    },
+    {
+      "id": "n6",
+      "category": "底本校勘",
+      "title": "消除中世纪“什一税”与三重否定阅读障碍，全面顺通12条脚注",
+      "anchor_text": "如果它毫无用处，耗费在里面的劳动也同样白费，根本不算作劳动",
+      "old_text": "因为没有用，生产它所耗费的劳动也就没有用，不能算作形成价值的劳动，因此不会形成价值。",
+      "source_ref": "MEGA II/10 p.38–43 / Zehntkorn ... zählt nicht als Arbeit und bildet daher keinen Werth; Notes 2–11a",
+      "why": "新译在正文随手点明中世纪教会“什一税”含义，将绕口的三重否定与同义反复改写为干脆利落的“一件东西要是没有用，就绝不可能有价值……耗费在里面的劳动也同样白费，根本不算作劳动”；同时全面顺通全部脚注，点明“买者自负”法律假定、Worth/Value 英语语感差异及注8巴尔本原文用“价值”指代交换价值等细节。"
+    }
+  ]
+}

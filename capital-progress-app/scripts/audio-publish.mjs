@@ -63,7 +63,7 @@ export function resolveAudioPublishProxy(
   config = {},
   environment = process.env,
 ) {
-  if (config.proxy) {
+  if (config?.proxy) {
     return { kind: "explicit", proxy: config.proxy };
   }
   const allProxy = environment.all_proxy || environment.ALL_PROXY || "";
@@ -97,7 +97,7 @@ export function createAudioPublishFetch(config, environment = process.env) {
     if (waitMs) {
       await new Promise((resolve) => setTimeout(resolve, waitMs));
     }
-    nextRequestAt = Date.now() + (config.minRequestIntervalMs || 0);
+    nextRequestAt = Date.now() + (config?.minRequestIntervalMs || 0);
     return undiciFetch(input, { ...init, dispatcher });
   };
   request.close = () => dispatcher.close();

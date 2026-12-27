@@ -1,786 +1,605 @@
 {
   "unitId": "ch07-s01",
   "chapterId": "ch07",
-  "versionId": "ch07-s01-v2",
-  "translationSha256": "d3e97e2eb94967027d6ffc37275aeef0d3ae0c4b374732d7c54210a4a3df613a",
+  "versionId": "ch07-s01-v3",
+  "translationSha256": "11b781e43065e00e2f951743e6261b64ccd428b8e2fa6716fa7ee9a679b5b5a8",
   "title": "劳动力的剥削程度",
-  "html": "<p>预付资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 在生产过程中产生了剩余价值。也就是说，这笔资本实现了增殖。最直接的表现，就是产品的价值超过了生产它所消耗的各种要素的价值总和。</p>\n<p>资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 分成两部分：购买生产资料的钱是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span>，购买劳动力的钱是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。前者是不变资本，后者是可变资本。因此，生产开始时，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C=c+v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。比如，预付资本为 500 英镑，其中 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>410</mn></mrow><annotation encoding=\"application/x-tex\">c=410</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">410</span></span></span></span> 英镑，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mn>90</mn></mrow><annotation encoding=\"application/x-tex\">v=90</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span></span></span></span> 英镑。生产结束后，得到的商品价值为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">c+v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>，其中 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span> 是剩余价值。假设 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>=</mo><mn>90</mn></mrow><annotation encoding=\"application/x-tex\">m=90</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span></span></span></span> 英镑，那么商品价值就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>410</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>590</mn></mrow><annotation encoding=\"application/x-tex\">410+90+90=590</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">410</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">590</span></span></span></span> 英镑。原来的资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 从 500 英镑变成了 590 英镑的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup></mrow><annotation encoding=\"application/x-tex\">C&#x27;</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span>，二者相差的 90 英镑正是剩余价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。生产要素的价值本来就等于预付资本的价值，所以说“产品价值超过生产要素价值的部分”等于“预付资本的增殖额”，也就等于“生产出来的剩余价值”，其实只是用三种说法表达同一件事。</p>\n<p>不过，这个看似简单的等式还需要一项限定。拿来同产品价值比较的，只能是生产产品时实际消耗掉的生产要素的价值。我们已经知道，生产工具只把自身价值的一部分转移到产品中，其余价值仍保留在原来的实物上。没有转移的部分并不参与这次产品的价值形成，所以计算时可以先不管它。即使把它算进去，结果也不会改变。假设 410 英镑的不变资本包括 312 英镑的原料、44 英镑的辅助材料和 54 英镑的机器损耗，而实际使用的机器总值 1054 英镑。计算生产这个产品所预付的价值时，只计机器在生产中损失并转移给产品的 54 英镑。如果把仍以蒸汽机等原有形态存在的另外 1000 英镑也算进去，就必须同时把它加到预付价值和产品价值两边，二者会分别变成 1500 英镑和 1590 英镑。差额仍是 90 英镑，剩余价值没有变化。<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup> 因此，除非上下文另有说明，本书所说为价值生产而预付的不变资本，只包括生产过程中实际消耗掉的生产资料价值。</p>\n<p>有了这项限定，我们再看公式。生产开始时 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C=c+v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，结束时 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">C&#x27;=c+v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>，资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 因而变成了 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup></mrow><annotation encoding=\"application/x-tex\">C&#x27;</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span>。不变资本的价值只是重新出现在产品中，并不是这次生产新创造的。因此，这次生产实际创造的新价值，不是产品的全部价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">c+v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>，而只是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。在上面的例子中，新创造的价值不是 590 英镑，而是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>180</mn></mrow><annotation encoding=\"application/x-tex\">90+90=180</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">180</span></span></span></span> 英镑。假如有一种生产只使用天然存在的材料和劳动力，不使用任何已经生产出来的原料、辅助材料或工具，那么 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">c=0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">0</span></span></span></span>，也就没有不变资本的价值需要转移到产品中。产品价值中原来的 410 英镑会消失，但新创造的 180 英镑仍然不变，其中照样包括 90 英镑剩余价值。此时 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mn>0</mn><mo>+</mo><mi>v</mi><mo>=</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C=0+v=v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">0</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，增殖后的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">C&#x27;=v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>，二者之差仍是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。反过来，如果 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">m=0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">0</span></span></span></span>，也就是劳动力只生产出同自身价值相等的新价值，那么 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C=c+v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，产品价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">C&#x27;=c+v+0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">0</span></span></span></span>，所以 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C&#x27;=C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span>。预付资本并没有增殖。</p>\n<p>我们已经知道，剩余价值完全来自转化为劳动力的那部分资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 发生了变化。因此，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span> 也可以写成 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi mathvariant=\"normal\">Δ</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v+\\Delta v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord\">Δ</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，即原来的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 加上它的增量。但总资本也会随着 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 的增加而从 500 英镑变成 590 英镑，这会遮住真正发生变化的是哪一部分，也会遮住它按什么比例变化。要把这个过程单独看清，就必须暂时撇开产品价值中只是重新出现的不变资本，把 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span> 当作 0。这里采用的只是一个普通的数学方法：当一个变量同一个常量只靠加减法相连时，可以先把常量去掉，单独考察变量的变化。</p>\n<p>可变资本最初以一笔固定金额出现，这还会造成另一个疑问。在上面的例子中，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mn>410</mn></mrow><annotation encoding=\"application/x-tex\">C&#x27;=410</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">410</span></span></span></span> 英镑不变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mn>90</mn></mrow><annotation encoding=\"application/x-tex\">+90</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">+</span><span class=\"mord\">90</span></span></span></span> 英镑可变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mn>90</mn></mrow><annotation encoding=\"application/x-tex\">+90</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">+</span><span class=\"mord\">90</span></span></span></span> 英镑剩余价值。可是，90 英镑明明是一个已经确定的数，为什么还叫“可变”呢？因为“90 英镑可变资本”并不是说这笔钱的数额本身忽大忽小，而是用它代表这部分价值在生产中经历的变化。资本家购买劳动力时预付的 90 英镑，是一定量已经凝结在商品中的劳动，数额是固定的，买来的劳动力也具有确定的价值。但生产一开始，实际发挥作用的劳动力取代了预付的 90 英镑，活劳动取代了死劳动，不断进行的活动取代了静止的数额。结果，活劳动不但再生产出 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，还给它增加了一个 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。从资本主义生产的角度看，整个过程仿佛是那笔转化为劳动力的价值自己动了起来，过程和结果也都记在这笔价值名下。因此，“90 英镑可变资本”或“自行增殖的价值”听起来虽然矛盾，表达的却正是资本主义生产本身包含的矛盾。</p>\n<p>起初，把不变资本当作 0 似乎很奇怪，但日常计算经常这样做。比如，要计算英国从棉纺工业中得到的收益，首先就要扣除向美国、印度、埃及等地支付的棉花价款。也就是说，只是重新出现在产品价值中的那部分资本价值，会先从计算中排除。</p>\n<p>剩余价值同预付总资本的比例当然也很重要，我们将在第三卷详细讨论。不过，现在要考察的是剩余价值怎样产生，所以要单独看它同可变资本的关系。资本家要让购买劳动力的那部分资本增殖，确实还必须把另一部分资本转化为生产资料。可变资本要发挥作用，就必须按照劳动过程的技术要求，配备相应数量的不变资本。但化学反应需要曲颈瓶和其他容器，并不妨碍我们在分析反应本身时暂时不谈容器。同样，只考察价值怎样创造和增加时，生产资料只是活劳动形成新价值时必须作用于其上的物质。它是棉花还是铁并不重要，本身价值多少也不重要。只要数量足够，能够承载生产中付出的劳动，它的价值上涨、下跌，甚至像土地和海洋一样本身没有价值，都不会改变价值的创造和增加。<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup></p>\n<p>因此，我们先把不变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span> 当作 0。这样，预付资本从 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">c+v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 简化为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，产品价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">c+v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span> 也简化为新创造的价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">v+m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。假设整个生产过程中新创造的价值是 180 英镑，减去 90 英镑可变资本，就得到 90 英镑剩余价值。这个 90 英镑表示剩余价值的绝对数量。至于可变资本按多大比例实现了增殖，则要用剩余价值除以可变资本，即 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">m/v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。在这个例子中，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mi mathvariant=\"normal\">/</mi><mn>90</mn><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">90/90=100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">90/90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span>。可变资本增殖的这个比例，也就是剩余价值的相对大小，我称为“剩余价值率”。<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup></p>\n<p>我们已经看到，在一部分劳动时间里，工人创造的价值只相当于自己劳动力的价值，也就是维持生活所需物品的价值。社会分工之下，他不会直接生产自己的生活资料，而是生产纱之类的特定商品。商品中包含的一部分价值，等于他的生活资料价值，也等于购买这些生活资料所需的钱。每天要用多少时间创造这部分价值，取决于日常生活资料的平均价值，也就是生产它们平均需要多少劳动时间。假如这些生活资料平均包含 6 小时劳动，工人每天就必须劳动 6 小时，才能创造出同等价值。即使他不为资本家工作，而是独立为自己劳动，在其他条件不变时，也仍要用每天相同的时间来取得维持和延续自身生活所需的资料。工人在这段时间里创造的价值，假设为 3 先令，只是补回资本家购买劳动力时已经支付的价值，<sup class=\"footnote-ref\"><a href=\"#fn4\" id=\"fnref4\">[4]</a></sup> 也就是补回预付的可变资本。因此，这部分价值的生产表现为原有价值的再生产。我把完成这种再生产所用的劳动时间称为“必要劳动时间”，把这段时间付出的劳动称为“必要劳动”。<sup class=\"footnote-ref\"><a href=\"#fn5\" id=\"fnref5\">[5]</a></sup> 对工人来说，这种劳动是必要的，因为无论劳动采取什么社会形式，他都必须维持自己的生活。对资本及其支配的世界来说，这种劳动同样必要，因为工人的持续存在是它们存在的基础。</p>\n<p>工人完成必要劳动以后，劳动过程还会继续。这段时间同样耗费他的劳动力，却不再为他形成任何价值，而是形成剩余价值。在资本家眼里，这份剩余价值仿佛无中生有，带着十足的诱惑向他招手。我把这部分工作时间称为“剩余劳动时间”，把其中付出的劳动称为“剩余劳动”。要理解一般的价值，关键是把它看成凝结在商品中的劳动时间，也就是已经化为物的劳动。要理解剩余价值，关键同样是把它看成凝结起来的剩余劳动时间，也就是已经化为物的剩余劳动。不同经济社会之间的区别，就在于它们以什么方式从直接生产者那里榨取剩余劳动。例如，奴隶社会和雇佣劳动社会的区别，就在这里。<sup class=\"footnote-ref\"><a href=\"#fn6\" id=\"fnref6\">[6]</a></sup></p>\n<p>可变资本的价值等于它所购买的劳动力价值，而劳动力价值决定工作日中的必要劳动时间。剩余价值则由工作日中超出必要劳动的部分决定。因此，剩余价值同可变资本的比例，等于剩余劳动同必要劳动的比例：</p>\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mfrac><mi>m</mi><mi>v</mi></mfrac><mo>=</mo><mfrac><mtext>剩余劳动</mtext><mtext>必要劳动</mtext></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{m}{v}=\\frac{\\text{剩余劳动}}{\\text{必要劳动}}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.7936em;vertical-align:-0.686em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.1076em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.686em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:2.0463em;vertical-align:-0.686em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord cjk_fallback\">必要劳动</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord cjk_fallback\">剩余劳动</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.686em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span>\n<p>这两个比率表达的是同一种关系。左边用已经凝结为价值的劳动来表示，右边用正在进行的劳动来表示。</p>\n<p>所以，剩余价值率准确表示了资本对劳动力的剥削程度，也就是资本家对工人的剥削程度。<sup class=\"footnote-ref\"><a href=\"#fn7\" id=\"fnref7\">[7]</a></sup></p>\n<p>按照前面的例子，产品价值是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>410</mn><mi>c</mi><mo>+</mo><mn>90</mn><mi>v</mi><mo>+</mo><mn>90</mn><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">410c+90v+90m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">410</span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">90</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mord mathnormal\">m</span></span></span></span> 英镑，预付资本是 500 英镑。如果按通常的算法，用 90 英镑剩余价值除以 500 英镑总资本，得到的“剩余价值率”只有 18%。这种算法其实把剩余价值率同利润率混在了一起；18% 这个低数字，或许会让凯里等鼓吹社会利益和谐的人深受感动。真正的剩余价值率不是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">m/C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span>，也不是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mo stretchy=\"false\">(</mo><mi>c</mi><mo>+</mo><mi>v</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">m/(c+v)</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mclose\">)</span></span></span></span>，而是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">m/v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。因此，这里的计算不是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mi mathvariant=\"normal\">/</mi><mn>500</mn></mrow><annotation encoding=\"application/x-tex\">90/500</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">90/500</span></span></span></span>，而是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mi mathvariant=\"normal\">/</mi><mn>90</mn><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">90/90=100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">90/90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span>，是表面剥削程度的五倍多。我们虽然还不知道工作日究竟有多长，生产过程按天还是按周计算，也不知道 90 英镑可变资本同时雇用了多少工人，但剩余价值率可以换算成“剩余劳动/必要劳动”，所以仍能准确显示工作日两部分的比例。比率为 100%，说明二者时间相等：工人半天为自己劳动，另外半天为资本家劳动。</p>\n<p>计算剩余价值率的方法可以概括如下。先从产品总价值中扣除只是重新出现的不变资本价值，剩下的就是商品生产过程中真正新创造的价值。已知剩余价值时，从这笔新价值中减去剩余价值，就得到可变资本。反过来，已知可变资本时，把它从新价值中减去，就得到剩余价值。二者都知道以后，最后一步就是用剩余价值除以可变资本，计算 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">m/v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。</p>\n<p>这种方法虽然简单，它背后的看问题方式却可能让读者感到陌生。下面用几个例子把这种看法练熟。</p>\n<p>先看一家拥有一万枚走锭纺纱机锭子的工厂。它用美国棉花纺 32 支纱，每枚锭子每周生产一磅纱。加工损耗为 6%，所以每周投入 10,600 磅棉花，产出 10,000 磅纱和 600 磅废料。1871 年 4 月，棉花每磅 7¾ 便士，10,600 磅共约 342 英镑。一万枚锭子连同粗纺设备和蒸汽机，每枚价值 1 英镑，总值一万英镑。每年损耗 10%，即 1000 英镑，折合每周 20 英镑。厂房年租金 300 英镑，折合每周 6 英镑。煤炭按每指示马力每小时 4 磅、100 马力、每周 60 小时计算，连同厂房取暖共需 11 吨。每吨 8 先令 6 便士，每周约花 4½ 英镑。煤气每周 1 英镑，机油 4½ 英镑，因此各种辅助材料每周合计 10 英镑。每周转移到产品中的不变资本价值总计 378 英镑。工资每周 52 英镑。纱每磅售价 12¼ 便士，10,000 磅共值 510 英镑，所以剩余价值为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>510</mn><mo>−</mo><mn>430</mn><mo>=</mo><mn>80</mn></mrow><annotation encoding=\"application/x-tex\">510-430=80</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">510</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">430</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">80</span></span></span></span> 英镑。计算新创造的价值时，把没有参与本周价值创造的 378 英镑不变资本当作 0，剩下 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>132</mn><mo>=</mo><mn>52</mn><mi>v</mi><mo>+</mo><mn>80</mn><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">132=52v+80m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">132</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">52</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">80</span><span class=\"mord mathnormal\">m</span></span></span></span> 英镑。因此，剩余价值率为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>80</mn><mi mathvariant=\"normal\">/</mi><mn>52</mn><mo>=</mo><mn>153</mn><mfrac><mn>11</mn><mn>13</mn></mfrac><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">80/52=153\\frac{11}{13}\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">80/52</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">153</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">13</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">11</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mord\">%</span></span></span></span>。如果平均工作日为 10 小时，必要劳动时间就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mfrac><mn>31</mn><mn>33</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">3\\frac{31}{33}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">3</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">33</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">31</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 小时，剩余劳动时间就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>6</mn><mfrac><mn>2</mn><mn>33</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">6\\frac{2}{33}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">6</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">33</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 小时。<sup class=\"footnote-ref\"><a href=\"#fn8\" id=\"fnref8\">[8]</a></sup></p>\n<p>雅各布对 1815 年英国农业作过一项估算。他假定小麦每夸特售价 80 先令，每英亩平均收获 22 蒲式耳，因此每英亩收入 11 英镑。下面这份账目预先把几个项目互相抵消过，算得很粗糙，但足够说明这里的方法。</p>\n<p>每英亩的价值生产如下：</p>\n<table>\n<thead>\n<tr>\n<th>生产支出</th>\n<th style=\"text-align:right\">金额</th>\n<th>剩余价值的分配项目</th>\n<th style=\"text-align:right\">金额</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>种子（小麦）</td>\n<td style=\"text-align:right\">1 英镑 9 先令</td>\n<td>什一税、地方税和其他税款</td>\n<td style=\"text-align:right\">1 英镑 1 先令</td>\n</tr>\n<tr>\n<td>肥料（小麦）</td>\n<td style=\"text-align:right\">2 英镑 10 先令</td>\n<td>地租</td>\n<td style=\"text-align:right\">1 英镑 8 先令</td>\n</tr>\n<tr>\n<td>工资</td>\n<td style=\"text-align:right\">3 英镑 10 先令</td>\n<td>农场承租人的利润和利息</td>\n<td style=\"text-align:right\">1 英镑 2 先令</td>\n</tr>\n<tr>\n<td>合计</td>\n<td style=\"text-align:right\">7 英镑 9 先令</td>\n<td>合计</td>\n<td style=\"text-align:right\">3 英镑 11 先令</td>\n</tr>\n</tbody>\n</table>\n<p>这里仍然假定产品价格等于产品价值。剩余价值被分列为利润、利息、什一税等项目，但这些名称同当前计算无关。把它们加在一起，剩余价值共 3 英镑 11 先令。种子和肥料共 3 英镑 19 先令，属于不变资本，计算时把它当作 0。剩下的预付可变资本是 3 英镑 10 先令，而生产过程中形成的新价值是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">3</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">3</span></span></span></span> 英镑 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>10</mn></mrow><annotation encoding=\"application/x-tex\">10</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">10</span></span></span></span> 先令 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">+3</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">+</span><span class=\"mord\">3</span></span></span></span> 英镑 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>11</mn></mrow><annotation encoding=\"application/x-tex\">11</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">11</span></span></span></span> 先令。因此：</p>\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mfrac><mi>m</mi><mi>v</mi></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mtext>英镑 </mtext><mn>11</mn><mtext>先令</mtext></mrow><mrow><mn>3</mn><mtext>英镑 </mtext><mn>10</mn><mtext>先令</mtext></mrow></mfrac><mo>&gt;</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">\\frac{m}{v}=\\frac{3\\text{英镑 }11\\text{先令}}{3\\text{英镑 }10\\text{先令}}&gt;100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.7936em;vertical-align:-0.686em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.1076em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.686em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:2.0463em;vertical-align:-0.686em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">3</span><span class=\"mord text\"><span class=\"mord cjk_fallback\">英镑</span><span class=\"mord\"> </span></span><span class=\"mord\">10</span><span class=\"mord text\"><span class=\"mord cjk_fallback\">先令</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">3</span><span class=\"mord text\"><span class=\"mord cjk_fallback\">英镑</span><span class=\"mord\"> </span></span><span class=\"mord\">11</span><span class=\"mord text\"><span class=\"mord cjk_fallback\">先令</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.686em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">&gt;</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span></span>\n<p>这说明工人把工作日的一半以上用来生产剩余价值，随后不同的人又各找借口，把这份剩余价值分掉。<sup class=\"footnote-ref\"><a href=\"#fn9\" id=\"fnref9\">[9]</a></sup></p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>“如果把使用中的固定资本价值算作预付资本的一部分，那么年终剩余的固定资本价值也必须算作年度总收入的一部分。”（马尔萨斯：《政治经济学原理》，第 2 版，伦敦，1836 年，第 269 页。） <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>第二版注：用卢克莱修的话说，“无中不能生有”。价值的创造，是把劳动力转化为实际劳动。而劳动力本身，首先也是由自然物质转化而成的人体能力。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>英语中同样说“利润率”“利息率”等。第三卷将会说明，只要懂得剩余价值的规律，利润率就很容易理解。倒过来走，则二者都无法理解。 <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn4\" class=\"footnote-item\"><p>第三版注：这里沿用了经济学中的日常说法。前文已经说明，实际情况不是资本家向工人“预付”，而是工人向资本家预付自己的劳动。——恩格斯 <a href=\"#fnref4\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn5\" class=\"footnote-item\"><p>到目前为止，本书用“必要劳动时间”表示生产一般商品所需的社会必要劳动时间。从现在起，这个词还用来表示生产劳动力这种特殊商品所需的劳动时间。同一个术语具有不同含义确实不太方便，但任何科学都很难完全避免。比如数学也分为高等部分和初等部分。 <a href=\"#fnref5\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn6\" class=\"footnote-item\"><p>威廉·罗雪尔声称，今天的剩余价值或剩余产品及其积累来自资本家的“节俭”，资本家因此可以索取利息。到了“文明程度最低的阶段”，则是强者迫使弱者节俭。可他们究竟要节省什么，是劳动，还是尚不存在的剩余产品？罗雪尔等人既缺乏真正的分析，又害怕认真分析价值和剩余价值会得出危险的结论，于是把资本家占有现成剩余价值的辩护理由，偷换成剩余价值产生的原因。 <a href=\"#fnref6\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn7\" class=\"footnote-item\"><p>第二版注：剩余价值率虽然准确表示劳动力受剥削的程度，却不表示剥削的绝对数量。比如，必要劳动和剩余劳动各为 5 小时，剥削程度是 100%，剥削量是 5 小时。如果二者都变成 6 小时，剥削程度仍是 100%，但剥削量从 5 小时增加到 6 小时，增长了 20%。 <a href=\"#fnref7\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn8\" class=\"footnote-item\"><p>第二版注：第一版曾采用一家纺纱厂 1860 年的数据，其中有几处事实错误。正文这组精确数据由一位曼彻斯特工厂主提供。还要注意，英国过去按汽缸直径计算马力，后来改按指示器测出的实际功率计算。 <a href=\"#fnref8\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn9\" class=\"footnote-item\"><p>上述计算只用于说明方法，因为它假定价格等于价值。第三卷将会看到，即使只谈平均价格，价格和价值之间的关系也不能这样简单处理。 <a href=\"#fnref9\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
+  "html": "<p>要算清资本增殖的比例和劳动力受剥削的程度，先得从最表面的账目看起。预付总资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 在生产过程中生出的剩余价值，或者说预付资本实现的价值增殖，首先表现为产品总价值超出各项生产要素价值总和的那部分余额。</p>\n<p>总资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 分成两笔钱：一笔用来买生产资料，也就是不变资本，记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span>；另一笔用来买劳动力，也就是可变资本，记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。生产开始时，预付总资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C = c + v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>：比如预付 500 英镑，其中 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>410</mn></mrow><annotation encoding=\"application/x-tex\">c = 410</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">410</span></span></span></span> 英镑，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mn>90</mn></mrow><annotation encoding=\"application/x-tex\">v = 90</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span></span></span></span> 英镑。生产结束时，造出的商品总价值为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">c + v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>，其中 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span> 是剩余价值：假设 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>=</mo><mn>90</mn></mrow><annotation encoding=\"application/x-tex\">m = 90</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span></span></span></span> 英镑，商品总价值就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>410</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>590</mn></mrow><annotation encoding=\"application/x-tex\">410 + 90 + 90 = 590</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">410</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">590</span></span></span></span> 英镑。原先的资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 变成了 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup></mrow><annotation encoding=\"application/x-tex\">C&#x27;</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span>，从 500 英镑涨到 590 英镑，多出的 90 英镑正是剩余价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。既然生产要素的价值总和本来就等于预付总资本，那么说“产品总价值超出生产要素价值的余额”等于“预付资本的增殖额”，也就等于“生产出来的剩余价值”，听起来不过是用三种说法讲同一笔账。</p>\n<p>不过，这笔账有一处界限必须先划清：拿来同产品总价值比较的，只能是生产时实际消耗掉的生产要素价值。上一章讲过，机器等劳动工具只把自身价值的一部分转给产品，其余部分仍留在原有实物上。没转移的部分不参与这次产品的价值形成，算账时自然要撇开；就算算进去，结果也不变。假设 410 英镑不变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span> 包含原料 312 英镑、辅助材料 44 英镑和机器磨损 54 英镑，而实际运转的机器总值 1054 英镑。计算预付价值时，机器只算磨损并转给产品的 54 英镑。要是把仍以蒸汽机等原有形态留存的 1000 英镑也算进来，就得在预付价值和产品总价值两边同时加上它<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup>：两边分别从 500 英镑和 590 英镑变成 1500 英镑和 1590 英镑，差额照样是 90 英镑剩余价值。因此，除非上下文另有说明，本书所说为生产价值而预付的不变资本，始终只指生产中实际消耗掉的生产资料价值。</p>\n<p>划清了这个界限，再回到公式：<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C = c + v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 经过生产变成 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">C&#x27; = c + v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 由此增殖为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup></mrow><annotation encoding=\"application/x-tex\">C&#x27;</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span>。不变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span> 的价值只是在产品里重新露面，并不是这次新造出来的。所以，生产过程中真正新创造的价值，并不等于最后拿到的产品总价值：乍一看好像是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">c + v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>（<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>410</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>590</mn></mrow><annotation encoding=\"application/x-tex\">410 + 90 + 90 = 590</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">410</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">590</span></span></span></span> 英镑），实际上只有 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>（<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>180</mn></mrow><annotation encoding=\"application/x-tex\">90 + 90 = 180</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">180</span></span></span></span> 英镑）。拿两个极端情况一比，就更能看清价值增殖究竟靠哪一部分了。先设想不变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">c = 0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">0</span></span></span></span>：假如某个行业不用购买任何人工制造的原料、辅助材料或工具，只靠天然材料和劳动力干活，就没有不变资本需要转进产品。这时产品总价值里那 410 英镑旧价值虽没了，工人新创造的价值照样是 180 英镑，照样生出 90 英镑剩余价值，跟 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span> 极大时分毫不差；此时 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mn>0</mn><mo>+</mo><mi>v</mi><mo>=</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C = 0 + v = v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">0</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">C&#x27; = v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>，差额 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>−</mo><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C&#x27; - C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8352em;vertical-align:-0.0833em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span> 仍是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。反过来，设想不变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span> 照投不误，哪怕数额再庞大，但可变资本买来的劳动力造出的新价值刚好只够抵偿自身价值，没有多造出分毫余额，也就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">m = 0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">0</span></span></span></span>：这时 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">C = c + v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，产品总价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">C&#x27; = c + v + 0</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">0</span></span></span></span>，结果 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mo>=</mo><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup></mrow><annotation encoding=\"application/x-tex\">C = C&#x27;</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span>，预付总资本就一分钱也不会增殖。</p>\n<p>可见，剩余价值纯粹来自可变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>、也就是换成劳动力的那部分资本所发生的价值变化；换句话说，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span> 其实就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi mathvariant=\"normal\">Δ</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v + \\Delta v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord\">Δ</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，等于原有的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 加上它长出来的增量 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">Δ</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">\\Delta v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord\">Δ</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。可是，随着可变部分 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 增长，预付总资本也跟着从 500 英镑涨到了 590 英镑；这一来，真正发生价值变化的是哪一部分、按多大比例变化，反而被总账掩盖住了。因此，要纯粹看清价值增殖的过程，就必须把产品总价值里只是重新露面的不变资本完全撇开，把不变资本 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span> 当作 0 来算。这不过是运用了一条最基本的数学规则：当变量和常量只靠加减法连在一起时，要单独研究变量怎么变，直接把常量当作 0 撇开就行。</p>\n<p>这里还会冒出另一个疑问：可变资本最初掏出来时，明明也是一笔固定金额。比如上面的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>C</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup></mrow><annotation encoding=\"application/x-tex\">C&#x27;</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span> 等于 410 英镑不变资本加 90 英镑可变资本再加 90 英镑剩余价值；90 英镑是个固定数字，当成可变量岂不是讲不通？其实，“90 英镑可变资本”或 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">90v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 只是个代号，代表这笔价值在生产中经历的变动过程。资本家买劳动力预付的 90 英镑，确实是一定量凝结在货币里的死劳动，数额固定，买来的劳动力也有固定价值。可一旦进入生产过程，预付的 90 英镑就被实际干活的劳动力顶替了：活劳动顶替了死劳动，流动的过程顶替了静止的数额，可变量顶替了固定量。结果，活劳动不仅重新生产出原有的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，还多造出一个增量 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">Δ</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">\\Delta v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord\">Δ</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。只是站在资本主义生产的立场上看，整个过程仿佛是那笔换成劳动力的固定价值自己在运动，功劳全记在了这笔钱名下。所以，“90 英镑可变资本”或“自己会增殖的价值”听起来自相矛盾，其实恰恰道出了资本主义生产本身固有的矛盾：明明只有工人的活劳动才能改变价值量，在账面上却偏偏表现为一笔固定本钱自己会生钱。</p>\n<p>再说回“把不变资本当作 0”这件事：乍一听好像很怪，其实人们在日常生活里天天这么算账。比如要算英国从棉纺织业里赚了多少收益，第一步就是先把付给美国、印度、埃及等地的买棉花钱扣掉；换句话说，就是把产品总价值里那笔只是重新露面的旧资本价值当作 0 撇开。</p>\n<p>当然，这里把不变资本当作 0 撇开，并不是说它在现实经营中无关紧要。毕竟在实际生产中，资本家要让买劳动力的那笔可变资本运转增殖，就非得按特定劳动过程的技术要求，按相应比例垫钱买齐生产资料、配好不变资本不可；也正因如此，剩余价值不仅要同直接生出它的可变资本相比，它同预付总资本的比例在经济上同样有重大意义，这一层关系我们留到第三卷再详细讨论。不过，做化学实验固然离不开烧瓶等容器，但分析瓶子里的化学反应本身时，完全可以把烧瓶撇在一边不去管它。同样，只要单独考察新价值是怎么创造出来、价值量是怎么变化的，生产资料这些不变资本的实物形态就只是提供一批物质材料，好把流动的、创造价值的活劳动吸纳并固定在里面。这批材料是什么性质并不重要，是棉花还是生铁都无所谓；它本身值多少钱也不重要，只要数量够用，能把生产过程中付出的劳动量全部承接住就行。只要材料数量够用，不管它的价格是涨是跌，甚至像天然的土地和大海那样本身分文不值，都不会影响创造新价值和改变价值量的过程本身<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup>。</p>\n<p>既然如此，我们就先把不变资本部分当作 0。这样一来，预付资本就从 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">c + v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 简化为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，产品总价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>+</mo><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">c + v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span> 也简化为新创造的价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">v + m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。已知整个生产过程持续付出的劳动一共创造出新价值 180 英镑，从中减去可变资本的价值 90 英镑，就得到剩余价值 90 英镑。这 90 英镑（<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>）表示生产出来的剩余价值的绝对数额。但要看它的相对大小，也就是可变资本按多大比例实现了增殖，显然就得看剩余价值同可变资本的比值，用分数表示就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">m/v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。在上面的例子里，这个比值就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mi mathvariant=\"normal\">/</mi><mn>90</mn><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">90/90 = 100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">90/90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span>。我把可变资本这种按比例增殖的程度，或者说剩余价值的相对大小，叫作剩余价值率<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup>。</p>\n<p>算出了账面价值上的剩余价值率，接下来再从工人每天干活的时间来看同一笔账。前面已经看到，工人在劳动过程的前一段时间里，创造的价值只够抵偿自身劳动力的价值，也就是维持日常生活所需消费品的价值。在社会分工下，工人不直接生产自己吃穿的消费品，而是生产棉纱等特定商品，造出一笔等于他生活消费品价值、或等于买这些消费品所需金额的价值。每天要花多少工时造这笔价值，取决于他每天平均所需消费品的价值，也就是生产它们平均需要多少劳动时间。假如这些消费品平均包含 6 小时劳动，他就得平均每天干 6 小时才能造出同等价值。就算他不替资本家打工，而是独立给自己干活，只要其他条件不变，平均每天照样得干这么多时间，才能挣够维持生存和延续劳动力所需的消费品。不过在雇佣劳动下，工人在造出劳动力日价值（比如 3 先令）的这段时间里，造出的新价值只是抵偿资本家已付的劳动力价值<sup class=\"footnote-ref\"><a href=\"#fn4\" id=\"fnref4\">[4]</a></sup>，补回预付的可变资本，所以这段价值生产表现为原有价值的再生产。我把工作日里用来完成这种再生产的那段劳动时间叫作必要劳动时间，把这段时间里付出的劳动叫作必要劳动<sup class=\"footnote-ref\"><a href=\"#fn5\" id=\"fnref5\">[5]</a></sup>。它之所以“必要”，有两层原因：对工人来说必要，是因为不管劳动采取什么社会形式，他都得靠它养活自己；对资本和资本主义世界来说同样必要，是因为工人的持续存在正是整个资本主义世界赖以存在的基础。</p>\n<p>再看劳动过程的第二段时间，也就是工人超出必要劳动的界限继续苦干的那段时间。这段时间同样要耗费他的劳动和体力，却不再为他自己形成分毫价值；它形成的是剩余价值，在资本家眼里就像“无中生有”变出来的宝贝一样迷人。我把工作日里超出必要劳动的这段工作时间叫作剩余劳动时间，把这段时间里付出的劳动叫作剩余劳动。要真正看懂什么是价值，关键在于看清它无非是凝结在商品里的劳动时间，也就是转化成物品形态的劳动；同样，要真正看懂什么是剩余价值，关键也在于看清它无非是凝结起来的剩余劳动时间，也就是转化成物品形态的剩余劳动。历史上各种不同的社会经济形态，比如奴隶社会和雇佣劳动社会，其实都在从直接干活的劳动者身上榨取剩余劳动；它们之间的区别，只在于用什么方式把这份剩余劳动榨取出来<sup class=\"footnote-ref\"><a href=\"#fn6\" id=\"fnref6\">[6]</a></sup>。</p>\n<p>现在可以把价值账和时间账合到一起了。可变资本的价值等于它买来的劳动力价值，而劳动力价值决定了工作日里必要劳动时间的长短；另一头，剩余价值又由工作日里超出必要劳动的那段剩余劳动时间决定。由此可以推出：剩余价值同可变资本之比，正好等于剩余劳动同必要劳动之比，也就是：</p>\n<p>[\\text{剩余价值率 } \\frac{m}{v} = \\frac{\\text{剩余劳动}}{\\text{必要劳动}}]</p>\n<p>这两个比率用不同形式表达了同一种关系：左边用已经凝结成商品价值的劳动来表示，右边用工人干活时正在付出的流动活劳动来表示。</p>\n<p>因此，剩余价值率准确表达了资本对劳动力的剥削程度，也就是资本家对工人的剥削程度<sup class=\"footnote-ref\"><a href=\"#fn7\" id=\"fnref7\">[7]</a></sup>。</p>\n<p>回到前面的例子：产品总价值是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>410</mn><mi>c</mi><mo>+</mo><mn>90</mn><mi>v</mi><mo>+</mo><mn>90</mn><mi>m</mi><mo>=</mo><mn>590</mn></mrow><annotation encoding=\"application/x-tex\">410c + 90v + 90m = 590</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">410</span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">90</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">90</span><span class=\"mord mathnormal\">m</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">590</span></span></span></span> 英镑，预付总资本是 500 英镑。若照惯常算法，拿 90 英镑剩余价值除以 500 英镑总资本，算出的比率只有 18%。这种算法其实是把剩余价值率同利润率混为一谈了；18% 这个低数字，倒足以让凯里等鼓吹“劳资利益和谐”的经济学家感动不已。实际上，剩余价值率既不是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">m/C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span>，也不是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mo stretchy=\"false\">(</mo><mi>c</mi><mo>+</mo><mi>v</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">m/(c+v)</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">c</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mclose\">)</span></span></span></span>，而是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">m/v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>；不是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mi mathvariant=\"normal\">/</mi><mn>500</mn></mrow><annotation encoding=\"application/x-tex\">90/500</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">90/500</span></span></span></span>，而是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>90</mn><mi mathvariant=\"normal\">/</mi><mn>90</mn><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">90/90 = 100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">90/90</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span>，是表面剥削程度的五倍多。哪怕我们不知道工作日有几小时，不知道生产按天还是按周算，也不知道 90 英镑可变资本同时雇了多少工人，只要把剩余价值率 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">m/v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 换算成“剩余劳动 ÷ 必要劳动”，就能精准看出工作日两部分的比例。比率为 100%，说明两部分时间相等：工人半天为自己干活，另半天白白为资本家干活。</p>\n<p>总结一下计算剩余价值率的方法：第一步，从产品总价值里把只是重新露面的不变资本价值当作 0 扣掉，剩下的就是生产商品时真正新创造的价值；第二步，已知剩余价值，就从新创造的价值里减去它得出可变资本，反过来已知可变资本，就减去可变资本得出剩余价值；第三步，拿剩余价值除以可变资本，算出 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">m/v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>。</p>\n<p>这套算法本身虽然简单，但背后的思路对读者来说可能还比较陌生，下面拿两个实际算例把它练熟。</p>\n<p>先看一家配有 10,000 枚纱锭的走锭纺纱厂。它用美国棉花纺 32 支棉纱，每枚纱锭每周纺 1 磅纱。加工损耗率 6%，每周投入 10,600 磅棉花，纺出 10,000 磅棉纱和 600 磅废棉。1871 年 4 月，棉花每磅 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>7</mn><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">7\\frac{3}{4}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">7</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">4</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">3</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 便士，10,600 磅共 82,150 便士，约合 342 英镑〔译者注：英国旧币 1 英镑 = 20 先令 = 240 便士，1 先令 = 12 便士；82,150 便士除以 240 约合 342 英镑。〕。10,000 枚纱锭连同粗纺机和蒸汽机平均每枚 1 英镑，总值 10,000 英镑；年折旧 10% 共 1,000 英镑，折合每周 20 英镑。厂房年租金 300 英镑，折合每周 6 英镑。烧煤按蒸汽机实测功率算，每“指示马力”<sup class=\"footnote-ref\"><a href=\"#fn8\" id=\"fnref8\">[8]</a></sup>每小时耗煤 4 磅，全厂 100 指示马力、每周开足 60 小时，连同厂房取暖每周共需 11 吨煤；每吨 8 先令 6 便士，每周煤钱约 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">4\\frac{1}{2}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">4</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">1</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 英镑，加煤气每周 1 英镑、机油每周 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">4\\frac{1}{2}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">4</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">1</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 英镑，辅助材料每周共 10 英镑。把棉花 342、机器折旧 20、厂房租金 6 和辅助材料 10 英镑相加，每周转入产品的不变资本共 378 英镑；工人工资（可变资本）每周 52 英镑，两项总投入共 430 英镑。另一头，棉纱每磅卖 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>12</mn><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">12\\frac{1}{4}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">12</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">4</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">1</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 便士，10,000 磅共 122,500 便士，约合产品总价值 510 英镑。按常规总账算，510 英镑减总投入 430 英镑，每周剩余价值是 80 英镑；按前面的三步法算，先从产品总价值 510 英镑里把未参与本周新价值创造的 378 英镑不变资本当作 0 扣掉，剩下本周新创造的价值 132 英镑，再减去 52 英镑可变资本（<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>），同样得出剩余价值（<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>）80 英镑，最后算出剩余价值率 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi><mo>=</mo><mn>80</mn><mi mathvariant=\"normal\">/</mi><mn>52</mn><mo>=</mo><mn>153</mn><mfrac><mn>11</mn><mn>13</mn></mfrac><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">m/v = 80/52 = 153\\frac{11}{13}\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">80/52</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">153</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">13</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">11</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mord\">%</span></span></span></span>。若按平均每天工作 10 小时分摊，必要劳动同剩余劳动的比例是 52 比 80，约分后是 13 比 20，合起来共 33 份：必要劳动时间占 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>13</mn><mn>33</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{13}{33}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">33</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">13</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span>，即 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mfrac><mn>31</mn><mn>33</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">3\\frac{31}{33}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">3</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">33</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">31</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 小时（不到 4 小时）；剩余劳动时间占 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>20</mn><mn>33</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{20}{33}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">33</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">20</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span>，即 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>6</mn><mfrac><mn>2</mn><mn>33</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">6\\frac{2}{33}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">6</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">33</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 小时（超过 6 小时）。</p>\n<p>再看第二个算例。英国学者雅各布对 1815 年的一英亩麦田做过一项估算：当时英国谷物按“夸特”和“蒲式耳”计量，1 夸特合 8 蒲式耳；他假定小麦每夸特卖 80 先令，也就是每蒲式耳 10 先令，每英亩平均收 22 蒲式耳，算下来每英亩总收入就是 220 先令，按 20 先令合 1 英镑折算，正好是 11 英镑。他列的下面这份账单，事先把好些收支项目互相抵消过了，算得很粗糙，不过用来说明我们这里的算法已经足够。</p>\n<p>每英亩麦田的价值生产账目如下（满 20 先令进为 1 英镑，左右两栏合计正好 11 英镑）：</p>\n<table>\n<thead>\n<tr>\n<th>生产支出</th>\n<th style=\"text-align:right\">金额</th>\n<th>剩余价值的分配项目</th>\n<th style=\"text-align:right\">金额</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>种子（小麦）</td>\n<td style=\"text-align:right\">1 英镑 9 先令</td>\n<td>什一税、地方税和国税</td>\n<td style=\"text-align:right\">1 英镑 1 先令</td>\n</tr>\n<tr>\n<td>肥料</td>\n<td style=\"text-align:right\">2 英镑 10 先令</td>\n<td>地租</td>\n<td style=\"text-align:right\">1 英镑 8 先令</td>\n</tr>\n<tr>\n<td>工资</td>\n<td style=\"text-align:right\">3 英镑 10 先令</td>\n<td>租地农场主的利润和利息</td>\n<td style=\"text-align:right\">1 英镑 2 先令</td>\n</tr>\n<tr>\n<td>合计</td>\n<td style=\"text-align:right\">7 英镑 9 先令</td>\n<td>合计</td>\n<td style=\"text-align:right\">3 英镑 11 先令</td>\n</tr>\n</tbody>\n</table>\n<p>这里照样假定产品的价格等于它的价值。在这份账单里，剩余价值被分列在利润、利息、什一税等不同名目底下；这些名目眼下跟我们无关，直接加到一起，就得到剩余价值 3 英镑 11 先令。买种子和肥料花的 3 英镑 19 先令属于不变资本，我们照例把它当作 0 扣掉。剩下的预付可变资本（工资）是 3 英镑 10 先令，而生产过程中造出来的新价值是 3 英镑 10 先令加 3 英镑 11 先令。因此：</p>\n<p>[\\frac{m}{v} = \\frac{3\\text{ 英镑 }11\\text{ 先令}}{3\\text{ 英镑 }10\\text{ 先令}} &gt; 100%]</p>\n<p>这说明，农业工人把每天一半以上的干活时间都用来生产剩余价值，随后各色人等再搬出五花八门的借口，把这份剩余价值瓜分掉<sup class=\"footnote-ref\"><a href=\"#fn9\" id=\"fnref9\">[9]</a></sup>。</p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>“如果把投入使用的固定资本价值算进预付资本里，那么到年底时，这部分固定资本剩下的价值也必须算进全年的总收益里。”（马尔萨斯：《政治经济学原理》，第2版，伦敦，1836年，第269页。） <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>第二版注：古罗马哲人卢克莱修说得好：“无中不能生有。”这当然是不言而喻的。所谓“创造价值”，并不是凭空变出东西，而是把人的劳动力转化为实际干活的劳动；至于劳动力本身，首先也是大自然里的物质在人体内转化而成的生命能力。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>这里的“率”表示比率，就跟我们平时说“利润率”“利息率”里的“率”字一样。到第三卷就会看到，只要先弄懂了剩余价值的规律，利润率就很容易理解；要是倒过来从利润率往回推，那就两头都搞不明白。 <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn4\" class=\"footnote-item\"><p>第三版注：作者这里顺手沿用了经济学界通行的说法。读者当还记得，前面第四章第三节已经证明：现实中往往是先干活后发工资，所以并不是资本家向工人“预付”，反倒是工人先把自己的劳动“预付”给了资本家。——恩格斯 <a href=\"#fnref4\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn5\" class=\"footnote-item\"><p>本书在前面一直用“必要劳动时间”指生产一般商品所需的社会必要劳动时间；从现在起，我们也用它来指生产“劳动力”这种特殊商品所需的劳动时间。同一个专业术语在不同场合表示不同含义，确实容易带来不便，但哪一门科学都很难完全避免。不妨拿高等数学和初等数学对比一下，不少数学名词明明是同一个词，在两边表示的意思却不一样。 <a href=\"#fnref5\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn6\" class=\"footnote-item\"><p>自封为“经济学界历史学宗师（修昔底德）”的德国学者威廉·罗雪尔先生，凭着十足迂腐老学究式的“天才”发现：如今剩余价值或剩余产品的形成以及随之而来的积累，靠的是资本家的“节俭”，资本家为此要求得到“例如利息”之类的回报；可是在远古“文明程度最低的阶段”，却是“强者迫使弱者节俭”。（前引罗雪尔书，第82、78页。）究竟是迫使弱者节省劳动，还是节省当时根本不存在的剩余产品？罗雪尔之流除了真的无知，还因为一心替资本辩护而心存畏惧，不敢认真分析价值和剩余价值，生怕深究下去会得出犯忌讳、触犯警察法令的危险结论；于是只好把资本家为侵占现成剩余价值而找的那些似是而非的辩护借口，硬歪曲成剩余价值产生的原因。 <a href=\"#fnref6\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn7\" class=\"footnote-item\"><p>第二版注：剩余价值率虽然准确表达了劳动力受剥削的程度，却不能直接反映剥削的绝对分量。比如必要劳动是 5 小时，剩余劳动也是 5 小时，剥削程度就是 100%，这里实际的剥削量是 5 小时；要是必要劳动变成 6 小时，剩余劳动也变成 6 小时，剥削程度依然是 100% 没变，但实际的剥削量却从 5 小时增加到了 6 小时，足足涨了 20%。 <a href=\"#fnref7\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn8\" class=\"footnote-item\"><p>第二版注：本书第一版曾采用一家纺纱厂 1860 年的算例，里头有几处事实差错；现在本段这组完全准确的数据，是由一位曼彻斯特工厂主提供给我的。顺带说明一下，英国早期计算蒸汽机的“马力”，是按汽缸直径推算的；新的“指示马力”则是按测功指示器测出的实际功率来算。 <a href=\"#fnref8\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn9\" class=\"footnote-item\"><p>上面这两个算例只用来示范计算方法，因为这里暂且假定商品的价格直接等于它的价值。到第三卷就会看到，哪怕只谈平均价格，价格同价值的相等也没法按这么简单直接的方式处理。 <a href=\"#fnref9\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
   "headings": [],
   "sentences": [
     {
       "id": "ch07-s01-n0001",
       "index": 0,
       "paragraphIndex": 0,
-      "text": "预付资本 C 在生产过程中产生了剩余价值。"
+      "text": "要算清资本增殖的比例和劳动力受剥削的程度，先得从最表面的账目看起。"
     },
     {
       "id": "ch07-s01-n0002",
       "index": 1,
       "paragraphIndex": 0,
-      "text": "也就是说，这笔资本实现了增殖。"
+      "text": "预付总资本 C 在生产过程中生出的剩余价值，或者说预付资本实现的价值增殖，首先表现为产品总价值超出各项生产要素价值总和的那部分余额。"
     },
     {
       "id": "ch07-s01-n0003",
       "index": 2,
-      "paragraphIndex": 0,
-      "text": "最直接的表现，就是产品的价值超过了生产它所消耗的各种要素的价值总和。"
+      "paragraphIndex": 1,
+      "text": "总资本 C 分成两笔钱：一笔用来买生产资料，也就是不变资本，记作 c；另一笔用来买劳动力，也就是可变资本，记作 v。"
     },
     {
       "id": "ch07-s01-n0004",
       "index": 3,
       "paragraphIndex": 1,
-      "text": "资本 C 分成两部分：购买生产资料的钱是 c，购买劳动力的钱是 v。"
+      "text": "生产开始时，预付总资本 C = c + v：比如预付 500 英镑，其中 c = 410 英镑，v = 90 英镑。"
     },
     {
       "id": "ch07-s01-n0005",
       "index": 4,
       "paragraphIndex": 1,
-      "text": "前者是不变资本，后者是可变资本。"
+      "text": "生产结束时，造出的商品总价值为 c + v + m，其中 m 是剩余价值：假设 m = 90 英镑，商品总价值就是 410 + 90 + 90 = 590 英镑。"
     },
     {
       "id": "ch07-s01-n0006",
       "index": 5,
       "paragraphIndex": 1,
-      "text": "因此，生产开始时，C=c+v。"
+      "text": "原先的资本 C 变成了 C'，从 500 英镑涨到 590 英镑，多出的 90 英镑正是剩余价值 m。"
     },
     {
       "id": "ch07-s01-n0007",
       "index": 6,
       "paragraphIndex": 1,
-      "text": "比如，预付资本为 500 英镑，其中 c=410 英镑，v=90 英镑。"
+      "text": "既然生产要素的价值总和本来就等于预付总资本，那么说“产品总价值超出生产要素价值的余额”等于“预付资本的增殖额”，也就等于“生产出来的剩余价值”，听起来不过是用三种说法讲同一笔账。"
     },
     {
       "id": "ch07-s01-n0008",
       "index": 7,
-      "paragraphIndex": 1,
-      "text": "生产结束后，得到的商品价值为 c+v+m，其中 m 是剩余价值。"
+      "paragraphIndex": 2,
+      "text": "不过，这笔账有一处界限必须先划清：拿来同产品总价值比较的，只能是生产时实际消耗掉的生产要素价值。"
     },
     {
       "id": "ch07-s01-n0009",
       "index": 8,
-      "paragraphIndex": 1,
-      "text": "假设 m=90 英镑，那么商品价值就是 410+90+90=590 英镑。"
+      "paragraphIndex": 2,
+      "text": "上一章讲过，机器等劳动工具只把自身价值的一部分转给产品，其余部分仍留在原有实物上。"
     },
     {
       "id": "ch07-s01-n0010",
       "index": 9,
-      "paragraphIndex": 1,
-      "text": "原来的资本 C 从 500 英镑变成了 590 英镑的 C'，二者相差的 90 英镑正是剩余价值 m。"
+      "paragraphIndex": 2,
+      "text": "没转移的部分不参与这次产品的价值形成，算账时自然要撇开；就算算进去，结果也不变。"
     },
     {
       "id": "ch07-s01-n0011",
       "index": 10,
-      "paragraphIndex": 1,
-      "text": "生产要素的价值本来就等于预付资本的价值，所以说“产品价值超过生产要素价值的部分”等于“预付资本的增殖额”，也就等于“生产出来的剩余价值”，其实只是用三种说法表达同一件事。"
+      "paragraphIndex": 2,
+      "text": "假设 410 英镑不变资本 c 包含原料 312 英镑、辅助材料 44 英镑和机器磨损 54 英镑，而实际运转的机器总值 1054 英镑。"
     },
     {
       "id": "ch07-s01-n0012",
       "index": 11,
       "paragraphIndex": 2,
-      "text": "不过，这个看似简单的等式还需要一项限定。"
+      "text": "计算预付价值时，机器只算磨损并转给产品的 54 英镑。"
     },
     {
       "id": "ch07-s01-n0013",
       "index": 12,
       "paragraphIndex": 2,
-      "text": "拿来同产品价值比较的，只能是生产产品时实际消耗掉的生产要素的价值。"
+      "text": "要是把仍以蒸汽机等原有形态留存的 1000 英镑也算进来，就得在预付价值和产品总价值两边同时加上它：两边分别从 500 英镑和 590 英镑变成 1500 英镑和 1590 英镑，差额照样是 90 英镑剩余价值。"
     },
     {
       "id": "ch07-s01-n0014",
       "index": 13,
       "paragraphIndex": 2,
-      "text": "我们已经知道，生产工具只把自身价值的一部分转移到产品中，其余价值仍保留在原来的实物上。"
+      "text": "因此，除非上下文另有说明，本书所说为生产价值而预付的不变资本，始终只指生产中实际消耗掉的生产资料价值。"
     },
     {
       "id": "ch07-s01-n0015",
       "index": 14,
-      "paragraphIndex": 2,
-      "text": "没有转移的部分并不参与这次产品的价值形成，所以计算时可以先不管它。"
+      "paragraphIndex": 3,
+      "text": "划清了这个界限，再回到公式：C = c + v 经过生产变成 C' = c + v + m，C 由此增殖为 C'。"
     },
     {
       "id": "ch07-s01-n0016",
       "index": 15,
-      "paragraphIndex": 2,
-      "text": "即使把它算进去，结果也不会改变。"
+      "paragraphIndex": 3,
+      "text": "不变资本 c 的价值只是在产品里重新露面，并不是这次新造出来的。"
     },
     {
       "id": "ch07-s01-n0017",
       "index": 16,
-      "paragraphIndex": 2,
-      "text": "假设 410 英镑的不变资本包括 312 英镑的原料、44 英镑的辅助材料和 54 英镑的机器损耗，而实际使用的机器总值 1054 英镑。"
+      "paragraphIndex": 3,
+      "text": "所以，生产过程中真正新创造的价值，并不等于最后拿到的产品总价值：乍一看好像是 c + v + m（410 + 90 + 90 = 590 英镑），实际上只有 v + m（90 + 90 = 180 英镑）。"
     },
     {
       "id": "ch07-s01-n0018",
       "index": 17,
-      "paragraphIndex": 2,
-      "text": "计算生产这个产品所预付的价值时，只计机器在生产中损失并转移给产品的 54 英镑。"
+      "paragraphIndex": 3,
+      "text": "拿两个极端情况一比，就更能看清价值增殖究竟靠哪一部分了。"
     },
     {
       "id": "ch07-s01-n0019",
       "index": 18,
-      "paragraphIndex": 2,
-      "text": "如果把仍以蒸汽机等原有形态存在的另外 1000 英镑也算进去，就必须同时把它加到预付价值和产品价值两边，二者会分别变成 1500 英镑和 1590 英镑。"
+      "paragraphIndex": 3,
+      "text": "先设想不变资本 c = 0：假如某个行业不用购买任何人工制造的原料、辅助材料或工具，只靠天然材料和劳动力干活，就没有不变资本需要转进产品。"
     },
     {
       "id": "ch07-s01-n0020",
       "index": 19,
-      "paragraphIndex": 2,
-      "text": "差额仍是 90 英镑，剩余价值没有变化。"
+      "paragraphIndex": 3,
+      "text": "这时产品总价值里那 410 英镑旧价值虽没了，工人新创造的价值照样是 180 英镑，照样生出 90 英镑剩余价值，跟 c 极大时分毫不差；此时 C = 0 + v = v，C' = v + m，差额 C' - C 仍是 m。"
     },
     {
       "id": "ch07-s01-n0021",
       "index": 20,
-      "paragraphIndex": 2,
-      "text": "因此，除非上下文另有说明，本书所说为价值生产而预付的不变资本，只包括生产过程中实际消耗掉的生产资料价值。"
+      "paragraphIndex": 3,
+      "text": "反过来，设想不变资本 c 照投不误，哪怕数额再庞大，但可变资本买来的劳动力造出的新价值刚好只够抵偿自身价值，没有多造出分毫余额，也就是 m = 0：这时 C = c + v，产品总价值 C' = c + v + 0，结果 C = C'，预付总资本就一分钱也不会增殖。"
     },
     {
       "id": "ch07-s01-n0022",
       "index": 21,
-      "paragraphIndex": 3,
-      "text": "有了这项限定，我们再看公式。"
+      "paragraphIndex": 4,
+      "text": "可见，剩余价值纯粹来自可变资本 v、也就是换成劳动力的那部分资本所发生的价值变化；换句话说，v + m 其实就是 v + \\Delta v，等于原有的 v 加上它长出来的增量 \\Delta v。"
     },
     {
       "id": "ch07-s01-n0023",
       "index": 22,
-      "paragraphIndex": 3,
-      "text": "生产开始时 C=c+v，结束时 C'=c+v+m，资本 C 因而变成了 C'。"
+      "paragraphIndex": 4,
+      "text": "可是，随着可变部分 v 增长，预付总资本也跟着从 500 英镑涨到了 590 英镑；这一来，真正发生价值变化的是哪一部分、按多大比例变化，反而被总账掩盖住了。"
     },
     {
       "id": "ch07-s01-n0024",
       "index": 23,
-      "paragraphIndex": 3,
-      "text": "不变资本的价值只是重新出现在产品中，并不是这次生产新创造的。"
+      "paragraphIndex": 4,
+      "text": "因此，要纯粹看清价值增殖的过程，就必须把产品总价值里只是重新露面的不变资本完全撇开，把不变资本 c 当作 0 来算。"
     },
     {
       "id": "ch07-s01-n0025",
       "index": 24,
-      "paragraphIndex": 3,
-      "text": "因此，这次生产实际创造的新价值，不是产品的全部价值 c+v+m，而只是 v+m。"
+      "paragraphIndex": 4,
+      "text": "这不过是运用了一条最基本的数学规则：当变量和常量只靠加减法连在一起时，要单独研究变量怎么变，直接把常量当作 0 撇开就行。"
     },
     {
       "id": "ch07-s01-n0026",
       "index": 25,
-      "paragraphIndex": 3,
-      "text": "在上面的例子中，新创造的价值不是 590 英镑，而是 90+90=180 英镑。"
+      "paragraphIndex": 5,
+      "text": "这里还会冒出另一个疑问：可变资本最初掏出来时，明明也是一笔固定金额。"
     },
     {
       "id": "ch07-s01-n0027",
       "index": 26,
-      "paragraphIndex": 3,
-      "text": "假如有一种生产只使用天然存在的材料和劳动力，不使用任何已经生产出来的原料、辅助材料或工具，那么 c=0，也就没有不变资本的价值需要转移到产品中。"
+      "paragraphIndex": 5,
+      "text": "比如上面的 C' 等于 410 英镑不变资本加 90 英镑可变资本再加 90 英镑剩余价值；90 英镑是个固定数字，当成可变量岂不是讲不通？"
     },
     {
       "id": "ch07-s01-n0028",
       "index": 27,
-      "paragraphIndex": 3,
-      "text": "产品价值中原来的 410 英镑会消失，但新创造的 180 英镑仍然不变，其中照样包括 90 英镑剩余价值。"
+      "paragraphIndex": 5,
+      "text": "其实，“90 英镑可变资本”或 90v 只是个代号，代表这笔价值在生产中经历的变动过程。"
     },
     {
       "id": "ch07-s01-n0029",
       "index": 28,
-      "paragraphIndex": 3,
-      "text": "此时 C=0+v=v，增殖后的 C'=v+m，二者之差仍是 m。"
+      "paragraphIndex": 5,
+      "text": "资本家买劳动力预付的 90 英镑，确实是一定量凝结在货币里的死劳动，数额固定，买来的劳动力也有固定价值。"
     },
     {
       "id": "ch07-s01-n0030",
       "index": 29,
-      "paragraphIndex": 3,
-      "text": "反过来，如果 m=0，也就是劳动力只生产出同自身价值相等的新价值，那么 C=c+v，产品价值 C'=c+v+0，所以 C'=C。"
+      "paragraphIndex": 5,
+      "text": "可一旦进入生产过程，预付的 90 英镑就被实际干活的劳动力顶替了：活劳动顶替了死劳动，流动的过程顶替了静止的数额，可变量顶替了固定量。"
     },
     {
       "id": "ch07-s01-n0031",
       "index": 30,
-      "paragraphIndex": 3,
-      "text": "预付资本并没有增殖。"
+      "paragraphIndex": 5,
+      "text": "结果，活劳动不仅重新生产出原有的 v，还多造出一个增量 \\Delta v。"
     },
     {
       "id": "ch07-s01-n0032",
       "index": 31,
-      "paragraphIndex": 4,
-      "text": "我们已经知道，剩余价值完全来自转化为劳动力的那部分资本 v 发生了变化。"
+      "paragraphIndex": 5,
+      "text": "只是站在资本主义生产的立场上看，整个过程仿佛是那笔换成劳动力的固定价值自己在运动，功劳全记在了这笔钱名下。"
     },
     {
       "id": "ch07-s01-n0033",
       "index": 32,
-      "paragraphIndex": 4,
-      "text": "因此，v+m 也可以写成 v+\\Delta v，即原来的 v 加上它的增量。"
+      "paragraphIndex": 5,
+      "text": "所以，“90 英镑可变资本”或“自己会增殖的价值”听起来自相矛盾，其实恰恰道出了资本主义生产本身固有的矛盾：明明只有工人的活劳动才能改变价值量，在账面上却偏偏表现为一笔固定本钱自己会生钱。"
     },
     {
       "id": "ch07-s01-n0034",
       "index": 33,
-      "paragraphIndex": 4,
-      "text": "但总资本也会随着 v 的增加而从 500 英镑变成 590 英镑，这会遮住真正发生变化的是哪一部分，也会遮住它按什么比例变化。"
+      "paragraphIndex": 6,
+      "text": "再说回“把不变资本当作 0”这件事：乍一听好像很怪，其实人们在日常生活里天天这么算账。"
     },
     {
       "id": "ch07-s01-n0035",
       "index": 34,
-      "paragraphIndex": 4,
-      "text": "要把这个过程单独看清，就必须暂时撇开产品价值中只是重新出现的不变资本，把 c 当作 0。"
+      "paragraphIndex": 6,
+      "text": "比如要算英国从棉纺织业里赚了多少收益，第一步就是先把付给美国、印度、埃及等地的买棉花钱扣掉；换句话说，就是把产品总价值里那笔只是重新露面的旧资本价值当作 0 撇开。"
     },
     {
       "id": "ch07-s01-n0036",
       "index": 35,
-      "paragraphIndex": 4,
-      "text": "这里采用的只是一个普通的数学方法：当一个变量同一个常量只靠加减法相连时，可以先把常量去掉，单独考察变量的变化。"
+      "paragraphIndex": 7,
+      "text": "当然，这里把不变资本当作 0 撇开，并不是说它在现实经营中无关紧要。"
     },
     {
       "id": "ch07-s01-n0037",
       "index": 36,
-      "paragraphIndex": 5,
-      "text": "可变资本最初以一笔固定金额出现，这还会造成另一个疑问。"
+      "paragraphIndex": 7,
+      "text": "毕竟在实际生产中，资本家要让买劳动力的那笔可变资本运转增殖，就非得按特定劳动过程的技术要求，按相应比例垫钱买齐生产资料、配好不变资本不可；也正因如此，剩余价值不仅要同直接生出它的可变资本相比，它同预付总资本的比例在经济上同样有重大意义，这一层关系我们留到第三卷再详细讨论。"
     },
     {
       "id": "ch07-s01-n0038",
       "index": 37,
-      "paragraphIndex": 5,
-      "text": "在上面的例子中，C'=410 英镑不变资本 +90 英镑可变资本 +90 英镑剩余价值。"
+      "paragraphIndex": 7,
+      "text": "不过，做化学实验固然离不开烧瓶等容器，但分析瓶子里的化学反应本身时，完全可以把烧瓶撇在一边不去管它。"
     },
     {
       "id": "ch07-s01-n0039",
       "index": 38,
-      "paragraphIndex": 5,
-      "text": "可是，90 英镑明明是一个已经确定的数，为什么还叫“可变”呢？"
+      "paragraphIndex": 7,
+      "text": "同样，只要单独考察新价值是怎么创造出来、价值量是怎么变化的，生产资料这些不变资本的实物形态就只是提供一批物质材料，好把流动的、创造价值的活劳动吸纳并固定在里面。"
     },
     {
       "id": "ch07-s01-n0040",
       "index": 39,
-      "paragraphIndex": 5,
-      "text": "因为“90 英镑可变资本”并不是说这笔钱的数额本身忽大忽小，而是用它代表这部分价值在生产中经历的变化。"
+      "paragraphIndex": 7,
+      "text": "这批材料是什么性质并不重要，是棉花还是生铁都无所谓；它本身值多少钱也不重要，只要数量够用，能把生产过程中付出的劳动量全部承接住就行。"
     },
     {
       "id": "ch07-s01-n0041",
       "index": 40,
-      "paragraphIndex": 5,
-      "text": "资本家购买劳动力时预付的 90 英镑，是一定量已经凝结在商品中的劳动，数额是固定的，买来的劳动力也具有确定的价值。"
+      "paragraphIndex": 7,
+      "text": "只要材料数量够用，不管它的价格是涨是跌，甚至像天然的土地和大海那样本身分文不值，都不会影响创造新价值和改变价值量的过程本身。"
     },
     {
       "id": "ch07-s01-n0042",
       "index": 41,
-      "paragraphIndex": 5,
-      "text": "但生产一开始，实际发挥作用的劳动力取代了预付的 90 英镑，活劳动取代了死劳动，不断进行的活动取代了静止的数额。"
+      "paragraphIndex": 8,
+      "text": "既然如此，我们就先把不变资本部分当作 0。"
     },
     {
       "id": "ch07-s01-n0043",
       "index": 42,
-      "paragraphIndex": 5,
-      "text": "结果，活劳动不但再生产出 v，还给它增加了一个 m。"
+      "paragraphIndex": 8,
+      "text": "这样一来，预付资本就从 c + v 简化为 v，产品总价值 c + v + m 也简化为新创造的价值 v + m。"
     },
     {
       "id": "ch07-s01-n0044",
       "index": 43,
-      "paragraphIndex": 5,
-      "text": "从资本主义生产的角度看，整个过程仿佛是那笔转化为劳动力的价值自己动了起来，过程和结果也都记在这笔价值名下。"
+      "paragraphIndex": 8,
+      "text": "已知整个生产过程持续付出的劳动一共创造出新价值 180 英镑，从中减去可变资本的价值 90 英镑，就得到剩余价值 90 英镑。"
     },
     {
       "id": "ch07-s01-n0045",
       "index": 44,
-      "paragraphIndex": 5,
-      "text": "因此，“90 英镑可变资本”或“自行增殖的价值”听起来虽然矛盾，表达的却正是资本主义生产本身包含的矛盾。"
+      "paragraphIndex": 8,
+      "text": "这 90 英镑（m）表示生产出来的剩余价值的绝对数额。"
     },
     {
       "id": "ch07-s01-n0046",
       "index": 45,
-      "paragraphIndex": 6,
-      "text": "起初，把不变资本当作 0 似乎很奇怪，但日常计算经常这样做。"
+      "paragraphIndex": 8,
+      "text": "但要看它的相对大小，也就是可变资本按多大比例实现了增殖，显然就得看剩余价值同可变资本的比值，用分数表示就是 m/v。"
     },
     {
       "id": "ch07-s01-n0047",
       "index": 46,
-      "paragraphIndex": 6,
-      "text": "比如，要计算英国从棉纺工业中得到的收益，首先就要扣除向美国、印度、埃及等地支付的棉花价款。"
+      "paragraphIndex": 8,
+      "text": "在上面的例子里，这个比值就是 90分之90 = 100百分号。"
     },
     {
       "id": "ch07-s01-n0048",
       "index": 47,
-      "paragraphIndex": 6,
-      "text": "也就是说，只是重新出现在产品价值中的那部分资本价值，会先从计算中排除。"
+      "paragraphIndex": 8,
+      "text": "我把可变资本这种按比例增殖的程度，或者说剩余价值的相对大小，叫作剩余价值率。"
     },
     {
       "id": "ch07-s01-n0049",
       "index": 48,
-      "paragraphIndex": 7,
-      "text": "剩余价值同预付总资本的比例当然也很重要，我们将在第三卷详细讨论。"
+      "paragraphIndex": 9,
+      "text": "算出了账面价值上的剩余价值率，接下来再从工人每天干活的时间来看同一笔账。"
     },
     {
       "id": "ch07-s01-n0050",
       "index": 49,
-      "paragraphIndex": 7,
-      "text": "不过，现在要考察的是剩余价值怎样产生，所以要单独看它同可变资本的关系。"
+      "paragraphIndex": 9,
+      "text": "前面已经看到，工人在劳动过程的前一段时间里，创造的价值只够抵偿自身劳动力的价值，也就是维持日常生活所需消费品的价值。"
     },
     {
       "id": "ch07-s01-n0051",
       "index": 50,
-      "paragraphIndex": 7,
-      "text": "资本家要让购买劳动力的那部分资本增殖，确实还必须把另一部分资本转化为生产资料。"
+      "paragraphIndex": 9,
+      "text": "在社会分工下，工人不直接生产自己吃穿的消费品，而是生产棉纱等特定商品，造出一笔等于他生活消费品价值、或等于买这些消费品所需金额的价值。"
     },
     {
       "id": "ch07-s01-n0052",
       "index": 51,
-      "paragraphIndex": 7,
-      "text": "可变资本要发挥作用，就必须按照劳动过程的技术要求，配备相应数量的不变资本。"
+      "paragraphIndex": 9,
+      "text": "每天要花多少工时造这笔价值，取决于他每天平均所需消费品的价值，也就是生产它们平均需要多少劳动时间。"
     },
     {
       "id": "ch07-s01-n0053",
       "index": 52,
-      "paragraphIndex": 7,
-      "text": "但化学反应需要曲颈瓶和其他容器，并不妨碍我们在分析反应本身时暂时不谈容器。"
+      "paragraphIndex": 9,
+      "text": "假如这些消费品平均包含 6 小时劳动，他就得平均每天干 6 小时才能造出同等价值。"
     },
     {
       "id": "ch07-s01-n0054",
       "index": 53,
-      "paragraphIndex": 7,
-      "text": "同样，只考察价值怎样创造和增加时，生产资料只是活劳动形成新价值时必须作用于其上的物质。"
+      "paragraphIndex": 9,
+      "text": "就算他不替资本家打工，而是独立给自己干活，只要其他条件不变，平均每天照样得干这么多时间，才能挣够维持生存和延续劳动力所需的消费品。"
     },
     {
       "id": "ch07-s01-n0055",
       "index": 54,
-      "paragraphIndex": 7,
-      "text": "它是棉花还是铁并不重要，本身价值多少也不重要。"
+      "paragraphIndex": 9,
+      "text": "不过在雇佣劳动下，工人在造出劳动力日价值（比如 3 先令）的这段时间里，造出的新价值只是抵偿资本家已付的劳动力价值，补回预付的可变资本，所以这段价值生产表现为原有价值的再生产。"
     },
     {
       "id": "ch07-s01-n0056",
       "index": 55,
-      "paragraphIndex": 7,
-      "text": "只要数量足够，能够承载生产中付出的劳动，它的价值上涨、下跌，甚至像土地和海洋一样本身没有价值，都不会改变价值的创造和增加。"
+      "paragraphIndex": 9,
+      "text": "我把工作日里用来完成这种再生产的那段劳动时间叫作必要劳动时间，把这段时间里付出的劳动叫作必要劳动。"
     },
     {
       "id": "ch07-s01-n0057",
       "index": 56,
-      "paragraphIndex": 8,
-      "text": "因此，我们先把不变资本 c 当作 0。"
+      "paragraphIndex": 9,
+      "text": "它之所以“必要”，有两层原因：对工人来说必要，是因为不管劳动采取什么社会形式，他都得靠它养活自己；对资本和资本主义世界来说同样必要，是因为工人的持续存在正是整个资本主义世界赖以存在的基础。"
     },
     {
       "id": "ch07-s01-n0058",
       "index": 57,
-      "paragraphIndex": 8,
-      "text": "这样，预付资本从 c+v 简化为 v，产品价值 c+v+m 也简化为新创造的价值 v+m。"
+      "paragraphIndex": 10,
+      "text": "再看劳动过程的第二段时间，也就是工人超出必要劳动的界限继续苦干的那段时间。"
     },
     {
       "id": "ch07-s01-n0059",
       "index": 58,
-      "paragraphIndex": 8,
-      "text": "假设整个生产过程中新创造的价值是 180 英镑，减去 90 英镑可变资本，就得到 90 英镑剩余价值。"
+      "paragraphIndex": 10,
+      "text": "这段时间同样要耗费他的劳动和体力，却不再为他自己形成分毫价值；它形成的是剩余价值，在资本家眼里就像“无中生有”变出来的宝贝一样迷人。"
     },
     {
       "id": "ch07-s01-n0060",
       "index": 59,
-      "paragraphIndex": 8,
-      "text": "这个 90 英镑表示剩余价值的绝对数量。"
+      "paragraphIndex": 10,
+      "text": "我把工作日里超出必要劳动的这段工作时间叫作剩余劳动时间，把这段时间里付出的劳动叫作剩余劳动。"
     },
     {
       "id": "ch07-s01-n0061",
       "index": 60,
-      "paragraphIndex": 8,
-      "text": "至于可变资本按多大比例实现了增殖，则要用剩余价值除以可变资本，即 m/v。"
+      "paragraphIndex": 10,
+      "text": "要真正看懂什么是价值，关键在于看清它无非是凝结在商品里的劳动时间，也就是转化成物品形态的劳动；同样，要真正看懂什么是剩余价值，关键也在于看清它无非是凝结起来的剩余劳动时间，也就是转化成物品形态的剩余劳动。"
     },
     {
       "id": "ch07-s01-n0062",
       "index": 61,
-      "paragraphIndex": 8,
-      "text": "在这个例子中，90分之90=100百分号。"
+      "paragraphIndex": 10,
+      "text": "历史上各种不同的社会经济形态，比如奴隶社会和雇佣劳动社会，其实都在从直接干活的劳动者身上榨取剩余劳动；它们之间的区别，只在于用什么方式把这份剩余劳动榨取出来。"
     },
     {
       "id": "ch07-s01-n0063",
       "index": 62,
-      "paragraphIndex": 8,
-      "text": "可变资本增殖的这个比例，也就是剩余价值的相对大小，我称为“剩余价值率”。"
+      "paragraphIndex": 11,
+      "text": "现在可以把价值账和时间账合到一起了。"
     },
     {
       "id": "ch07-s01-n0064",
       "index": 63,
-      "paragraphIndex": 9,
-      "text": "我们已经看到，在一部分劳动时间里，工人创造的价值只相当于自己劳动力的价值，也就是维持生活所需物品的价值。"
+      "paragraphIndex": 11,
+      "text": "可变资本的价值等于它买来的劳动力价值，而劳动力价值决定了工作日里必要劳动时间的长短；另一头，剩余价值又由工作日里超出必要劳动的那段剩余劳动时间决定。"
     },
     {
       "id": "ch07-s01-n0065",
       "index": 64,
-      "paragraphIndex": 9,
-      "text": "社会分工之下，他不会直接生产自己的生活资料，而是生产纱之类的特定商品。"
+      "paragraphIndex": 11,
+      "text": "由此可以推出：剩余价值同可变资本之比，正好等于剩余劳动同必要劳动之比，也就是："
     },
     {
       "id": "ch07-s01-n0066",
       "index": 65,
-      "paragraphIndex": 9,
-      "text": "商品中包含的一部分价值，等于他的生活资料价值，也等于购买这些生活资料所需的钱。"
+      "paragraphIndex": 12,
+      "text": "[\\text{剩余价值率 } \\frac{m}{v} = \\frac{\\text{剩余劳动}}{\\text{必要劳动}}]"
     },
     {
       "id": "ch07-s01-n0067",
       "index": 66,
-      "paragraphIndex": 9,
-      "text": "每天要用多少时间创造这部分价值，取决于日常生活资料的平均价值，也就是生产它们平均需要多少劳动时间。"
+      "paragraphIndex": 13,
+      "text": "这两个比率用不同形式表达了同一种关系：左边用已经凝结成商品价值的劳动来表示，右边用工人干活时正在付出的流动活劳动来表示。"
     },
     {
       "id": "ch07-s01-n0068",
       "index": 67,
-      "paragraphIndex": 9,
-      "text": "假如这些生活资料平均包含 6 小时劳动，工人每天就必须劳动 6 小时，才能创造出同等价值。"
+      "paragraphIndex": 14,
+      "text": "因此，剩余价值率准确表达了资本对劳动力的剥削程度，也就是资本家对工人的剥削程度。"
     },
     {
       "id": "ch07-s01-n0069",
       "index": 68,
-      "paragraphIndex": 9,
-      "text": "即使他不为资本家工作，而是独立为自己劳动，在其他条件不变时，也仍要用每天相同的时间来取得维持和延续自身生活所需的资料。"
+      "paragraphIndex": 15,
+      "text": "回到前面的例子：产品总价值是 410c + 90v + 90m = 590 英镑，预付总资本是 500 英镑。"
     },
     {
       "id": "ch07-s01-n0070",
       "index": 69,
-      "paragraphIndex": 9,
-      "text": "工人在这段时间里创造的价值，假设为 3 先令，只是补回资本家购买劳动力时已经支付的价值， 也就是补回预付的可变资本。"
+      "paragraphIndex": 15,
+      "text": "若照惯常算法，拿 90 英镑剩余价值除以 500 英镑总资本，算出的比率只有 18%。"
     },
     {
       "id": "ch07-s01-n0071",
       "index": 70,
-      "paragraphIndex": 9,
-      "text": "因此，这部分价值的生产表现为原有价值的再生产。"
+      "paragraphIndex": 15,
+      "text": "这种算法其实是把剩余价值率同利润率混为一谈了；18% 这个低数字，倒足以让凯里等鼓吹“劳资利益和谐”的经济学家感动不已。"
     },
     {
       "id": "ch07-s01-n0072",
       "index": 71,
-      "paragraphIndex": 9,
-      "text": "我把完成这种再生产所用的劳动时间称为“必要劳动时间”，把这段时间付出的劳动称为“必要劳动”。"
+      "paragraphIndex": 15,
+      "text": "实际上，剩余价值率既不是 m/C，也不是 m/(c+v)，而是 m/v；不是 500分之90，而是 90分之90 = 100百分号，是表面剥削程度的五倍多。"
     },
     {
       "id": "ch07-s01-n0073",
       "index": 72,
-      "paragraphIndex": 9,
-      "text": "对工人来说，这种劳动是必要的，因为无论劳动采取什么社会形式，他都必须维持自己的生活。"
+      "paragraphIndex": 15,
+      "text": "哪怕我们不知道工作日有几小时，不知道生产按天还是按周算，也不知道 90 英镑可变资本同时雇了多少工人，只要把剩余价值率 m/v 换算成“剩余劳动 ÷ 必要劳动”，就能精准看出工作日两部分的比例。"
     },
     {
       "id": "ch07-s01-n0074",
       "index": 73,
-      "paragraphIndex": 9,
-      "text": "对资本及其支配的世界来说，这种劳动同样必要，因为工人的持续存在是它们存在的基础。"
+      "paragraphIndex": 15,
+      "text": "比率为 100%，说明两部分时间相等：工人半天为自己干活，另半天白白为资本家干活。"
     },
     {
       "id": "ch07-s01-n0075",
       "index": 74,
-      "paragraphIndex": 10,
-      "text": "工人完成必要劳动以后，劳动过程还会继续。"
+      "paragraphIndex": 16,
+      "text": "总结一下计算剩余价值率的方法：第一步，从产品总价值里把只是重新露面的不变资本价值当作 0 扣掉，剩下的就是生产商品时真正新创造的价值；第二步，已知剩余价值，就从新创造的价值里减去它得出可变资本，反过来已知可变资本，就减去可变资本得出剩余价值；第三步，拿剩余价值除以可变资本，算出 m/v。"
     },
     {
       "id": "ch07-s01-n0076",
       "index": 75,
-      "paragraphIndex": 10,
-      "text": "这段时间同样耗费他的劳动力，却不再为他形成任何价值，而是形成剩余价值。"
+      "paragraphIndex": 17,
+      "text": "这套算法本身虽然简单，但背后的思路对读者来说可能还比较陌生，下面拿两个实际算例把它练熟。"
     },
     {
       "id": "ch07-s01-n0077",
       "index": 76,
-      "paragraphIndex": 10,
-      "text": "在资本家眼里，这份剩余价值仿佛无中生有，带着十足的诱惑向他招手。"
+      "paragraphIndex": 18,
+      "text": "先看一家配有 10,000 枚纱锭的走锭纺纱厂。"
     },
     {
       "id": "ch07-s01-n0078",
       "index": 77,
-      "paragraphIndex": 10,
-      "text": "我把这部分工作时间称为“剩余劳动时间”，把其中付出的劳动称为“剩余劳动”。"
+      "paragraphIndex": 18,
+      "text": "它用美国棉花纺 32 支棉纱，每枚纱锭每周纺 1 磅纱。"
     },
     {
       "id": "ch07-s01-n0079",
       "index": 78,
-      "paragraphIndex": 10,
-      "text": "要理解一般的价值，关键是把它看成凝结在商品中的劳动时间，也就是已经化为物的劳动。"
+      "paragraphIndex": 18,
+      "text": "加工损耗率 6%，每周投入 10,600 磅棉花，纺出 10,000 磅棉纱和 600 磅废棉。"
     },
     {
       "id": "ch07-s01-n0080",
       "index": 79,
-      "paragraphIndex": 10,
-      "text": "要理解剩余价值，关键同样是把它看成凝结起来的剩余劳动时间，也就是已经化为物的剩余劳动。"
+      "paragraphIndex": 18,
+      "text": "1871 年 4 月，棉花每磅 74分之3 便士，10,600 磅共 82,150 便士，约合 342 英镑〔译者注：英国旧币 1 英镑 = 20 先令 = 240 便士，1 先令 = 12 便士；82,150 便士除以 240 约合 342 英镑。"
     },
     {
       "id": "ch07-s01-n0081",
       "index": 80,
-      "paragraphIndex": 10,
-      "text": "不同经济社会之间的区别，就在于它们以什么方式从直接生产者那里榨取剩余劳动。"
+      "paragraphIndex": 18,
+      "text": "〕。"
     },
     {
       "id": "ch07-s01-n0082",
       "index": 81,
-      "paragraphIndex": 10,
-      "text": "例如，奴隶社会和雇佣劳动社会的区别，就在这里。"
+      "paragraphIndex": 18,
+      "text": "10,000 枚纱锭连同粗纺机和蒸汽机平均每枚 1 英镑，总值 10,000 英镑；年折旧 10% 共 1,000 英镑，折合每周 20 英镑。"
     },
     {
       "id": "ch07-s01-n0083",
       "index": 82,
-      "paragraphIndex": 11,
-      "text": "可变资本的价值等于它所购买的劳动力价值，而劳动力价值决定工作日中的必要劳动时间。"
+      "paragraphIndex": 18,
+      "text": "厂房年租金 300 英镑，折合每周 6 英镑。"
     },
     {
       "id": "ch07-s01-n0084",
       "index": 83,
-      "paragraphIndex": 11,
-      "text": "剩余价值则由工作日中超出必要劳动的部分决定。"
+      "paragraphIndex": 18,
+      "text": "烧煤按蒸汽机实测功率算，每“指示马力”每小时耗煤 4 磅，全厂 100 指示马力、每周开足 60 小时，连同厂房取暖每周共需 11 吨煤；每吨 8 先令 6 便士，每周煤钱约 42分之1 英镑，加煤气每周 1 英镑、机油每周 42分之1 英镑，辅助材料每周共 10 英镑。"
     },
     {
       "id": "ch07-s01-n0085",
       "index": 84,
-      "paragraphIndex": 11,
-      "text": "因此，剩余价值同可变资本的比例，等于剩余劳动同必要劳动的比例："
+      "paragraphIndex": 18,
+      "text": "把棉花 342、机器折旧 20、厂房租金 6 和辅助材料 10 英镑相加，每周转入产品的不变资本共 378 英镑；工人工资（可变资本）每周 52 英镑，两项总投入共 430 英镑。"
     },
     {
       "id": "ch07-s01-n0086",
       "index": 85,
-      "paragraphIndex": 12,
-      "text": "这两个比率表达的是同一种关系。"
+      "paragraphIndex": 18,
+      "text": "另一头，棉纱每磅卖 124分之1 便士，10,000 磅共 122,500 便士，约合产品总价值 510 英镑。"
     },
     {
       "id": "ch07-s01-n0087",
       "index": 86,
-      "paragraphIndex": 12,
-      "text": "左边用已经凝结为价值的劳动来表示，右边用正在进行的劳动来表示。"
+      "paragraphIndex": 18,
+      "text": "按常规总账算，510 英镑减总投入 430 英镑，每周剩余价值是 80 英镑；按前面的三步法算，先从产品总价值 510 英镑里把未参与本周新价值创造的 378 英镑不变资本当作 0 扣掉，剩下本周新创造的价值 132 英镑，再减去 52 英镑可变资本（v），同样得出剩余价值（m）80 英镑，最后算出剩余价值率 m/v = 52分之80 = 15313分之11百分号。"
     },
     {
       "id": "ch07-s01-n0088",
       "index": 87,
-      "paragraphIndex": 13,
-      "text": "所以，剩余价值率准确表示了资本对劳动力的剥削程度，也就是资本家对工人的剥削程度。"
+      "paragraphIndex": 18,
+      "text": "若按平均每天工作 10 小时分摊，必要劳动同剩余劳动的比例是 52 比 80，约分后是 13 比 20，合起来共 33 份：必要劳动时间占 33分之13，即 333分之31 小时（不到 4 小时）；剩余劳动时间占 33分之20，即 633分之2 小时（超过 6 小时）。"
     },
     {
       "id": "ch07-s01-n0089",
       "index": 88,
-      "paragraphIndex": 14,
-      "text": "按照前面的例子，产品价值是 410c+90v+90m 英镑，预付资本是 500 英镑。"
+      "paragraphIndex": 19,
+      "text": "再看第二个算例。"
     },
     {
       "id": "ch07-s01-n0090",
       "index": 89,
-      "paragraphIndex": 14,
-      "text": "如果按通常的算法，用 90 英镑剩余价值除以 500 英镑总资本，得到的“剩余价值率”只有 18%。"
+      "paragraphIndex": 19,
+      "text": "英国学者雅各布对 1815 年的一英亩麦田做过一项估算：当时英国谷物按“夸特”和“蒲式耳”计量，1 夸特合 8 蒲式耳；他假定小麦每夸特卖 80 先令，也就是每蒲式耳 10 先令，每英亩平均收 22 蒲式耳，算下来每英亩总收入就是 220 先令，按 20 先令合 1 英镑折算，正好是 11 英镑。"
     },
     {
       "id": "ch07-s01-n0091",
       "index": 90,
-      "paragraphIndex": 14,
-      "text": "这种算法其实把剩余价值率同利润率混在了一起；18% 这个低数字，或许会让凯里等鼓吹社会利益和谐的人深受感动。"
+      "paragraphIndex": 19,
+      "text": "他列的下面这份账单，事先把好些收支项目互相抵消过了，算得很粗糙，不过用来说明我们这里的算法已经足够。"
     },
     {
       "id": "ch07-s01-n0092",
       "index": 91,
-      "paragraphIndex": 14,
-      "text": "真正的剩余价值率不是 m/C，也不是 m/(c+v)，而是 m/v。"
+      "paragraphIndex": 20,
+      "text": "每英亩麦田的价值生产账目如下（满 20 先令进为 1 英镑，左右两栏合计正好 11 英镑）："
     },
     {
       "id": "ch07-s01-n0093",
       "index": 92,
-      "paragraphIndex": 14,
-      "text": "因此，这里的计算不是 500分之90，而是 90分之90=100百分号，是表面剥削程度的五倍多。"
+      "paragraphIndex": 21,
+      "text": "这里照样假定产品的价格等于它的价值。"
     },
     {
       "id": "ch07-s01-n0094",
       "index": 93,
-      "paragraphIndex": 14,
-      "text": "我们虽然还不知道工作日究竟有多长，生产过程按天还是按周计算，也不知道 90 英镑可变资本同时雇用了多少工人，但剩余价值率可以换算成“剩余劳动/必要劳动”，所以仍能准确显示工作日两部分的比例。"
+      "paragraphIndex": 21,
+      "text": "在这份账单里，剩余价值被分列在利润、利息、什一税等不同名目底下；这些名目眼下跟我们无关，直接加到一起，就得到剩余价值 3 英镑 11 先令。"
     },
     {
       "id": "ch07-s01-n0095",
       "index": 94,
-      "paragraphIndex": 14,
-      "text": "比率为 100%，说明二者时间相等：工人半天为自己劳动，另外半天为资本家劳动。"
+      "paragraphIndex": 21,
+      "text": "买种子和肥料花的 3 英镑 19 先令属于不变资本，我们照例把它当作 0 扣掉。"
     },
     {
       "id": "ch07-s01-n0096",
       "index": 95,
-      "paragraphIndex": 15,
-      "text": "计算剩余价值率的方法可以概括如下。"
+      "paragraphIndex": 21,
+      "text": "剩下的预付可变资本（工资）是 3 英镑 10 先令，而生产过程中造出来的新价值是 3 英镑 10 先令加 3 英镑 11 先令。"
     },
     {
       "id": "ch07-s01-n0097",
       "index": 96,
-      "paragraphIndex": 15,
-      "text": "先从产品总价值中扣除只是重新出现的不变资本价值，剩下的就是商品生产过程中真正新创造的价值。"
+      "paragraphIndex": 21,
+      "text": "因此："
     },
     {
       "id": "ch07-s01-n0098",
       "index": 97,
-      "paragraphIndex": 15,
-      "text": "已知剩余价值时，从这笔新价值中减去剩余价值，就得到可变资本。"
+      "paragraphIndex": 22,
+      "text": "[\\frac{m}{v} = \\frac{3\\text{ 英镑 }11\\text{ 先令}}{3\\text{ 英镑 }10\\text{ 先令}} > 100%]"
     },
     {
       "id": "ch07-s01-n0099",
       "index": 98,
-      "paragraphIndex": 15,
-      "text": "反过来，已知可变资本时，把它从新价值中减去，就得到剩余价值。"
-    },
-    {
-      "id": "ch07-s01-n0100",
-      "index": 99,
-      "paragraphIndex": 15,
-      "text": "二者都知道以后，最后一步就是用剩余价值除以可变资本，计算 m/v。"
-    },
-    {
-      "id": "ch07-s01-n0101",
-      "index": 100,
-      "paragraphIndex": 16,
-      "text": "这种方法虽然简单，它背后的看问题方式却可能让读者感到陌生。"
-    },
-    {
-      "id": "ch07-s01-n0102",
-      "index": 101,
-      "paragraphIndex": 16,
-      "text": "下面用几个例子把这种看法练熟。"
-    },
-    {
-      "id": "ch07-s01-n0103",
-      "index": 102,
-      "paragraphIndex": 17,
-      "text": "先看一家拥有一万枚走锭纺纱机锭子的工厂。"
-    },
-    {
-      "id": "ch07-s01-n0104",
-      "index": 103,
-      "paragraphIndex": 17,
-      "text": "它用美国棉花纺 32 支纱，每枚锭子每周生产一磅纱。"
-    },
-    {
-      "id": "ch07-s01-n0105",
-      "index": 104,
-      "paragraphIndex": 17,
-      "text": "加工损耗为 6%，所以每周投入 10,600 磅棉花，产出 10,000 磅纱和 600 磅废料。"
-    },
-    {
-      "id": "ch07-s01-n0106",
-      "index": 105,
-      "paragraphIndex": 17,
-      "text": "1871 年 4 月，棉花每磅 7¾ 便士，10,600 磅共约 342 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0107",
-      "index": 106,
-      "paragraphIndex": 17,
-      "text": "一万枚锭子连同粗纺设备和蒸汽机，每枚价值 1 英镑，总值一万英镑。"
-    },
-    {
-      "id": "ch07-s01-n0108",
-      "index": 107,
-      "paragraphIndex": 17,
-      "text": "每年损耗 10%，即 1000 英镑，折合每周 20 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0109",
-      "index": 108,
-      "paragraphIndex": 17,
-      "text": "厂房年租金 300 英镑，折合每周 6 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0110",
-      "index": 109,
-      "paragraphIndex": 17,
-      "text": "煤炭按每指示马力每小时 4 磅、100 马力、每周 60 小时计算，连同厂房取暖共需 11 吨。"
-    },
-    {
-      "id": "ch07-s01-n0111",
-      "index": 110,
-      "paragraphIndex": 17,
-      "text": "每吨 8 先令 6 便士，每周约花 4½ 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0112",
-      "index": 111,
-      "paragraphIndex": 17,
-      "text": "煤气每周 1 英镑，机油 4½ 英镑，因此各种辅助材料每周合计 10 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0113",
-      "index": 112,
-      "paragraphIndex": 17,
-      "text": "每周转移到产品中的不变资本价值总计 378 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0114",
-      "index": 113,
-      "paragraphIndex": 17,
-      "text": "工资每周 52 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0115",
-      "index": 114,
-      "paragraphIndex": 17,
-      "text": "纱每磅售价 12¼ 便士，10,000 磅共值 510 英镑，所以剩余价值为 510-430=80 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0116",
-      "index": 115,
-      "paragraphIndex": 17,
-      "text": "计算新创造的价值时，把没有参与本周价值创造的 378 英镑不变资本当作 0，剩下 132=52v+80m 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0117",
-      "index": 116,
-      "paragraphIndex": 17,
-      "text": "因此，剩余价值率为 52分之80=15313分之11百分号。"
-    },
-    {
-      "id": "ch07-s01-n0118",
-      "index": 117,
-      "paragraphIndex": 17,
-      "text": "如果平均工作日为 10 小时，必要劳动时间就是 333分之31 小时，剩余劳动时间就是 633分之2 小时。"
-    },
-    {
-      "id": "ch07-s01-n0119",
-      "index": 118,
-      "paragraphIndex": 18,
-      "text": "雅各布对 1815 年英国农业作过一项估算。"
-    },
-    {
-      "id": "ch07-s01-n0120",
-      "index": 119,
-      "paragraphIndex": 18,
-      "text": "他假定小麦每夸特售价 80 先令，每英亩平均收获 22 蒲式耳，因此每英亩收入 11 英镑。"
-    },
-    {
-      "id": "ch07-s01-n0121",
-      "index": 120,
-      "paragraphIndex": 18,
-      "text": "下面这份账目预先把几个项目互相抵消过，算得很粗糙，但足够说明这里的方法。"
-    },
-    {
-      "id": "ch07-s01-n0122",
-      "index": 121,
-      "paragraphIndex": 19,
-      "text": "每英亩的价值生产如下："
-    },
-    {
-      "id": "ch07-s01-n0123",
-      "index": 122,
-      "paragraphIndex": 20,
-      "text": "这里仍然假定产品价格等于产品价值。"
-    },
-    {
-      "id": "ch07-s01-n0124",
-      "index": 123,
-      "paragraphIndex": 20,
-      "text": "剩余价值被分列为利润、利息、什一税等项目，但这些名称同当前计算无关。"
-    },
-    {
-      "id": "ch07-s01-n0125",
-      "index": 124,
-      "paragraphIndex": 20,
-      "text": "把它们加在一起，剩余价值共 3 英镑 11 先令。"
-    },
-    {
-      "id": "ch07-s01-n0126",
-      "index": 125,
-      "paragraphIndex": 20,
-      "text": "种子和肥料共 3 英镑 19 先令，属于不变资本，计算时把它当作 0。"
-    },
-    {
-      "id": "ch07-s01-n0127",
-      "index": 126,
-      "paragraphIndex": 20,
-      "text": "剩下的预付可变资本是 3 英镑 10 先令，而生产过程中形成的新价值是 3 英镑 10 先令 +3 英镑 11 先令。"
-    },
-    {
-      "id": "ch07-s01-n0128",
-      "index": 127,
-      "paragraphIndex": 20,
-      "text": "因此："
-    },
-    {
-      "id": "ch07-s01-n0129",
-      "index": 128,
-      "paragraphIndex": 21,
-      "text": "这说明工人把工作日的一半以上用来生产剩余价值，随后不同的人又各找借口，把这份剩余价值分掉。"
+      "paragraphIndex": 23,
+      "text": "这说明，农业工人把每天一半以上的干活时间都用来生产剩余价值，随后各色人等再搬出五花八门的借口，把这份剩余价值瓜分掉。"
     }
-  ],
-  "audioManifestPath": "/audio/ch07-s01-v2-audio-70f170228ec0/manifest.json"
+  ]
 }

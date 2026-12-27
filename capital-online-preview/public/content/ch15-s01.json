@@ -1,504 +1,377 @@
 {
   "unitId": "ch15-s01",
   "chapterId": "ch15",
-  "versionId": "ch15-s01-v1",
-  "translationSha256": "5292ee9e565344cb65ae48e82daab438d71ade259c90fd9b1a036b743ee7ae56",
+  "versionId": "ch15-s01-v2",
+  "translationSha256": "3e4c0ce4e7fe4e32c699518d2d10c9bd21e478fb2d956242af25dde7c9a4cce1",
   "title": "工作日的长度和劳动强度不变，劳动生产力可变",
-  "html": "<p>劳动力的价值，取决于一个普通工人维持正常生活通常需要的各种生活必需品值多少钱。在一个社会的一定时期内，这些生活必需品的具体形式虽然可能变化，但总量是既定的，因此这里把它看作不变量。会变化的是这批生活必需品的价值。除此以外，还有两个因素会影响劳动力的价值。一是培养劳动力所需的费用，它会随着生产方式变化。二是劳动力本身的自然差别，例如男性和女性、成年人与未成年人之间的差别。生产方式也决定社会怎样使用这些不同的劳动力，而这会大大改变工人家庭维持和延续自身所需的费用，也会影响成年男性劳动力的价值。不过，下面的分析暂不考虑这两个因素。<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup></p>\n<p>我们还作两个假设：第一，商品都按价值出售。第二，劳动力的价格有时可以高于它的价值，但绝不会低于它的价值。</p>\n<p>在这些假设下，劳动力的价格和剩余价值各有多大，取决于三个因素。第一，工作日有多长，也就是劳动持续的时间。第二，劳动的正常强度，也就是人在一定时间内付出多少劳动。第三，劳动生产力，也就是同样多的劳动在同样长的时间里能生产多少产品。这三个因素可以形成很多组合：一个不变、两个变化，两个不变、一个变化，或者三个同时变化。几个因素同时变化时，变化的幅度和方向还可能不同。下面只分析其中的主要组合。</p>\n<p>在本节的条件下，劳动力价值和剩余价值受三个规律支配。</p>\n<p>第一，工作日的长度既定时，无论劳动生产力怎样变化，这一天创造的价值总额始终不变。生产力的变化只会改变产品的数量，进而改变每件商品的价格。</p>\n<p>例如，一个十二小时工作日创造的价值总额是6先令。劳动生产力提高或降低，会使这一天生产的有用物品增多或减少，但价值总额仍是6先令，只是分摊到更多或更少的商品上。</p>\n<p>第二，劳动力价值和剩余价值朝相反方向变化。劳动生产力提高，会降低劳动力价值并增加剩余价值。劳动生产力下降，则会产生相反的结果。</p>\n<p>一个十二小时工作日创造的价值总额始终是同一个数，例如6先令。它由两部分组成：一部分是剩余价值，另一部分是劳动力价值，由工人创造的等额价值补回。既然总额不变，其中一部分增加，另一部分就必然减少。劳动力价值不可能从3先令升到4先令，而剩余价值不从3先令降到2先令。反过来也一样，剩余价值从3先令升到4先令时，劳动力价值必然从3先令降到2先令。因此，在这种条件下，无论劳动力价值还是剩余价值，只要绝对数额发生变化，它们在总额中所占的比例就会同时变化。两者不可能同时上升或同时下降。</p>\n<p>劳动力价值要下降、剩余价值要上升，劳动生产力就必须提高。例如，要让劳动力价值从3先令降到2先令，生产原来那批生活必需品所需的时间就必须从6小时缩短到4小时。反过来，要让劳动力价值从3先令升到4先令，劳动生产力就必须下降，使原来6小时能生产的生活必需品需要8小时才能生产。可见，劳动生产力提高会降低劳动力价值，从而增加剩余价值。劳动生产力下降则会提高劳动力价值，从而减少剩余价值。</p>\n<p>李嘉图在表述这条规律时忽略了一点：剩余价值或剩余劳动发生变化时，劳动力价值或必要劳动会朝相反方向变化，但双方变化的比例并不相同。它们增加和减少的是同一个绝对数额，各自变化的百分比却取决于变化以前工作日怎样分割。假定劳动力价值原来是4先令，必要劳动是8小时，剩余价值是2先令，剩余劳动是4小时。劳动生产力提高以后，劳动力价值降到3先令，必要劳动降到6小时，剩余价值便升到3先令，剩余劳动升到6小时。一边减少、另一边增加的，都是2小时或1先令。但劳动力价值从4先令降到3先令，下降了四分之一，也就是25%。与此同时，剩余价值从2先令升到3先令，增加了一半，也就是50%。所以，劳动生产力发生同样的变化时，工作日中原来属于剩余劳动的部分越小，剩余价值变化的百分比就越大。这个部分原来越大，变化的百分比就越小。</p>\n<p>第三，剩余价值的增减，永远是劳动力价值朝相反方向变化的结果，而不是这种变化的原因。<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup></p>\n<p>这是因为，在这里的条件下，工作日长度不变，创造的价值总额也不变。剩余价值一变，劳动力价值就必须朝相反方向变化，而劳动力价值只有在劳动生产力变化时才会变化。因此，剩余价值的任何变化，都来自劳动力价值朝相反方向的变化。前面已经看到，劳动力价值和剩余价值的绝对数额要发生变化，它们各自在总额中所占的比例也必然变化。现在还可以进一步得出：只要两者的相对比例发生变化，劳动力价值的绝对数额就一定发生了变化。</p>\n<p>按照第三条规律，剩余价值要发生变化，必须先由劳动生产力的变化引起劳动力价值变化。剩余价值最多能变到什么程度，取决于劳动力的新价值。不过，即使具备了让这条规律发挥作用的条件，实际价格也可能停在中间。比如，劳动生产力提高，使劳动力价值从4先令降到3先令，必要劳动从8小时降到6小时，劳动力的价格却可能只降到3先令8便士、3先令6便士或3先令2便士等。这样，剩余价值就只升到2先令4便士、2先令6便士或2先令10便士等。劳动力价格最低可以降到3先令，但实际降到什么程度，取决于资本施加的压力和工人抵抗的力量哪一边更强。</p>\n<p>劳动力的价值由一定数量的生活必需品的价值决定。劳动生产力变化时，变化的是这些生活必需品的价值，不是它们的数量。生产力提高以后，工人和资本家得到的有用物品可以按同一比例增加，而劳动力价格和剩余价值之间的数量关系不必改变。假定劳动力价值原来是3先令，必要劳动是6小时，剩余价值也是3先令，剩余劳动也是6小时。如果劳动生产力提高一倍，而工作日仍按原来的比例分割，劳动力价格和剩余价值都会保持不变，只是两者各自对应的有用物品增加一倍，而每件物品的价值相应减半。劳动力的价格虽然不变，却已经高于它的新价值。它的新价值是1先令6便士。如果劳动力价格有所下降，却没有降到这个最低值，而只降到2先令10便士或2先令6便士等，这个降低了的价格仍然可以买到越来越多的生活必需品。这样，随着劳动生产力提高，劳动力价格可以不断下降，而工人得到的生活必需品仍可不断增加。但同剩余价值相比，劳动力价值所占的比例会不断下降，工人和资本家的生活状况也会越拉越开。<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup></p>\n<p>最早严密表述以上三条规律的是李嘉图。不过，他的论述有两个缺陷。第一，他把这些规律成立所需的特殊条件，当成资本主义生产中理所当然、普遍而且唯一的条件。他没有考虑工作日长度和劳动强度会发生变化，于是劳动生产力自然成了唯一的变量。第二个缺陷对他的分析影响更大。他和其他经济学家一样，从未把剩余价值本身作为独立对象来研究，而总是直接研究利润、地租等具体形式。因此，他把剩余价值率的规律同利润率的规律混在了一起。前面说过，利润率是剩余价值同预付总资本的比率，剩余价值率则是剩余价值同资本中可变部分的比率。假定预付总资本为500英镑，记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span>。其中原料、劳动工具等共400英镑，记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span>，工资100英镑，记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>，剩余价值也是100英镑，记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>。那么，剩余价值率是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">/</mi><mn>100</mn><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">m/v=100/100=100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">100/100</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span>，利润率则是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>C</mi><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">/</mi><mn>500</mn><mo>=</mo><mn>20</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">m/C=100/500=20\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">100/500</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">20%</span></span></span></span>。而且，利润率还可能受一些完全不影响剩余价值率的因素影响。本书第三卷会证明：同一个剩余价值率可以表现为各种不同的利润率。在一定条件下，不同的剩余价值率也可以表现为同一个利润率。</p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>这里当然也不包括第281页讨论的情况。（德文第三版注） <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>麦克库洛赫等人为这第三条规律加上了一个荒唐的补充：如果取消资本家原来要缴纳的税，劳动力价值不必下降，剩余价值也可以增加。取消这类税，丝毫不会改变产业资本家直接从工人身上榨取的剩余价值总量。它改变的只是资本家把多少剩余价值装进自己口袋，又要拿出多少同别人分享。因此，它完全不改变劳动力价值和剩余价值之间的关系。麦克库洛赫提出的这个“例外”，只能证明他没有理解这条规律。在把李嘉图庸俗化时，他像萨伊把亚当·斯密庸俗化时一样，经常遭遇这种不幸。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>“工业生产力发生变化时，同样多的劳动和资本会生产更多或更少的产品。工资所占的比例显然可以变化，而这个比例代表的实际数量保持不变。实际数量也可以变化，而比例保持不变。”（《政治经济学纲要》等，第67页） <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
+  "html": "<p>前面分别考察了绝对剩余价值和相对剩余价值的生产；这一章把它们合起来，算一算劳动力价格和剩余价值怎样随生产条件变化。进入本节的第一种情况前，我们先定下全章通用的前提。首先，劳动力的价值取决于普通工人维持正常生活通常需要的那批生活必需品值多少钱。在特定社会的特定时期，这批必需品的花样虽可能变化，总量却是固定的；会变的只是这批必需品本身的价值。此外还有两个因素会影响劳动力价值：一是随生产方式变化的培养费用；二是男女老少的自然差别，生产方式决定怎样搭配使用这些不同劳动力，从而大大改变工人全家的养家费用和成年男工的劳动力价值。不过下面的分析先撇开这两个因素<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup>，只看那批固定数量的生活必需品本身的价值变化。</p>\n<p>其次，我们再定两条买卖上的假设：第一，所有商品都按自身价值出售；第二，劳动力的价格有时可以高于它的价值，但绝不会跌到它的价值以下。</p>\n<p>在这些前提下，前面的分析已经表明，劳动力价格和剩余价值的相对大小取决于三个因素：第一，工作日的长度，也就是劳动持续的时间；第二，正常的劳动强度，也就是一定时间里干得有多紧、付出多少劳动；第三，劳动生产力，也就是在不同生产条件下，同样多的劳动在同样长的时间里能造出多少产品。显然，这三个因素可以排出许多组合：一个不变、两个变化，两个不变、一个变化，或者三个同时变化；几个因素同时变化时，各自变化的幅度和方向还可以不同。本章下面各节只分析其中最主要的组合。</p>\n<p>先看本节的第一种组合：工作日的长度和劳动强度都固定不变，只有劳动生产力在变化。在这个条件下，劳动力的价值和剩余价值受三条规律支配。</p>\n<p>第一条规律：只要工作日的长度和劳动强度固定不变，不管劳动生产力怎么变，每天新创造的价值总额始终不变。道理很简单：新创造的价值只看付出了多少劳动；每天干活的时间和强度没变，付出的总劳动量就没变，凝结出来的总价值自然也不变。生产力变化只会让同样多的劳动造出更多或更少的商品，使每件商品分摊到的价值（以及按价值出售的价格）跟着变低或变高。</p>\n<p>比如，一个12小时工作日新创造的价值是6先令（英国旧币1英镑合20先令，1先令合12便士）。不管劳动生产力升降使当天造出的有用物品变多还是变少，新创造的价值总额照旧是6先令，只是分摊到更多或更少的商品上。</p>\n<p>第二条规律：劳动力的价值和剩余价值永远朝相反方向变化。劳动生产力提高，劳动力价值就下降，剩余价值就增加；劳动生产力下降，结果正好相反。</p>\n<p>先看为什么两者必定向相反方向变化。12小时工作日新创造的价值总额是个固定数，比如6先令。它等于两部分之和：一部分是工人创造出来补回自身劳动力价值的等额价值，另一部分是剩余价值。总额固定，分成两部分，任何一部分要增加，另一部分就必然减少。劳动力价值从3先令涨到4先令，剩余价值就必定从3先令降到2先令；反过来，剩余价值从3先令涨到4先令，劳动力价值也必定从3先令降到2先令。因此，在总价值固定的条件下，两边绝不可能同涨同跌，只能一增一减；这样一来，不管劳动力价值还是剩余价值，只要任何一方的绝对数额变了，双方的相对比例（比如从3∶3变成4∶2）也必定同时改变。</p>\n<p>再看劳动生产力怎样牵动这两头。工人每天所需的生活必需品数量固定，因此除非劳动生产力提高，否则劳动力价值不会下降，剩余价值也不会增加。拿上面的例子说，劳动力价值要从3先令降到2先令，劳动生产力就必须提高，使原来花6小时造出的那批生活必需品，现在4小时就能造出。反过来，劳动力价值要从3先令涨到4先令，也必定是因为劳动生产力下降，原来6小时造出的那批生活必需品现在得花8小时。可见，劳动生产力提高会降低劳动力价值，从而增加剩余价值；劳动生产力下降则会提高劳动力价值，从而减少剩余价值。</p>\n<p>不过，李嘉图在表述这条规律时漏掉了一点：剩余价值（或剩余劳动）与劳动力价值（或必要劳动）虽然反向变动，两边变动的百分比却并不相同。两边一加一减的绝对数额完全一样，但各自增减的百分比还要看原基数有多大，取决于生产力变化前工作日原本怎样划分。假定在12小时工作日里，原来劳动力价值是4先令（必要劳动8小时），剩余价值是2先令（剩余劳动4小时）；生产力提高后，劳动力价值降到3先令（必要劳动6小时），剩余价值便涨到3先令（剩余劳动6小时）。一边减少、另一边增加的，都是2小时或1先令；但按各自原基数算百分比就大不相同了：劳动力价值从4先令降到3先令，降了四分之一，即25%；剩余价值却从2先令涨到3先令，涨了一半，即50%。因此，劳动生产力发生同样的变化时，工作日里原本属于剩余价值的那部分越小，剩余价值增减的百分比就越大；原本那部分越大，增减的百分比就越小。</p>\n<p>第三条规律：剩余价值的增加或减少，永远是劳动力价值相应减少或增加的结果，绝不是原因<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup>。</p>\n<p>道理很清楚：在本节条件下，工作日总长固定，每天新创造的价值总额也固定；剩余价值每变一分，劳动力价值就朝反方向变一分，而劳动力价值只在劳动生产力变化时才会变。可见，剩余价值的任何增减，源头都只能是劳动力价值先反向变化，绝不能倒果为因。不仅剩余价值的数额增减如此，它和劳动力价值之间的相对比例也是如此。前面讲第二条规律时说过，只要任何一方的数额变了，两者的比例就必定跟着变；现在反过来看，两者的比例要想改变，前提也必定是劳动力价值的绝对数额先发生变化。毕竟这里工时和强度都固定，每天创造的总价值没法做大，不能像延长工时那样，在劳动力价值不变时靠做大总价值来改写两者的比例。</p>\n<p>按照第三条规律，剩余价值的变化，以劳动生产力先引起劳动力价值变化为前提，劳动力新的价值界限也就划定了剩余价值变动的上限。不过前面假设过，劳动力的价格可以高于它的价值；因此就算规律起作用的条件具备，劳动力的实际价格也未必一步跌到底，中间可能出现各种过渡落点。比如在一天新创造的6先令总价值里，生产力提高使劳动力价值从4先令降到3先令（必要劳动从8小时降到6小时），但劳动力的价格可能只降到3先令8便士、3先令6便士或3先令2便士等；按1先令合12便士从6先令总额里扣除，剩余价值就只从2先令涨到2先令4便士、2先令6便士或2先令10便士等。劳动力价格下跌的底线是3先令，实际跌到哪一步，要看资本压价的压力和工人反抗的力量在天平两头谁更重。</p>\n<p>顺着这一点往下看，就能看清劳动力的价格（也就是工人到手的货币工资）涨跌同实际生活水平的关系。决定劳动力价值的是一定量生活必需品的价值；随劳动生产力变化的，只是这批基准必需品的价值，不是它们的数量。但如果生产力提高后，劳动力的价格没有一路跌到底，工人实际买到的实物数量反而能增加；甚至在劳动力价格和剩余价值分文不变时，工人和资本家拿到的实物数量也能按同一比例增长。先看账面金额不变的情况：假定原来劳动力价值是3先令（必要劳动6小时），剩余价值也是3先令（剩余劳动6小时）；若劳动生产力翻倍、单件商品价格减半，而一天创造的6先令在工资和剩余价值之间的分配不变，两边拿到的就仍是3先令，只是各自换来的有用物品都多了一倍。这时买齐原来那批必需品只需一半的钱，劳动力的新价值已降到1先令6便士；劳动力的价格虽停在3先令没变，实际已高出它的新价值。再看价格下跌但没跌到底的情况：若劳动力的价格没跌到1先令6便士的底线，而是降到2先令10便士、2先令6便士等（剩余价值相应涨到3先令2便士、3先令6便士等），由于物价减半，这个跌低了的价格依然能买到比过去更多的生活必需品。这样，在劳动生产力不断提高时，劳动力的价格可以持续下跌，工人实际买到的生活必需品数量却同时持续增加；但相对而言，跟不断扩大的剩余价值相比，工人实际分到的这份工资在总价值中所占的比重仍在持续下降，工人和资本家之间的生活鸿沟也就越拉越大<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup>。</p>\n<p>回过头来看，最早严密总结出以上三条规律的人是李嘉图，但他的论述有两个严重缺陷。第一，他把这三条规律成立所需的特殊条件，当成了资本主义生产中理所当然、普遍适用甚至唯一存在的条件。在他眼里，工作日的长度和劳动强度都不会变化，于是劳动生产力自然就成了唯一的变量。第二，也是把他的分析扭曲得更厉害的一点：他和其他经济学家一样，从来没有撇开利润、地租这些具体形式，单独研究纯粹的剩余价值本身，结果把剩余价值率的规律直接同利润率的规律混在了一起。前面说过，剩余价值率是剩余价值同可变资本这部分的比率，而利润率则是剩余价值同预付总资本的比率。假定一笔500英镑的总资本（记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">C</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span>）分成两部分：原料、劳动工具等不变资本共400英镑（记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">c</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">c</span></span></span></span>），付工资的可变资本100英镑（记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span>）；再假定剩余价值是100英镑（记作 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span>）。那么，剩余价值率是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>v</mi><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">/</mi><mn>100</mn><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">m/v = 100/100 = 100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">100/100</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span>，利润率却是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi mathvariant=\"normal\">/</mi><mi>C</mi><mo>=</mo><mn>100</mn><mi mathvariant=\"normal\">/</mi><mn>500</mn><mo>=</mo><mn>20</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">m/C = 100/500 = 20\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord\">/</span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">100/500</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">20%</span></span></span></span>。不仅如此，既然利润率要把生产资料本钱也算进分母，它显然还会受许多根本不影响剩余价值率的因素左右。后面在本书第三卷里我将证明：同一个剩余价值率，可以表现为各种高低不同的利润率；而在一定条件下，不同的剩余价值率，也可以表现为同一个利润率。</p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>德文第三版编者注：第十章讨论过的那种特殊情况，也就是个别资本家抢先提高劳动生产力、靠个别价值低于社会价值暂时赚取超额剩余价值的情况，这里当然也排除在外。——恩格斯 <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>针对这第三条规律，麦克库洛赫等人硬添了一条荒唐的补充：要是免掉资本家原先要交的税，就算劳动力价值不降，剩余价值也能增加。其实，免掉这类税，丝毫不会改变产业资本家第一手从工人身上榨出来的剩余价值总量；它改变的只是资本家把多少剩余价值揣进自己口袋、又得拿出多少分给第三方，因此丝毫不改变劳动力价值和剩余价值之间的比例关系。麦克库洛赫搬出来的这个“例外”，恰恰暴露了他压根没读懂这条规律。他在把李嘉图学说庸俗化时常出这种洋相，就像萨伊把亚当·斯密学说庸俗化时老闹笑话一样。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>“当工业生产效率发生变化，同样多的劳动和资本造出更多或更少的产品时，工资在总产出中所占的比例显然可以改变，但工人实际分到的实物数量保持不变；反过来，工人分到的实物数量也可以改变，而工资占总产出的比例保持不变。”（《政治经济学大纲》，第67页。） <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
   "headings": [],
   "sentences": [
     {
       "id": "ch15-s01-n0001",
       "index": 0,
       "paragraphIndex": 0,
-      "text": "劳动力的价值，取决于一个普通工人维持正常生活通常需要的各种生活必需品值多少钱。"
+      "text": "前面分别考察了绝对剩余价值和相对剩余价值的生产；这一章把它们合起来，算一算劳动力价格和剩余价值怎样随生产条件变化。"
     },
     {
       "id": "ch15-s01-n0002",
       "index": 1,
       "paragraphIndex": 0,
-      "text": "在一个社会的一定时期内，这些生活必需品的具体形式虽然可能变化，但总量是既定的，因此这里把它看作不变量。"
+      "text": "进入本节的第一种情况前，我们先定下全章通用的前提。"
     },
     {
       "id": "ch15-s01-n0003",
       "index": 2,
       "paragraphIndex": 0,
-      "text": "会变化的是这批生活必需品的价值。"
+      "text": "首先，劳动力的价值取决于普通工人维持正常生活通常需要的那批生活必需品值多少钱。"
     },
     {
       "id": "ch15-s01-n0004",
       "index": 3,
       "paragraphIndex": 0,
-      "text": "除此以外，还有两个因素会影响劳动力的价值。"
+      "text": "在特定社会的特定时期，这批必需品的花样虽可能变化，总量却是固定的；会变的只是这批必需品本身的价值。"
     },
     {
       "id": "ch15-s01-n0005",
       "index": 4,
       "paragraphIndex": 0,
-      "text": "一是培养劳动力所需的费用，它会随着生产方式变化。"
+      "text": "此外还有两个因素会影响劳动力价值：一是随生产方式变化的培养费用；二是男女老少的自然差别，生产方式决定怎样搭配使用这些不同劳动力，从而大大改变工人全家的养家费用和成年男工的劳动力价值。"
     },
     {
       "id": "ch15-s01-n0006",
       "index": 5,
       "paragraphIndex": 0,
-      "text": "二是劳动力本身的自然差别，例如男性和女性、成年人与未成年人之间的差别。"
+      "text": "不过下面的分析先撇开这两个因素，只看那批固定数量的生活必需品本身的价值变化。"
     },
     {
       "id": "ch15-s01-n0007",
       "index": 6,
-      "paragraphIndex": 0,
-      "text": "生产方式也决定社会怎样使用这些不同的劳动力，而这会大大改变工人家庭维持和延续自身所需的费用，也会影响成年男性劳动力的价值。"
+      "paragraphIndex": 1,
+      "text": "其次，我们再定两条买卖上的假设：第一，所有商品都按自身价值出售；第二，劳动力的价格有时可以高于它的价值，但绝不会跌到它的价值以下。"
     },
     {
       "id": "ch15-s01-n0008",
       "index": 7,
-      "paragraphIndex": 0,
-      "text": "不过，下面的分析暂不考虑这两个因素。"
+      "paragraphIndex": 2,
+      "text": "在这些前提下，前面的分析已经表明，劳动力价格和剩余价值的相对大小取决于三个因素：第一，工作日的长度，也就是劳动持续的时间；第二，正常的劳动强度，也就是一定时间里干得有多紧、付出多少劳动；第三，劳动生产力，也就是在不同生产条件下，同样多的劳动在同样长的时间里能造出多少产品。"
     },
     {
       "id": "ch15-s01-n0009",
       "index": 8,
-      "paragraphIndex": 1,
-      "text": "我们还作两个假设：第一，商品都按价值出售。"
+      "paragraphIndex": 2,
+      "text": "显然，这三个因素可以排出许多组合：一个不变、两个变化，两个不变、一个变化，或者三个同时变化；几个因素同时变化时，各自变化的幅度和方向还可以不同。"
     },
     {
       "id": "ch15-s01-n0010",
       "index": 9,
-      "paragraphIndex": 1,
-      "text": "第二，劳动力的价格有时可以高于它的价值，但绝不会低于它的价值。"
+      "paragraphIndex": 2,
+      "text": "本章下面各节只分析其中最主要的组合。"
     },
     {
       "id": "ch15-s01-n0011",
       "index": 10,
-      "paragraphIndex": 2,
-      "text": "在这些假设下，劳动力的价格和剩余价值各有多大，取决于三个因素。"
+      "paragraphIndex": 3,
+      "text": "先看本节的第一种组合：工作日的长度和劳动强度都固定不变，只有劳动生产力在变化。"
     },
     {
       "id": "ch15-s01-n0012",
       "index": 11,
-      "paragraphIndex": 2,
-      "text": "第一，工作日有多长，也就是劳动持续的时间。"
+      "paragraphIndex": 3,
+      "text": "在这个条件下，劳动力的价值和剩余价值受三条规律支配。"
     },
     {
       "id": "ch15-s01-n0013",
       "index": 12,
-      "paragraphIndex": 2,
-      "text": "第二，劳动的正常强度，也就是人在一定时间内付出多少劳动。"
+      "paragraphIndex": 4,
+      "text": "第一条规律：只要工作日的长度和劳动强度固定不变，不管劳动生产力怎么变，每天新创造的价值总额始终不变。"
     },
     {
       "id": "ch15-s01-n0014",
       "index": 13,
-      "paragraphIndex": 2,
-      "text": "第三，劳动生产力，也就是同样多的劳动在同样长的时间里能生产多少产品。"
+      "paragraphIndex": 4,
+      "text": "道理很简单：新创造的价值只看付出了多少劳动；每天干活的时间和强度没变，付出的总劳动量就没变，凝结出来的总价值自然也不变。"
     },
     {
       "id": "ch15-s01-n0015",
       "index": 14,
-      "paragraphIndex": 2,
-      "text": "这三个因素可以形成很多组合：一个不变、两个变化，两个不变、一个变化，或者三个同时变化。"
+      "paragraphIndex": 4,
+      "text": "生产力变化只会让同样多的劳动造出更多或更少的商品，使每件商品分摊到的价值（以及按价值出售的价格）跟着变低或变高。"
     },
     {
       "id": "ch15-s01-n0016",
       "index": 15,
-      "paragraphIndex": 2,
-      "text": "几个因素同时变化时，变化的幅度和方向还可能不同。"
+      "paragraphIndex": 5,
+      "text": "比如，一个12小时工作日新创造的价值是6先令（英国旧币1英镑合20先令，1先令合12便士）。"
     },
     {
       "id": "ch15-s01-n0017",
       "index": 16,
-      "paragraphIndex": 2,
-      "text": "下面只分析其中的主要组合。"
+      "paragraphIndex": 5,
+      "text": "不管劳动生产力升降使当天造出的有用物品变多还是变少，新创造的价值总额照旧是6先令，只是分摊到更多或更少的商品上。"
     },
     {
       "id": "ch15-s01-n0018",
       "index": 17,
-      "paragraphIndex": 3,
-      "text": "在本节的条件下，劳动力价值和剩余价值受三个规律支配。"
+      "paragraphIndex": 6,
+      "text": "第二条规律：劳动力的价值和剩余价值永远朝相反方向变化。"
     },
     {
       "id": "ch15-s01-n0019",
       "index": 18,
-      "paragraphIndex": 4,
-      "text": "第一，工作日的长度既定时，无论劳动生产力怎样变化，这一天创造的价值总额始终不变。"
+      "paragraphIndex": 6,
+      "text": "劳动生产力提高，劳动力价值就下降，剩余价值就增加；劳动生产力下降，结果正好相反。"
     },
     {
       "id": "ch15-s01-n0020",
       "index": 19,
-      "paragraphIndex": 4,
-      "text": "生产力的变化只会改变产品的数量，进而改变每件商品的价格。"
+      "paragraphIndex": 7,
+      "text": "先看为什么两者必定向相反方向变化。"
     },
     {
       "id": "ch15-s01-n0021",
       "index": 20,
-      "paragraphIndex": 5,
-      "text": "例如，一个十二小时工作日创造的价值总额是6先令。"
+      "paragraphIndex": 7,
+      "text": "12小时工作日新创造的价值总额是个固定数，比如6先令。"
     },
     {
       "id": "ch15-s01-n0022",
       "index": 21,
-      "paragraphIndex": 5,
-      "text": "劳动生产力提高或降低，会使这一天生产的有用物品增多或减少，但价值总额仍是6先令，只是分摊到更多或更少的商品上。"
+      "paragraphIndex": 7,
+      "text": "它等于两部分之和：一部分是工人创造出来补回自身劳动力价值的等额价值，另一部分是剩余价值。"
     },
     {
       "id": "ch15-s01-n0023",
       "index": 22,
-      "paragraphIndex": 6,
-      "text": "第二，劳动力价值和剩余价值朝相反方向变化。"
+      "paragraphIndex": 7,
+      "text": "总额固定，分成两部分，任何一部分要增加，另一部分就必然减少。"
     },
     {
       "id": "ch15-s01-n0024",
       "index": 23,
-      "paragraphIndex": 6,
-      "text": "劳动生产力提高，会降低劳动力价值并增加剩余价值。"
+      "paragraphIndex": 7,
+      "text": "劳动力价值从3先令涨到4先令，剩余价值就必定从3先令降到2先令；反过来，剩余价值从3先令涨到4先令，劳动力价值也必定从3先令降到2先令。"
     },
     {
       "id": "ch15-s01-n0025",
       "index": 24,
-      "paragraphIndex": 6,
-      "text": "劳动生产力下降，则会产生相反的结果。"
+      "paragraphIndex": 7,
+      "text": "因此，在总价值固定的条件下，两边绝不可能同涨同跌，只能一增一减；这样一来，不管劳动力价值还是剩余价值，只要任何一方的绝对数额变了，双方的相对比例（比如从3∶3变成4∶2）也必定同时改变。"
     },
     {
       "id": "ch15-s01-n0026",
       "index": 25,
-      "paragraphIndex": 7,
-      "text": "一个十二小时工作日创造的价值总额始终是同一个数，例如6先令。"
+      "paragraphIndex": 8,
+      "text": "再看劳动生产力怎样牵动这两头。"
     },
     {
       "id": "ch15-s01-n0027",
       "index": 26,
-      "paragraphIndex": 7,
-      "text": "它由两部分组成：一部分是剩余价值，另一部分是劳动力价值，由工人创造的等额价值补回。"
+      "paragraphIndex": 8,
+      "text": "工人每天所需的生活必需品数量固定，因此除非劳动生产力提高，否则劳动力价值不会下降，剩余价值也不会增加。"
     },
     {
       "id": "ch15-s01-n0028",
       "index": 27,
-      "paragraphIndex": 7,
-      "text": "既然总额不变，其中一部分增加，另一部分就必然减少。"
+      "paragraphIndex": 8,
+      "text": "拿上面的例子说，劳动力价值要从3先令降到2先令，劳动生产力就必须提高，使原来花6小时造出的那批生活必需品，现在4小时就能造出。"
     },
     {
       "id": "ch15-s01-n0029",
       "index": 28,
-      "paragraphIndex": 7,
-      "text": "劳动力价值不可能从3先令升到4先令，而剩余价值不从3先令降到2先令。"
+      "paragraphIndex": 8,
+      "text": "反过来，劳动力价值要从3先令涨到4先令，也必定是因为劳动生产力下降，原来6小时造出的那批生活必需品现在得花8小时。"
     },
     {
       "id": "ch15-s01-n0030",
       "index": 29,
-      "paragraphIndex": 7,
-      "text": "反过来也一样，剩余价值从3先令升到4先令时，劳动力价值必然从3先令降到2先令。"
+      "paragraphIndex": 8,
+      "text": "可见，劳动生产力提高会降低劳动力价值，从而增加剩余价值；劳动生产力下降则会提高劳动力价值，从而减少剩余价值。"
     },
     {
       "id": "ch15-s01-n0031",
       "index": 30,
-      "paragraphIndex": 7,
-      "text": "因此，在这种条件下，无论劳动力价值还是剩余价值，只要绝对数额发生变化，它们在总额中所占的比例就会同时变化。"
+      "paragraphIndex": 9,
+      "text": "不过，李嘉图在表述这条规律时漏掉了一点：剩余价值（或剩余劳动）与劳动力价值（或必要劳动）虽然反向变动，两边变动的百分比却并不相同。"
     },
     {
       "id": "ch15-s01-n0032",
       "index": 31,
-      "paragraphIndex": 7,
-      "text": "两者不可能同时上升或同时下降。"
+      "paragraphIndex": 9,
+      "text": "两边一加一减的绝对数额完全一样，但各自增减的百分比还要看原基数有多大，取决于生产力变化前工作日原本怎样划分。"
     },
     {
       "id": "ch15-s01-n0033",
       "index": 32,
-      "paragraphIndex": 8,
-      "text": "劳动力价值要下降、剩余价值要上升，劳动生产力就必须提高。"
+      "paragraphIndex": 9,
+      "text": "假定在12小时工作日里，原来劳动力价值是4先令（必要劳动8小时），剩余价值是2先令（剩余劳动4小时）；生产力提高后，劳动力价值降到3先令（必要劳动6小时），剩余价值便涨到3先令（剩余劳动6小时）。"
     },
     {
       "id": "ch15-s01-n0034",
       "index": 33,
-      "paragraphIndex": 8,
-      "text": "例如，要让劳动力价值从3先令降到2先令，生产原来那批生活必需品所需的时间就必须从6小时缩短到4小时。"
+      "paragraphIndex": 9,
+      "text": "一边减少、另一边增加的，都是2小时或1先令；但按各自原基数算百分比就大不相同了：劳动力价值从4先令降到3先令，降了四分之一，即25%；剩余价值却从2先令涨到3先令，涨了一半，即50%。"
     },
     {
       "id": "ch15-s01-n0035",
       "index": 34,
-      "paragraphIndex": 8,
-      "text": "反过来，要让劳动力价值从3先令升到4先令，劳动生产力就必须下降，使原来6小时能生产的生活必需品需要8小时才能生产。"
+      "paragraphIndex": 9,
+      "text": "因此，劳动生产力发生同样的变化时，工作日里原本属于剩余价值的那部分越小，剩余价值增减的百分比就越大；原本那部分越大，增减的百分比就越小。"
     },
     {
       "id": "ch15-s01-n0036",
       "index": 35,
-      "paragraphIndex": 8,
-      "text": "可见，劳动生产力提高会降低劳动力价值，从而增加剩余价值。"
+      "paragraphIndex": 10,
+      "text": "第三条规律：剩余价值的增加或减少，永远是劳动力价值相应减少或增加的结果，绝不是原因。"
     },
     {
       "id": "ch15-s01-n0037",
       "index": 36,
-      "paragraphIndex": 8,
-      "text": "劳动生产力下降则会提高劳动力价值，从而减少剩余价值。"
+      "paragraphIndex": 11,
+      "text": "道理很清楚：在本节条件下，工作日总长固定，每天新创造的价值总额也固定；剩余价值每变一分，劳动力价值就朝反方向变一分，而劳动力价值只在劳动生产力变化时才会变。"
     },
     {
       "id": "ch15-s01-n0038",
       "index": 37,
-      "paragraphIndex": 9,
-      "text": "李嘉图在表述这条规律时忽略了一点：剩余价值或剩余劳动发生变化时，劳动力价值或必要劳动会朝相反方向变化，但双方变化的比例并不相同。"
+      "paragraphIndex": 11,
+      "text": "可见，剩余价值的任何增减，源头都只能是劳动力价值先反向变化，绝不能倒果为因。"
     },
     {
       "id": "ch15-s01-n0039",
       "index": 38,
-      "paragraphIndex": 9,
-      "text": "它们增加和减少的是同一个绝对数额，各自变化的百分比却取决于变化以前工作日怎样分割。"
+      "paragraphIndex": 11,
+      "text": "不仅剩余价值的数额增减如此，它和劳动力价值之间的相对比例也是如此。"
     },
     {
       "id": "ch15-s01-n0040",
       "index": 39,
-      "paragraphIndex": 9,
-      "text": "假定劳动力价值原来是4先令，必要劳动是8小时，剩余价值是2先令，剩余劳动是4小时。"
+      "paragraphIndex": 11,
+      "text": "前面讲第二条规律时说过，只要任何一方的数额变了，两者的比例就必定跟着变；现在反过来看，两者的比例要想改变，前提也必定是劳动力价值的绝对数额先发生变化。"
     },
     {
       "id": "ch15-s01-n0041",
       "index": 40,
-      "paragraphIndex": 9,
-      "text": "劳动生产力提高以后，劳动力价值降到3先令，必要劳动降到6小时，剩余价值便升到3先令，剩余劳动升到6小时。"
+      "paragraphIndex": 11,
+      "text": "毕竟这里工时和强度都固定，每天创造的总价值没法做大，不能像延长工时那样，在劳动力价值不变时靠做大总价值来改写两者的比例。"
     },
     {
       "id": "ch15-s01-n0042",
       "index": 41,
-      "paragraphIndex": 9,
-      "text": "一边减少、另一边增加的，都是2小时或1先令。"
+      "paragraphIndex": 12,
+      "text": "按照第三条规律，剩余价值的变化，以劳动生产力先引起劳动力价值变化为前提，劳动力新的价值界限也就划定了剩余价值变动的上限。"
     },
     {
       "id": "ch15-s01-n0043",
       "index": 42,
-      "paragraphIndex": 9,
-      "text": "但劳动力价值从4先令降到3先令，下降了四分之一，也就是25%。"
+      "paragraphIndex": 12,
+      "text": "不过前面假设过，劳动力的价格可以高于它的价值；因此就算规律起作用的条件具备，劳动力的实际价格也未必一步跌到底，中间可能出现各种过渡落点。"
     },
     {
       "id": "ch15-s01-n0044",
       "index": 43,
-      "paragraphIndex": 9,
-      "text": "与此同时，剩余价值从2先令升到3先令，增加了一半，也就是50%。"
+      "paragraphIndex": 12,
+      "text": "比如在一天新创造的6先令总价值里，生产力提高使劳动力价值从4先令降到3先令（必要劳动从8小时降到6小时），但劳动力的价格可能只降到3先令8便士、3先令6便士或3先令2便士等；按1先令合12便士从6先令总额里扣除，剩余价值就只从2先令涨到2先令4便士、2先令6便士或2先令10便士等。"
     },
     {
       "id": "ch15-s01-n0045",
       "index": 44,
-      "paragraphIndex": 9,
-      "text": "所以，劳动生产力发生同样的变化时，工作日中原来属于剩余劳动的部分越小，剩余价值变化的百分比就越大。"
+      "paragraphIndex": 12,
+      "text": "劳动力价格下跌的底线是3先令，实际跌到哪一步，要看资本压价的压力和工人反抗的力量在天平两头谁更重。"
     },
     {
       "id": "ch15-s01-n0046",
       "index": 45,
-      "paragraphIndex": 9,
-      "text": "这个部分原来越大，变化的百分比就越小。"
+      "paragraphIndex": 13,
+      "text": "顺着这一点往下看，就能看清劳动力的价格（也就是工人到手的货币工资）涨跌同实际生活水平的关系。"
     },
     {
       "id": "ch15-s01-n0047",
       "index": 46,
-      "paragraphIndex": 10,
-      "text": "第三，剩余价值的增减，永远是劳动力价值朝相反方向变化的结果，而不是这种变化的原因。"
+      "paragraphIndex": 13,
+      "text": "决定劳动力价值的是一定量生活必需品的价值；随劳动生产力变化的，只是这批基准必需品的价值，不是它们的数量。"
     },
     {
       "id": "ch15-s01-n0048",
       "index": 47,
-      "paragraphIndex": 11,
-      "text": "这是因为，在这里的条件下，工作日长度不变，创造的价值总额也不变。"
+      "paragraphIndex": 13,
+      "text": "但如果生产力提高后，劳动力的价格没有一路跌到底，工人实际买到的实物数量反而能增加；甚至在劳动力价格和剩余价值分文不变时，工人和资本家拿到的实物数量也能按同一比例增长。"
     },
     {
       "id": "ch15-s01-n0049",
       "index": 48,
-      "paragraphIndex": 11,
-      "text": "剩余价值一变，劳动力价值就必须朝相反方向变化，而劳动力价值只有在劳动生产力变化时才会变化。"
+      "paragraphIndex": 13,
+      "text": "先看账面金额不变的情况：假定原来劳动力价值是3先令（必要劳动6小时），剩余价值也是3先令（剩余劳动6小时）；若劳动生产力翻倍、单件商品价格减半，而一天创造的6先令在工资和剩余价值之间的分配不变，两边拿到的就仍是3先令，只是各自换来的有用物品都多了一倍。"
     },
     {
       "id": "ch15-s01-n0050",
       "index": 49,
-      "paragraphIndex": 11,
-      "text": "因此，剩余价值的任何变化，都来自劳动力价值朝相反方向的变化。"
+      "paragraphIndex": 13,
+      "text": "这时买齐原来那批必需品只需一半的钱，劳动力的新价值已降到1先令6便士；劳动力的价格虽停在3先令没变，实际已高出它的新价值。"
     },
     {
       "id": "ch15-s01-n0051",
       "index": 50,
-      "paragraphIndex": 11,
-      "text": "前面已经看到，劳动力价值和剩余价值的绝对数额要发生变化，它们各自在总额中所占的比例也必然变化。"
+      "paragraphIndex": 13,
+      "text": "再看价格下跌但没跌到底的情况：若劳动力的价格没跌到1先令6便士的底线，而是降到2先令10便士、2先令6便士等（剩余价值相应涨到3先令2便士、3先令6便士等），由于物价减半，这个跌低了的价格依然能买到比过去更多的生活必需品。"
     },
     {
       "id": "ch15-s01-n0052",
       "index": 51,
-      "paragraphIndex": 11,
-      "text": "现在还可以进一步得出：只要两者的相对比例发生变化，劳动力价值的绝对数额就一定发生了变化。"
+      "paragraphIndex": 13,
+      "text": "这样，在劳动生产力不断提高时，劳动力的价格可以持续下跌，工人实际买到的生活必需品数量却同时持续增加；但相对而言，跟不断扩大的剩余价值相比，工人实际分到的这份工资在总价值中所占的比重仍在持续下降，工人和资本家之间的生活鸿沟也就越拉越大。"
     },
     {
       "id": "ch15-s01-n0053",
       "index": 52,
-      "paragraphIndex": 12,
-      "text": "按照第三条规律，剩余价值要发生变化，必须先由劳动生产力的变化引起劳动力价值变化。"
+      "paragraphIndex": 14,
+      "text": "回过头来看，最早严密总结出以上三条规律的人是李嘉图，但他的论述有两个严重缺陷。"
     },
     {
       "id": "ch15-s01-n0054",
       "index": 53,
-      "paragraphIndex": 12,
-      "text": "剩余价值最多能变到什么程度，取决于劳动力的新价值。"
+      "paragraphIndex": 14,
+      "text": "第一，他把这三条规律成立所需的特殊条件，当成了资本主义生产中理所当然、普遍适用甚至唯一存在的条件。"
     },
     {
       "id": "ch15-s01-n0055",
       "index": 54,
-      "paragraphIndex": 12,
-      "text": "不过，即使具备了让这条规律发挥作用的条件，实际价格也可能停在中间。"
+      "paragraphIndex": 14,
+      "text": "在他眼里，工作日的长度和劳动强度都不会变化，于是劳动生产力自然就成了唯一的变量。"
     },
     {
       "id": "ch15-s01-n0056",
       "index": 55,
-      "paragraphIndex": 12,
-      "text": "比如，劳动生产力提高，使劳动力价值从4先令降到3先令，必要劳动从8小时降到6小时，劳动力的价格却可能只降到3先令8便士、3先令6便士或3先令2便士等。"
+      "paragraphIndex": 14,
+      "text": "第二，也是把他的分析扭曲得更厉害的一点：他和其他经济学家一样，从来没有撇开利润、地租这些具体形式，单独研究纯粹的剩余价值本身，结果把剩余价值率的规律直接同利润率的规律混在了一起。"
     },
     {
       "id": "ch15-s01-n0057",
       "index": 56,
-      "paragraphIndex": 12,
-      "text": "这样，剩余价值就只升到2先令4便士、2先令6便士或2先令10便士等。"
+      "paragraphIndex": 14,
+      "text": "前面说过，剩余价值率是剩余价值同可变资本这部分的比率，而利润率则是剩余价值同预付总资本的比率。"
     },
     {
       "id": "ch15-s01-n0058",
       "index": 57,
-      "paragraphIndex": 12,
-      "text": "劳动力价格最低可以降到3先令，但实际降到什么程度，取决于资本施加的压力和工人抵抗的力量哪一边更强。"
+      "paragraphIndex": 14,
+      "text": "假定一笔500英镑的总资本（记作 C）分成两部分：原料、劳动工具等不变资本共400英镑（记作 c），付工资的可变资本100英镑（记作 v）；再假定剩余价值是100英镑（记作 m）。"
     },
     {
       "id": "ch15-s01-n0059",
       "index": 58,
-      "paragraphIndex": 13,
-      "text": "劳动力的价值由一定数量的生活必需品的价值决定。"
+      "paragraphIndex": 14,
+      "text": "那么，剩余价值率是 m/v = 100分之100 = 100百分号，利润率却是 m/C = 500分之100 = 20百分号。"
     },
     {
       "id": "ch15-s01-n0060",
       "index": 59,
-      "paragraphIndex": 13,
-      "text": "劳动生产力变化时，变化的是这些生活必需品的价值，不是它们的数量。"
+      "paragraphIndex": 14,
+      "text": "不仅如此，既然利润率要把生产资料本钱也算进分母，它显然还会受许多根本不影响剩余价值率的因素左右。"
     },
     {
       "id": "ch15-s01-n0061",
       "index": 60,
-      "paragraphIndex": 13,
-      "text": "生产力提高以后，工人和资本家得到的有用物品可以按同一比例增加，而劳动力价格和剩余价值之间的数量关系不必改变。"
-    },
-    {
-      "id": "ch15-s01-n0062",
-      "index": 61,
-      "paragraphIndex": 13,
-      "text": "假定劳动力价值原来是3先令，必要劳动是6小时，剩余价值也是3先令，剩余劳动也是6小时。"
-    },
-    {
-      "id": "ch15-s01-n0063",
-      "index": 62,
-      "paragraphIndex": 13,
-      "text": "如果劳动生产力提高一倍，而工作日仍按原来的比例分割，劳动力价格和剩余价值都会保持不变，只是两者各自对应的有用物品增加一倍，而每件物品的价值相应减半。"
-    },
-    {
-      "id": "ch15-s01-n0064",
-      "index": 63,
-      "paragraphIndex": 13,
-      "text": "劳动力的价格虽然不变，却已经高于它的新价值。"
-    },
-    {
-      "id": "ch15-s01-n0065",
-      "index": 64,
-      "paragraphIndex": 13,
-      "text": "它的新价值是1先令6便士。"
-    },
-    {
-      "id": "ch15-s01-n0066",
-      "index": 65,
-      "paragraphIndex": 13,
-      "text": "如果劳动力价格有所下降，却没有降到这个最低值，而只降到2先令10便士或2先令6便士等，这个降低了的价格仍然可以买到越来越多的生活必需品。"
-    },
-    {
-      "id": "ch15-s01-n0067",
-      "index": 66,
-      "paragraphIndex": 13,
-      "text": "这样，随着劳动生产力提高，劳动力价格可以不断下降，而工人得到的生活必需品仍可不断增加。"
-    },
-    {
-      "id": "ch15-s01-n0068",
-      "index": 67,
-      "paragraphIndex": 13,
-      "text": "但同剩余价值相比，劳动力价值所占的比例会不断下降，工人和资本家的生活状况也会越拉越开。"
-    },
-    {
-      "id": "ch15-s01-n0069",
-      "index": 68,
       "paragraphIndex": 14,
-      "text": "最早严密表述以上三条规律的是李嘉图。"
-    },
-    {
-      "id": "ch15-s01-n0070",
-      "index": 69,
-      "paragraphIndex": 14,
-      "text": "不过，他的论述有两个缺陷。"
-    },
-    {
-      "id": "ch15-s01-n0071",
-      "index": 70,
-      "paragraphIndex": 14,
-      "text": "第一，他把这些规律成立所需的特殊条件，当成资本主义生产中理所当然、普遍而且唯一的条件。"
-    },
-    {
-      "id": "ch15-s01-n0072",
-      "index": 71,
-      "paragraphIndex": 14,
-      "text": "他没有考虑工作日长度和劳动强度会发生变化，于是劳动生产力自然成了唯一的变量。"
-    },
-    {
-      "id": "ch15-s01-n0073",
-      "index": 72,
-      "paragraphIndex": 14,
-      "text": "第二个缺陷对他的分析影响更大。"
-    },
-    {
-      "id": "ch15-s01-n0074",
-      "index": 73,
-      "paragraphIndex": 14,
-      "text": "他和其他经济学家一样，从未把剩余价值本身作为独立对象来研究，而总是直接研究利润、地租等具体形式。"
-    },
-    {
-      "id": "ch15-s01-n0075",
-      "index": 74,
-      "paragraphIndex": 14,
-      "text": "因此，他把剩余价值率的规律同利润率的规律混在了一起。"
-    },
-    {
-      "id": "ch15-s01-n0076",
-      "index": 75,
-      "paragraphIndex": 14,
-      "text": "前面说过，利润率是剩余价值同预付总资本的比率，剩余价值率则是剩余价值同资本中可变部分的比率。"
-    },
-    {
-      "id": "ch15-s01-n0077",
-      "index": 76,
-      "paragraphIndex": 14,
-      "text": "假定预付总资本为500英镑，记作 C。"
-    },
-    {
-      "id": "ch15-s01-n0078",
-      "index": 77,
-      "paragraphIndex": 14,
-      "text": "其中原料、劳动工具等共400英镑，记作 c，工资100英镑，记作 v，剩余价值也是100英镑，记作 m。"
-    },
-    {
-      "id": "ch15-s01-n0079",
-      "index": 78,
-      "paragraphIndex": 14,
-      "text": "那么，剩余价值率是 m/v=100分之100=100百分号，利润率则是 m/C=500分之100=20百分号。"
-    },
-    {
-      "id": "ch15-s01-n0080",
-      "index": 79,
-      "paragraphIndex": 14,
-      "text": "而且，利润率还可能受一些完全不影响剩余价值率的因素影响。"
-    },
-    {
-      "id": "ch15-s01-n0081",
-      "index": 80,
-      "paragraphIndex": 14,
-      "text": "本书第三卷会证明：同一个剩余价值率可以表现为各种不同的利润率。"
-    },
-    {
-      "id": "ch15-s01-n0082",
-      "index": 81,
-      "paragraphIndex": 14,
-      "text": "在一定条件下，不同的剩余价值率也可以表现为同一个利润率。"
+      "text": "后面在本书第三卷里我将证明：同一个剩余价值率，可以表现为各种高低不同的利润率；而在一定条件下，不同的剩余价值率，也可以表现为同一个利润率。"
     }
-  ],
-  "audioManifestPath": "/audio/ch15-s01-v1-audio-e81fc6c91ddd/manifest.json"
+  ]
 }

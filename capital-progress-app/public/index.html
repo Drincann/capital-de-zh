@@ -162,6 +162,15 @@
         border-right: 1px solid var(--line);
         background: var(--catalog);
       }
+      @media (min-width: 901px) {
+        .catalog {
+          position: sticky;
+          top: 0;
+          max-height: 100vh;
+          overflow-y: auto;
+          align-self: start;
+        }
+      }
       .catalog-toolbar {
         position: sticky;
         z-index: 10;
@@ -403,6 +412,341 @@
 
       .reader { min-height: 510px; padding: 40px 46px 64px; }
       .reader-inner { max-width: 760px; margin: 0 auto; }
+      .reader-inner.is-wide { max-width: 1280px; }
+      .catalog-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 0 22px;
+        border-bottom: 1px solid var(--line);
+        background: var(--surface);
+      }
+      .catalog-filter-btn {
+        padding: 10px 0 9px;
+        border: 0;
+        border-bottom: 2px solid transparent;
+        color: var(--muted);
+        background: transparent;
+        font-size: 11px;
+        cursor: pointer;
+      }
+      .catalog-filter-btn:hover { color: var(--ink); }
+      .catalog-filter-btn.active {
+        color: var(--ink);
+        border-color: var(--accent);
+        font-weight: 600;
+      }
+      .reader-heading {
+        min-width: 0;
+        display: grid;
+        gap: 5px;
+      }
+      .reader-subtitle {
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 7px;
+        color: var(--muted);
+        font: 12px/1.45 var(--sans);
+      }
+      .small-action.primary-action {
+        border-color: var(--ink);
+        color: var(--paper);
+        background: var(--ink);
+      }
+      .small-action.primary-action:hover {
+        background: color-mix(in srgb, var(--ink) 86%, var(--accent));
+      }
+      .notes-summary {
+        display: grid;
+        gap: 8px;
+        margin: 0 0 26px;
+        padding: 13px 16px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--catalog);
+        font: 13px/1.7 var(--sans);
+      }
+      .notes-summary-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .notes-summary-head strong {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--ink);
+      }
+      .text-link-btn {
+        padding: 0;
+        border: 0;
+        color: var(--muted);
+        background: transparent;
+        font: 11.5px/1.4 var(--sans);
+        cursor: pointer;
+      }
+      .text-link-btn:hover {
+        color: var(--ink);
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+      }
+      .notes-summary-body {
+        color: var(--muted);
+        line-height: 1.72;
+      }
+      .note-inline {
+        display: grid;
+        gap: 3px;
+        margin: 10px 0 16px;
+        padding: 9px 12px;
+        border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+        border-radius: 5px;
+        background: var(--catalog);
+        font: 12px/1.68 var(--sans);
+        color: var(--muted);
+      }
+      .note-inline strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .note-inline-ref {
+        margin-left: 6px;
+        color: var(--faint);
+        font-weight: 400;
+      }
+      .feedback-panel {
+        display: grid;
+        gap: 10px;
+        margin: -12px 0 26px;
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--catalog);
+        font: 12.5px/1.65 var(--sans);
+      }
+      .feedback-list { display: grid; gap: 8px; }
+      .feedback-item {
+        display: grid;
+        gap: 4px;
+        padding: 9px 12px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        background: var(--surface);
+        font: 12px/1.6 var(--sans);
+      }
+      .feedback-item.is-resolved { opacity: 0.62; }
+      .feedback-item-meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        color: var(--faint);
+        font-size: 11px;
+      }
+      .feedback-form { display: grid; gap: 8px; }
+      .feedback-form textarea {
+        width: 100%;
+        min-height: 74px;
+        resize: vertical;
+        padding: 9px 11px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        color: var(--ink);
+        background: var(--surface);
+        font: 13px/1.65 var(--sans);
+      }
+      .feedback-form textarea:focus {
+        outline: none;
+        border-color: var(--control-border-hover);
+      }
+      .feedback-form-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 8px;
+      }
+      .feedback-error { color: var(--accent); font-size: 11.5px; }
+      .compare-controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px 16px;
+        margin-bottom: 14px;
+      }
+      .compare-controls-left,
+      .compare-controls-right {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+      }
+      .compare-stat {
+        color: var(--muted);
+        font-size: 11.5px;
+      }
+      .split-sheet {
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--surface);
+      }
+      .split-sheet-head {
+        position: sticky;
+        top: 0;
+        z-index: 12;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        border-bottom: 1px solid var(--line);
+        border-radius: 6px 6px 0 0;
+        background: color-mix(in srgb, var(--surface) 95%, var(--paper));
+        backdrop-filter: blur(10px);
+      }
+      .split-col-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 10px 22px;
+        font: 11.5px/1.4 var(--sans);
+      }
+      .split-col-head + .split-col-head {
+        border-left: 1px solid var(--line);
+      }
+      .split-col-picker {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .split-col-role {
+        color: var(--faint);
+        font-size: 11px;
+        white-space: nowrap;
+      }
+      .split-pair {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        border-bottom: 1px solid color-mix(in srgb, var(--line) 58%, transparent);
+      }
+      .split-pair:last-child { border-bottom: 0; }
+      .split-pair.is-unchanged .split-cell-prose {
+        color: var(--muted);
+      }
+      .split-cell {
+        position: relative;
+        min-width: 0;
+        padding: 20px 24px;
+      }
+      .split-cell + .split-cell {
+        border-left: 1px solid var(--line);
+      }
+      .split-cell-prose {
+        font: 400 16.5px/1.92 var(--serif);
+      }
+      .split-cell-prose > :first-child { margin-top: 0; }
+      .split-cell-prose > :last-child { margin-bottom: 0; }
+      .split-cell-prose p { margin: 0 0 0.9em; }
+      .split-cell-prose p:last-child { margin-bottom: 0; }
+      .split-cell-prose h3,
+      .split-cell-prose h4 {
+        margin: 0 0 0.5em;
+        font-size: 17.5px;
+        line-height: 1.45;
+      }
+      .split-cell-prose table {
+        width: 100%;
+        border-collapse: collapse;
+        font: 13px/1.6 var(--sans);
+      }
+      .split-cell-prose th,
+      .split-cell-prose td {
+        padding: 7px 9px;
+        border: 1px solid var(--line);
+        text-align: left;
+        vertical-align: top;
+      }
+      .split-cell-prose th { background: var(--catalog); font-weight: 600; }
+      .split-cell-prose blockquote {
+        margin: 0;
+        padding: 10px 14px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        background: var(--catalog);
+        color: var(--muted);
+      }
+      .split-cell-prose sup {
+        font: 10px/1 var(--sans);
+        vertical-align: super;
+      }
+      .split-cell-prose sup a {
+        color: var(--blue);
+        text-decoration: none;
+      }
+      .split-cell-empty {
+        color: var(--faint);
+        font: 12px/1.6 var(--sans);
+      }
+      .split-cell-prose mark.diff-del,
+      .split-cell-prose mark.diff-add {
+        color: inherit;
+        padding: 0.05em 0.08em;
+        border-radius: 3px;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+      }
+      .split-cell-prose mark.diff-del {
+        background: color-mix(in srgb, var(--accent) 11%, transparent);
+      }
+      .split-cell-prose mark.diff-add {
+        background: color-mix(in srgb, var(--green) 14%, transparent);
+      }
+      .split-cell .note-inline {
+        margin: 12px 0 0;
+      }
+      .split-row-tools {
+        position: absolute;
+        top: 6px;
+        right: 12px;
+        z-index: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font: 10.5px/1.3 var(--sans);
+        color: var(--faint);
+      }
+      .split-row-tag {
+        padding: 1px 5px;
+        border-radius: 3px;
+        background: var(--catalog);
+        color: var(--muted);
+      }
+      .split-comment-trigger {
+        opacity: 0;
+        padding: 1px 6px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        color: var(--muted);
+        background: var(--surface);
+        font: 11px/1.3 var(--sans);
+        cursor: pointer;
+        transition: opacity 120ms ease;
+      }
+      .split-pair:hover .split-comment-trigger,
+      .split-pair:focus-within .split-comment-trigger,
+      .split-comment-trigger.is-open {
+        opacity: 1;
+      }
+      .split-comment-trigger:hover {
+        border-color: var(--control-border-hover);
+        color: var(--ink);
+      }
+      .split-inline-feedback {
+        margin-top: 12px;
+        display: grid;
+        gap: 8px;
+      }
       .reader-title {
         display: flex;
         align-items: center;
@@ -687,8 +1031,10 @@
       .prose li { margin: 0.25em 0; padding-left: 0.15em; }
       .prose blockquote {
         margin: 1.35em 0;
-        padding: 0.1em 0 0.1em 1.15em;
-        border-left: 2px solid var(--note-line);
+        padding: 12px 16px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--catalog);
         color: var(--muted);
       }
       .prose blockquote p:last-child { margin-bottom: 0; }
@@ -781,11 +1127,13 @@
       }
       .translator-note {
         display: block;
-        margin: 22px 0;
-        padding-left: 14px;
-        border-left: 2px solid var(--note-line);
+        margin: 20px 0;
+        padding: 10px 14px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--catalog);
         color: var(--note-ink);
-        font: 14px/1.75 var(--sans);
+        font: 13.5px/1.75 var(--sans);
       }
 
       .diff-toolbar {
@@ -1053,7 +1401,8 @@
       .review-notice {
         margin: 0 0 24px;
         padding: 12px 14px;
-        border-left: 2px solid var(--accent);
+        border: 1px solid var(--line);
+        border-radius: 6px;
         color: var(--ink);
         background: var(--active-surface);
         font: 13px/1.65 var(--sans);
@@ -1090,6 +1439,17 @@
         .diff-arrow { display: none; }
         .diff-mode,
         .diff-filter { margin-left: 0; }
+        .split-sheet-head { grid-template-columns: minmax(0, 1fr); }
+        .split-col-head + .split-col-head {
+          border-left: 0;
+          border-top: 1px solid var(--line);
+        }
+        .split-pair { grid-template-columns: minmax(0, 1fr); }
+        .split-cell + .split-cell {
+          border-left: 0;
+          border-top: 1px dashed var(--line);
+        }
+        .split-comment-trigger { opacity: 1; }
         .audio-manager {
           align-items: flex-start;
           flex-direction: column;
@@ -1175,8 +1535,8 @@
         <div class="stats" aria-label="全书概况">
           <div class="stat"><strong id="partCount">7</strong><span>篇</span></div>
           <div class="stat"><strong id="chapterCount">25</strong><span>章</span></div>
-          <div class="stat"><strong id="completedUnits">0</strong><span>节已完成</span></div>
-          <div class="stat"><strong id="versionCount">0</strong><span>个版本</span></div>
+          <div class="stat"><strong id="retranslatedUnits">0/76</strong><span>节已重译</span></div>
+          <div class="stat"><strong id="adoptedRetranslations">0/76</strong><span>节已采用新译</span></div>
         </div>
       </section>
 
@@ -1265,12 +1625,24 @@
         chapterId: null,
         unitId: null,
         selectedVersionId: null,
+        catalogFilter: "all",
         view: "text",
         compareMode: false,
         compareBaseVersionId: null,
         compareTargetVersionId: null,
         diffOnly: false,
-        diffMode: "inline",
+        highlightSpans: true,
+        diffMode: "split",
+        readingNotesOpen: false,
+        compareNotesOpen: true,
+        feedbackComposer: {
+          open: false,
+          rowIndex: -1,
+          anchorText: "",
+          comment: "",
+          submitting: false,
+          error: "",
+        },
         audioModelSelections: {},
         audioVersionSelections: {},
         audioGenerationPlan: null,
@@ -1712,6 +2084,7 @@
       }) {
         const selected = versions.find((version) => version.id === selectedId)
           || versions[0];
+        const optionLabel = (item) => item?.displayLabel || item?.label || "选择版本";
         return `
           <div class="version-picker" data-version-picker="${escapeHtml(id)}">
             <button
@@ -1722,7 +2095,7 @@
               aria-expanded="false"
               aria-label="${escapeHtml(label)}"
             >
-              <span>${escapeHtml(selected?.label || "选择版本")}</span>
+              <span>${escapeHtml(optionLabel(selected))}</span>
             </button>
             <div
               class="version-menu"
@@ -1740,13 +2113,21 @@
                   data-picker-action="${escapeHtml(action)}"
                   data-picker-value="${escapeHtml(version.id)}"
                 >
-                  <span>${escapeHtml(version.label)}</span>
-                  ${version.adopted ? "<small>已采用</small>" : ""}
+                  <span>${escapeHtml(optionLabel(version))}</span>
+                  ${version.adopted ? "<small>已采用</small>" : version.isRetranslation ? "<small>待审</small>" : ""}
                 </button>
               `).join("")}
             </div>
           </div>
         `;
+      }
+
+      function workbenchJsonHeaders() {
+        const token =
+          document.querySelector('meta[name="workbench-csrf"]')?.content || "";
+        return token
+          ? { "content-type": "application/json", "x-workbench-csrf": token }
+          : { "content-type": "application/json" };
       }
 
       function diffArray(left, right) {
@@ -1834,6 +2215,526 @@
         });
         flush();
         return html;
+      }
+
+      function coalesceDiffOperations(operations) {
+        const merged = [];
+        operations.forEach((op) => {
+          const prev = merged[merged.length - 1];
+          if (prev && prev.type === op.type) {
+            prev.value += op.value;
+          } else {
+            merged.push({ type: op.type, value: op.value });
+          }
+        });
+        const smoothed = [];
+        for (let i = 0; i < merged.length; i += 1) {
+          const cur = merged[i];
+          const prev = smoothed[smoothed.length - 1];
+          const next = merged[i + 1];
+          if (
+            cur.type === "equal" &&
+            cur.value.length <= 2 &&
+            prev &&
+            prev.type !== "equal" &&
+            next &&
+            next.type !== "equal"
+          ) {
+            smoothed.push({ type: "remove", value: cur.value });
+            smoothed.push({ type: "add", value: cur.value });
+          } else {
+            smoothed.push(cur);
+          }
+        }
+        return smoothed;
+      }
+
+      function dualSideDiffMarkup(left, right) {
+        const rawOps = diffArray(
+          tokenizeForDiff(left),
+          tokenizeForDiff(right)
+        );
+        let equalChars = 0;
+        rawOps.forEach((op) => {
+          if (op.type === "equal") equalChars += op.value.length;
+        });
+        const maxLen = Math.max(1, left.length, right.length);
+        const unchangedRatio = equalChars / maxLen;
+        const ops = coalesceDiffOperations(rawOps);
+        let leftHtml = "";
+        let rightHtml = "";
+        let lType = "";
+        let lBuf = "";
+        let rType = "";
+        let rBuf = "";
+        const flushLeft = () => {
+          if (!lBuf) return;
+          const esc = escapeHtml(lBuf);
+          leftHtml += lType === "remove" ? `<mark class="diff-del">${esc}</mark>` : esc;
+          lBuf = "";
+        };
+        const flushRight = () => {
+          if (!rBuf) return;
+          const esc = escapeHtml(rBuf);
+          rightHtml += rType === "add" ? `<mark class="diff-add">${esc}</mark>` : esc;
+          rBuf = "";
+        };
+        ops.forEach((op) => {
+          if (op.type === "equal" || op.type === "remove") {
+            const nextType = op.type === "remove" ? "remove" : "equal";
+            if (nextType !== lType) {
+              flushLeft();
+              lType = nextType;
+            }
+            lBuf += op.value;
+          }
+          if (op.type === "equal" || op.type === "add") {
+            const nextType = op.type === "add" ? "add" : "equal";
+            if (nextType !== rType) {
+              flushRight();
+              rType = nextType;
+            }
+            rBuf += op.value;
+          }
+        });
+        flushLeft();
+        flushRight();
+        return { leftHtml, rightHtml, unchangedRatio };
+      }
+
+      function parseComparisonDocument(value = "") {
+        const normalized = stripLeadingDocumentHeadings(String(value))
+          .replace(/\r\n?/g, "\n")
+          .trim();
+        if (!normalized) return { blocks: [], footnotes: [] };
+        const sourceLines = normalized.split("\n");
+        const lines = [];
+        const footnotes = [];
+        for (let index = 0; index < sourceLines.length; index += 1) {
+          const definition = sourceLines[index].match(/^\[\^([^\]]+)\]:\s*(.*)$/);
+          if (!definition) {
+            lines.push(sourceLines[index]);
+            continue;
+          }
+          const body = [definition[2]];
+          while (index + 1 < sourceLines.length) {
+            const nextLine = sourceLines[index + 1];
+            if (/^(?: {2,}|\t)\S/.test(nextLine)) {
+              index += 1;
+              body.push(sourceLines[index].replace(/^(?: {2,}|\t)/, ""));
+              continue;
+            }
+            if (!nextLine.trim()) {
+              let lookahead = index + 2;
+              while (lookahead < sourceLines.length && !sourceLines[lookahead].trim()) {
+                lookahead += 1;
+              }
+              if (
+                lookahead < sourceLines.length &&
+                /^(?: {2,}|\t)\S/.test(sourceLines[lookahead])
+              ) {
+                index += 1;
+                body.push("");
+                continue;
+              }
+            }
+            break;
+          }
+          const rawBody = body.join("\n").trim();
+          footnotes.push({
+            key: definition[1],
+            kind: "footnote",
+            raw: `[^${definition[1]}]: ${rawBody}`,
+            body: rawBody,
+          });
+          lines.push("");
+        }
+
+        const blocks = [];
+        const isBlockStart = (idx) => {
+          const line = lines[idx] || "";
+          const next = lines[idx + 1] || "";
+          return (
+            /^ {0,3}(?:#{1,6}\s|```|>|[-+*]\s+|\d+[.)]\s+)/.test(line) ||
+            /^ {0,3}(?:[-*_]\s*){3,}$/.test(line) ||
+            line.trim() === "\\[" ||
+            (line.includes("|") && isMarkdownTableDivider(next))
+          );
+        };
+        for (let idx = 0; idx < lines.length;) {
+          const line = lines[idx];
+          if (!line.trim()) {
+            idx += 1;
+            continue;
+          }
+          if (/^ {0,3}```/.test(line)) {
+            const buf = [line];
+            idx += 1;
+            while (idx < lines.length && !/^ {0,3}```\s*$/.test(lines[idx])) {
+              buf.push(lines[idx]);
+              idx += 1;
+            }
+            if (idx < lines.length) {
+              buf.push(lines[idx]);
+              idx += 1;
+            }
+            blocks.push({ kind: "code", raw: buf.join("\n") });
+            continue;
+          }
+          if (/^ {0,3}#{1,6}\s+/.test(line)) {
+            blocks.push({ kind: "heading", raw: line.trim() });
+            idx += 1;
+            continue;
+          }
+          if (/^ {0,3}(?:[-*_]\s*){3,}$/.test(line)) {
+            idx += 1;
+            continue;
+          }
+          if (line.trim() === "\\[") {
+            const buf = [line.trim()];
+            idx += 1;
+            while (idx < lines.length && lines[idx].trim() !== "\\]") {
+              buf.push(lines[idx].trim());
+              idx += 1;
+            }
+            if (idx < lines.length) {
+              buf.push("\\]");
+              idx += 1;
+            }
+            blocks.push({ kind: "math", raw: buf.join("\n") });
+            continue;
+          }
+          if (line.includes("|") && isMarkdownTableDivider(lines[idx + 1] || "")) {
+            const buf = [line, lines[idx + 1]];
+            idx += 2;
+            while (idx < lines.length && lines[idx].trim().includes("|")) {
+              buf.push(lines[idx]);
+              idx += 1;
+            }
+            blocks.push({ kind: "table", raw: buf.join("\n") });
+            continue;
+          }
+          if (/^ {0,3}>\s?/.test(line)) {
+            const buf = [];
+            while (idx < lines.length && /^ {0,3}>\s?/.test(lines[idx])) {
+              buf.push(lines[idx]);
+              idx += 1;
+            }
+            blocks.push({ kind: "quote", raw: buf.join("\n") });
+            continue;
+          }
+          if (/^ {0,3}(?:[-+*]|\d+[.)])\s+/.test(line)) {
+            const ordered = /^ {0,3}\d+[.)]\s+/.test(line);
+            const buf = [];
+            while (idx < lines.length) {
+              const m = lines[idx].match(/^ {0,3}(?:([-+*])|(\d+)[.)])\s+/);
+              if (!m || Boolean(m[2]) !== ordered) break;
+              buf.push(lines[idx]);
+              idx += 1;
+            }
+            blocks.push({ kind: "list", raw: buf.join("\n") });
+            continue;
+          }
+          const para = [];
+          while (
+            idx < lines.length &&
+            lines[idx].trim() &&
+            (para.length === 0 || !isBlockStart(idx))
+          ) {
+            para.push(lines[idx].trim());
+            idx += 1;
+          }
+          const raw = para.join(" ");
+          blocks.push({
+            kind: raw.startsWith("〔译者注：") ? "note" : "paragraph",
+            raw,
+          });
+        }
+        return { blocks, footnotes };
+      }
+
+      function featureSetForSimilarity(text = "") {
+        const clean = String(text).replace(/\s+/g, "");
+        const features = new Set();
+        for (let i = 0; i < clean.length - 1; i += 1) {
+          features.add(clean.slice(i, i + 2));
+        }
+        const anchors = String(text).match(/\[\^[^\]]+\]|\d+(?:[.,/]\d+)?|[A-Za-z]{3,}/g) || [];
+        anchors.forEach((a) => features.add(`#${a}`));
+        return features;
+      }
+
+      function diceSimilarity(setA, setB) {
+        if (!setA.size && !setB.size) return 1;
+        if (!setA.size || !setB.size) return 0;
+        let overlap = 0;
+        const smaller = setA.size <= setB.size ? setA : setB;
+        const larger = setA.size <= setB.size ? setB : setA;
+        smaller.forEach((item) => {
+          if (larger.has(item)) overlap += 1;
+        });
+        return (2 * overlap) / (setA.size + setB.size);
+      }
+
+      function alignComparisonBlocks(leftValue = "", rightValue = "") {
+        const leftDoc = parseComparisonDocument(leftValue);
+        const rightDoc = parseComparisonDocument(rightValue);
+        const L = leftDoc.blocks;
+        const R = rightDoc.blocks;
+        const N = L.length;
+        const M = R.length;
+        const lFeat = L.map((b) => featureSetForSimilarity(b.raw));
+        const rFeat = R.map((b) => featureSetForSimilarity(b.raw));
+
+        const pairScore = (i, j) => {
+          const lb = L[i];
+          const rb = R[j];
+          if (lb.raw === rb.raw) return 1.35;
+          if (
+            (lb.kind === "heading") !== (rb.kind === "heading") ||
+            (lb.kind === "table") !== (rb.kind === "table")
+          ) {
+            return -0.6;
+          }
+          const sim = diceSimilarity(lFeat[i], rFeat[j]);
+          const kindBonus =
+            lb.kind === rb.kind && lb.kind !== "paragraph" ? 0.18 : 0;
+          const lPos = N > 1 ? i / (N - 1) : 0;
+          const rPos = M > 1 ? j / (M - 1) : 0;
+          const posDist = Math.abs(lPos - rPos);
+          if (posDist > 0.36 && Math.abs(i - j) > 26 && sim < 0.35) {
+            return -0.5;
+          }
+          const posBonus = 0.14 * Math.max(0, 1 - posDist * 2);
+          return sim + kindBonus + posBonus;
+        };
+
+        const GAP_COST = -0.16;
+        const dp = Array.from({ length: N + 1 }, () =>
+          new Float64Array(M + 1).fill(-1e9)
+        );
+        const move = Array.from({ length: N + 1 }, () =>
+          new Uint8Array(M + 1)
+        );
+        dp[0][0] = 0;
+        for (let i = 1; i <= N; i += 1) {
+          dp[i][0] = dp[i - 1][0] + GAP_COST;
+          move[i][0] = 2;
+        }
+        for (let j = 1; j <= M; j += 1) {
+          dp[0][j] = dp[0][j - 1] + GAP_COST;
+          move[0][j] = 3;
+        }
+
+        for (let i = 1; i <= N; i += 1) {
+          for (let j = 1; j <= M; j += 1) {
+            let best = dp[i - 1][j] + GAP_COST;
+            let bestMove = 2;
+            const addCand = dp[i][j - 1] + GAP_COST;
+            if (addCand > best) {
+              best = addCand;
+              bestMove = 3;
+            }
+            const s11 = pairScore(i - 1, j - 1);
+            if (s11 > -0.24) {
+              const cand11 = dp[i - 1][j - 1] + s11;
+              if (cand11 >= best) {
+                best = cand11;
+                bestMove = 1;
+              }
+            }
+            if (
+              j >= 2 &&
+              L[i - 1].kind === "paragraph" &&
+              R[j - 2].kind === "paragraph" &&
+              R[j - 1].kind === "paragraph"
+            ) {
+              const sA = diceSimilarity(lFeat[i - 1], rFeat[j - 2]);
+              const sB = diceSimilarity(lFeat[i - 1], rFeat[j - 1]);
+              if (sA > 0.04 || sB > 0.04) {
+                const comb = featureSetForSimilarity(
+                  `${R[j - 2].raw} ${R[j - 1].raw}`
+                );
+                const sComb = diceSimilarity(lFeat[i - 1], comb);
+                if (sComb > Math.max(sA, sB) + 0.04) {
+                  const cand12 = dp[i - 1][j - 2] + sComb + 0.04;
+                  if (cand12 > best) {
+                    best = cand12;
+                    bestMove = 4;
+                  }
+                }
+              }
+            }
+            if (
+              i >= 2 &&
+              L[i - 2].kind === "paragraph" &&
+              L[i - 1].kind === "paragraph" &&
+              R[j - 1].kind === "paragraph"
+            ) {
+              const sA = diceSimilarity(lFeat[i - 2], rFeat[j - 1]);
+              const sB = diceSimilarity(lFeat[i - 1], rFeat[j - 1]);
+              if (sA > 0.04 || sB > 0.04) {
+                const comb = featureSetForSimilarity(
+                  `${L[i - 2].raw} ${L[i - 1].raw}`
+                );
+                const sComb = diceSimilarity(comb, rFeat[j - 1]);
+                if (sComb > Math.max(sA, sB) + 0.04) {
+                  const cand21 = dp[i - 2][j - 1] + sComb + 0.04;
+                  if (cand21 > best) {
+                    best = cand21;
+                    bestMove = 5;
+                  }
+                }
+              }
+            }
+            dp[i][j] = best;
+            move[i][j] = bestMove;
+          }
+        }
+
+        const rows = [];
+        let ci = N;
+        let cj = M;
+        while (ci > 0 || cj > 0) {
+          const mv = move[ci][cj];
+          if (mv === 1) {
+            const lb = L[ci - 1];
+            const rb = R[cj - 1];
+            rows.push({
+              section: "prose",
+              kind: rb.kind,
+              state: lb.raw === rb.raw ? "unchanged" : "modified",
+              leftBlocks: [lb],
+              rightBlocks: [rb],
+            });
+            ci -= 1;
+            cj -= 1;
+          } else if (mv === 4) {
+            rows.push({
+              section: "prose",
+              kind: "paragraph",
+              state: "split",
+              leftBlocks: [L[ci - 1]],
+              rightBlocks: [R[cj - 2], R[cj - 1]],
+            });
+            ci -= 1;
+            cj -= 2;
+          } else if (mv === 5) {
+            rows.push({
+              section: "prose",
+              kind: "paragraph",
+              state: "merged",
+              leftBlocks: [L[ci - 2], L[ci - 1]],
+              rightBlocks: [R[cj - 1]],
+            });
+            ci -= 2;
+            cj -= 1;
+          } else if (mv === 2) {
+            rows.push({
+              section: "prose",
+              kind: L[ci - 1].kind,
+              state: "removed",
+              leftBlocks: [L[ci - 1]],
+              rightBlocks: [],
+            });
+            ci -= 1;
+          } else {
+            rows.push({
+              section: "prose",
+              kind: R[cj - 1].kind,
+              state: "added",
+              leftBlocks: [],
+              rightBlocks: [R[cj - 1]],
+            });
+            cj -= 1;
+          }
+        }
+        rows.reverse();
+
+        const leftFnMap = new Map(leftDoc.footnotes.map((fn) => [fn.key, fn]));
+        const seenFnKeys = new Set();
+        rightDoc.footnotes.forEach((rfn) => {
+          seenFnKeys.add(rfn.key);
+          const lfn = leftFnMap.get(rfn.key);
+          if (!lfn) {
+            rows.push({
+              section: "footnote",
+              footnoteKey: rfn.key,
+              kind: "footnote",
+              state: "added",
+              leftBlocks: [],
+              rightBlocks: [rfn],
+            });
+          } else {
+            rows.push({
+              section: "footnote",
+              footnoteKey: rfn.key,
+              kind: "footnote",
+              state: lfn.body === rfn.body ? "unchanged" : "modified",
+              leftBlocks: [lfn],
+              rightBlocks: [rfn],
+            });
+          }
+        });
+        leftDoc.footnotes.forEach((lfn) => {
+          if (!seenFnKeys.has(lfn.key)) {
+            rows.push({
+              section: "footnote",
+              footnoteKey: lfn.key,
+              kind: "footnote",
+              state: "removed",
+              leftBlocks: [lfn],
+              rightBlocks: [],
+            });
+          }
+        });
+        return rows;
+      }
+
+      function matchTranslationNotesToRows(notes = [], rows = []) {
+        const norm = (s) => String(s || "").replace(/\s+/g, "");
+        const byRowIndex = new Map();
+        const unmatched = [];
+        notes.forEach((note) => {
+          const anchor = String(note.anchorText || "").trim();
+          const normAnchor = norm(anchor);
+          let matchedIdx = -1;
+          if (normAnchor) {
+            matchedIdx = rows.findIndex((row) => {
+              const joined = row.rightBlocks.map((b) => b.raw).join("\n");
+              return joined.includes(anchor) || norm(joined).includes(normAnchor);
+            });
+          }
+          if (matchedIdx >= 0) {
+            const list = byRowIndex.get(matchedIdx) || [];
+            list.push(note);
+            byRowIndex.set(matchedIdx, list);
+          } else {
+            unmatched.push(note);
+          }
+        });
+        return { byRowIndex, unmatched };
+      }
+
+      function formatNoteProse(value = "") {
+        let out = escapeHtml(
+          String(value).replace(/[\[［]\^([^\]］]+)[\]］]/g, "[$1]")
+        );
+        out = out
+          .replace(/`([^`\n]+)`/g, "<code>$1</code>")
+          .replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>");
+        return out;
+      }
+
+      function renderInlineNote(note) {
+        return `
+          <div class="note-inline" data-note-id="${escapeHtml(note.id || "")}">
+            <div>
+              <strong>${escapeHtml(note.title || note.category || "改动说明")}</strong>${note.sourceRef ? `<span class="note-inline-ref">${escapeHtml(note.sourceRef)}</span>` : ""}
+            </div>
+            <div>${formatNoteProse(note.why || "")}</div>
+          </div>
+        `;
       }
 
       function describeDiffBlock(value) {
@@ -1939,15 +2840,280 @@
           || '<div class="empty">这两个版本没有文字差异。</div>';
       }
 
+      function blocksToFormattedHtml(blocks = []) {
+        if (!blocks.length) return "";
+        const md = blocks
+          .map((b) => {
+            if (b.kind === "footnote") {
+              return `**[注 ${b.key}]** ${b.body}`;
+            }
+            return b.raw;
+          })
+          .join("\n\n");
+        return renderMarkdown(md);
+      }
+
+      function collectDiffableTextNodes(root) {
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+        const entries = [];
+        let total = 0;
+        let node = walker.nextNode();
+        while (node) {
+          const parent = node.parentElement;
+          if (
+            node.data &&
+            !parent?.closest("sup, code, pre, .math-inline, .math-display")
+          ) {
+            entries.push({
+              node,
+              start: total,
+              end: total + node.data.length,
+            });
+            total += node.data.length;
+          }
+          node = walker.nextNode();
+        }
+        return {
+          entries,
+          text: entries.map((e) => e.node.data).join(""),
+        };
+      }
+
+      function wrapTextRangesInDom(entries, ranges, markClass) {
+        if (!ranges.length || !entries.length) return;
+        entries.forEach(({ node, start: nodeStart, end: nodeEnd }) => {
+          const overlapping = ranges.filter(
+            (r) => r.end > nodeStart && r.start < nodeEnd
+          );
+          if (!overlapping.length) return;
+          const frag = document.createDocumentFragment();
+          let cursor = nodeStart;
+          overlapping.forEach((r) => {
+            const s = Math.max(nodeStart, r.start);
+            const e = Math.min(nodeEnd, r.end);
+            if (e <= s) return;
+            if (s > cursor) {
+              frag.append(node.data.slice(cursor - nodeStart, s - nodeStart));
+            }
+            const mark = document.createElement("mark");
+            mark.className = markClass;
+            mark.textContent = node.data.slice(s - nodeStart, e - nodeStart);
+            frag.append(mark);
+            cursor = e;
+          });
+          if (cursor < nodeEnd) {
+            frag.append(node.data.slice(cursor - nodeStart));
+          }
+          node.replaceWith(frag);
+        });
+      }
+
+      function renderFormattedDiffCells(leftBlocks, rightBlocks, state, highlightSpans) {
+        const leftBox = document.createElement("div");
+        const rightBox = document.createElement("div");
+        leftBox.innerHTML = blocksToFormattedHtml(leftBlocks);
+        rightBox.innerHTML = blocksToFormattedHtml(rightBlocks);
+
+        if (!highlightSpans || state === "unchanged") {
+          return {
+            leftHtml: leftBox.innerHTML,
+            rightHtml: rightBox.innerHTML,
+          };
+        }
+        if (state === "added") {
+          const rInfo = collectDiffableTextNodes(rightBox);
+          if (rInfo.text.length) {
+            wrapTextRangesInDom(
+              rInfo.entries,
+              [{ start: 0, end: rInfo.text.length }],
+              "diff-add"
+            );
+          }
+          return { leftHtml: "", rightHtml: rightBox.innerHTML };
+        }
+        if (state === "removed") {
+          const lInfo = collectDiffableTextNodes(leftBox);
+          if (lInfo.text.length) {
+            wrapTextRangesInDom(
+              lInfo.entries,
+              [{ start: 0, end: lInfo.text.length }],
+              "diff-del"
+            );
+          }
+          return { leftHtml: leftBox.innerHTML, rightHtml: "" };
+        }
+
+        const lInfo = collectDiffableTextNodes(leftBox);
+        const rInfo = collectDiffableTextNodes(rightBox);
+        const ops = coalesceDiffOperations(
+          diffArray(tokenizeForDiff(lInfo.text), tokenizeForDiff(rInfo.text))
+        );
+        const leftRanges = [];
+        const rightRanges = [];
+        let lPos = 0;
+        let rPos = 0;
+        ops.forEach((op) => {
+          const len = op.value.length;
+          if (op.type === "equal") {
+            lPos += len;
+            rPos += len;
+          } else if (op.type === "remove") {
+            leftRanges.push({ start: lPos, end: lPos + len });
+            lPos += len;
+          } else if (op.type === "add") {
+            rightRanges.push({ start: rPos, end: rPos + len });
+            rPos += len;
+          }
+        });
+        wrapTextRangesInDom(lInfo.entries, leftRanges, "diff-del");
+        wrapTextRangesInDom(rInfo.entries, rightRanges, "diff-add");
+        return {
+          leftHtml: leftBox.innerHTML,
+          rightHtml: rightBox.innerHTML,
+        };
+      }
+
+      function renderSplitSheetRows(rows, unit, activeVersionId, targetNotes) {
+        const notes = model.compareNotesOpen ? (targetNotes?.notes || []) : [];
+        const { byRowIndex } = matchTranslationNotesToRows(notes, rows);
+        const feedbacks = unit?.feedbacks || [];
+        const norm = (s) => String(s || "").replace(/\s+/g, "");
+        const fb = model.feedbackComposer;
+        const output = [];
+
+        rows.forEach((row, idx) => {
+          const rowNotes = byRowIndex.get(idx) || [];
+          const rightText = row.rightBlocks
+            .map((b) => (b.kind === "footnote" ? b.body : b.raw))
+            .join(" ");
+          const leftText = row.leftBlocks
+            .map((b) => (b.kind === "footnote" ? b.body : b.raw))
+            .join(" ");
+          const normRow = norm(rightText || leftText);
+          const rowFeedbacks = feedbacks.filter((item) => {
+            const a = norm(item.anchorText);
+            return a && normRow && normRow.includes(a);
+          });
+          const editingThisRow = fb.open && fb.rowIndex === idx;
+
+          if (
+            model.diffOnly &&
+            row.state === "unchanged" &&
+            !rowNotes.length &&
+            !rowFeedbacks.length &&
+            !editingThisRow
+          ) {
+            return;
+          }
+
+          const cells = renderFormattedDiffCells(
+            row.leftBlocks,
+            row.rightBlocks,
+            row.state,
+            model.highlightSpans
+          );
+
+          const structuralTag =
+            row.state === "split"
+              ? "拆段"
+              : row.state === "merged"
+                ? "合段"
+                : row.state === "added"
+                  ? row.section === "footnote"
+                    ? `补齐注 ${row.footnoteKey}`
+                    : "新增"
+                  : row.state === "removed"
+                    ? "已删"
+                    : "";
+          const quoteSample = (rightText || leftText).replace(/\s+/g, " ").trim().slice(0, 140);
+
+          output.push(`
+            <div class="split-pair ${row.state === "unchanged" ? "is-unchanged" : ""}" data-split-row="${idx}">
+              <div class="split-cell">
+                ${row.leftBlocks.length
+                  ? `<div class="split-cell-prose">${cells.leftHtml}</div>`
+                  : `<div class="split-cell-empty">${row.section === "footnote" ? "原版缺失此注" : "—"}</div>`}
+              </div>
+              <div class="split-cell">
+                <div class="split-row-tools">
+                  ${structuralTag ? `<span class="split-row-tag">${escapeHtml(structuralTag)}</span>` : ""}
+                  <button
+                    class="split-comment-trigger ${editingThisRow || rowFeedbacks.length ? "is-open" : ""}"
+                    type="button"
+                    data-row-comment="${idx}"
+                    data-row-quote="${escapeHtml(quoteSample)}"
+                  >${rowFeedbacks.length ? `批注 · ${rowFeedbacks.length}` : "批注"}</button>
+                </div>
+                ${row.rightBlocks.length
+                  ? `<div class="split-cell-prose">${cells.rightHtml}</div>`
+                  : '<div class="split-cell-empty">已合并或移除</div>'}
+                ${rowNotes.map(renderInlineNote).join("")}
+                ${rowFeedbacks.length || editingThisRow
+                  ? `<div class="split-inline-feedback">
+                      ${rowFeedbacks.map((item) => `
+                        <div class="feedback-item ${item.status === "resolved" ? "is-resolved" : ""}">
+                          <div class="feedback-item-meta">
+                            <span>${item.status === "resolved" ? "已处理" : "待处理"} · ${dateText(item.createdAt)}</span>
+                            <button class="text-link-btn" type="button" data-resolve-feedback="${escapeHtml(item.id)}">${item.status === "resolved" ? "重开" : "标为已处理"}</button>
+                          </div>
+                          <div>${escapeHtml(item.comment)}</div>
+                        </div>
+                      `).join("")}
+                      ${editingThisRow
+                        ? `<div class="feedback-form">
+                            <textarea id="feedbackCommentInput" placeholder="记下这一段的修改意见……">${escapeHtml(fb.comment)}</textarea>
+                            ${fb.error ? `<div class="feedback-error">${escapeHtml(fb.error)}</div>` : ""}
+                            <div class="feedback-form-actions">
+                              <button class="small-action" id="cancelFeedbackButton" type="button">取消</button>
+                              <button class="small-action primary-action" id="submitFeedbackButton" type="button" ${fb.submitting ? "disabled" : ""}>${fb.submitting ? "保存中" : "保存批注"}</button>
+                            </div>
+                          </div>`
+                        : ""}
+                    </div>`
+                  : ""}
+              </div>
+            </div>
+          `);
+        });
+
+        return output.length
+          ? output.join("")
+          : '<div class="empty">当前筛选下没有差异段落。</div>';
+      }
+
       function comparisonPair(unit) {
         const versions = unit?.versions || [];
-        const target =
+        const preferredTarget =
           versions.find((version) => version.id === model.compareTargetVersionId)
+          || versions.find((version) => version.id === unit?.latestRetranslationVersionId)
           || displayedVersion(unit)
           || versions[0];
+        const target = preferredTarget;
         const targetNumber = Number(target?.number || 0);
-        const base =
-          versions
+        const preferredBase =
+          versions.find(
+            (version) =>
+              version.id === model.compareBaseVersionId
+              && version.id !== target?.id
+          )
+          || versions.find(
+            (version) =>
+              target?.comparedVersionId
+              && version.id === target.comparedVersionId
+              && version.id !== target?.id
+          )
+          || versions.find(
+            (version) =>
+              version.id === unit?.adoptedVersionId
+              && version.id !== target?.id
+          )
+          || versions.find(
+            (version) =>
+              target?.isRetranslation
+              && version.id === unit?.latestLegacyVersionId
+              && version.id !== target?.id
+          )
+          || versions
             .filter((version) => version.id !== target?.id)
             .sort((a, b) => {
               const aDistance = Math.abs(Number(a.number || 0) - targetNumber);
@@ -1955,16 +3121,9 @@
               return aDistance - bDistance;
             })[0]
           || target;
-        const selectedBase =
-          versions.find(
-            (version) =>
-              version.id === model.compareBaseVersionId
-              && version.id !== target?.id
-          )
-          || base;
-        model.compareBaseVersionId = selectedBase?.id || null;
+        model.compareBaseVersionId = preferredBase?.id || null;
         model.compareTargetVersionId = target?.id || null;
-        return { base: selectedBase, target };
+        return { base: preferredBase, target };
       }
 
       function dateText(value) {
@@ -2016,6 +3175,9 @@
         return (
           unit.versions.find(
             (version) => version.id === model.selectedVersionId
+          ) ||
+          unit.versions.find(
+            (version) => version.id === unit.latestRetranslationVersionId
           ) ||
           unit.versions.find(
             (version) => version.id === unit.adoptedVersionId
@@ -2132,7 +3294,8 @@
         prose.classList.add("narration-ready");
         prose.classList.toggle("speech-patch-mode", model.speechPatch.active);
         const paragraphs = Array.from(prose.querySelectorAll("p")).filter(
-          (paragraph) => !paragraph.closest(".footnotes")
+          (paragraph) =>
+            !paragraph.closest(".footnotes, .note-inline, .notes-summary")
         );
         paragraphs.forEach((paragraph, paragraphIndex) => {
           const expected = narration.manifest.sentences.filter(
@@ -2560,18 +3723,34 @@
         }
       }
 
+      function resetFeedbackComposer() {
+        Object.assign(model.feedbackComposer, {
+          open: false,
+          rowIndex: -1,
+          anchorText: "",
+          comment: "",
+          submitting: false,
+          error: "",
+        });
+      }
+
       function selectChapter(chapterId) {
         resetSpeechPatch();
+        resetFeedbackComposer();
+        const keepCompare = model.compareMode;
         model.chapterId = chapterId;
         const chapter = currentChapter();
         const preferred =
+          chapter.sections?.find((unit) => unit.retranslationStatus === "ready_for_review") ||
           chapter.sections?.find((unit) => unit.preview) ||
           chapter.sections?.find((unit) => unit.status !== "planned") ||
           chapter.sections?.[0];
         model.unitId = preferred?.unit_id || null;
         model.selectedVersionId = null;
         model.view = "text";
-        model.compareMode = false;
+        model.compareMode = Boolean(
+          keepCompare && (preferred?.versions?.length || 0) >= 2
+        );
         model.compareBaseVersionId = null;
         model.compareTargetVersionId = null;
         saveReadingPosition();
@@ -2592,10 +3771,15 @@
 
       function selectUnit(unitId) {
         resetSpeechPatch();
+        resetFeedbackComposer();
+        const keepCompare = model.compareMode;
         model.unitId = unitId;
+        const nextUnit = currentUnit();
         model.selectedVersionId = null;
         model.view = "text";
-        model.compareMode = false;
+        model.compareMode = Boolean(
+          keepCompare && (nextUnit?.versions?.length || 0) >= 2
+        );
         model.compareBaseVersionId = null;
         model.compareTargetVersionId = null;
         saveReadingPosition();
@@ -2619,17 +3803,27 @@
       }
 
       function unitVersionCatalogFact(unit) {
+        const retranslationPart =
+          unit.retranslationStatus === "feedback_open"
+            ? catalogFact("", `${unit.openFeedbackCount}条批注`, "problem")
+            : unit.retranslationStatus === "adopted"
+              ? catalogFact("", "已采用新译", "ready")
+              : unit.retranslationStatus === "ready_for_review"
+                ? catalogFact("", "新译待审", "active")
+                : unit.retranslationStatus === "translating"
+                  ? catalogFact("", "重译中", "active")
+                  : "";
         if (unit.adoptedVersionId) {
-          return catalogFact(
+          return `${retranslationPart}${catalogFact(
             "译文",
             `第${unit.currentVersion}版已采用 / 共${unit.versionCount}版`,
             unit.status === "needs_review" ? "problem" : ""
-          );
+          )}`;
         }
         if (unit.versionCount) {
-          return catalogFact("译文", `${unit.versionCount}版待采用`, "active");
+          return `${retranslationPart}${catalogFact("译文", `${unit.versionCount}版待采用`, "active")}`;
         }
-        return catalogFact("译文", unit.statusLabel || "未开始");
+        return `${retranslationPart}${catalogFact("译文", unit.statusLabel || "未开始")}`;
       }
 
       function audioProgressText(audio) {
@@ -2751,8 +3945,35 @@
             return count ? [catalogFact("", `${count}${label}`, status === "uploaded" || status === "uploading" || status === "queued" || status === "pending" || status === "unadopted" || status === "generating" ? "active" : "problem")] : [];
           }
         );
+        const retranslated = Number(chapter.retranslatedSections || 0);
+        const adoptedRetrans = Number(chapter.adoptedRetranslationSections || 0);
+        const translatingCount = Number(chapter.translatingSections || 0);
+        const feedbackCount = Number(chapter.openFeedbackCount || 0);
+        const retranslationFacts = [];
+        if (feedbackCount) {
+          retranslationFacts.push(
+            catalogFact("", `${feedbackCount}条批注`, "problem")
+          );
+        }
+        if (adoptedRetrans === total && total > 0) {
+          retranslationFacts.push(catalogFact("新译", "已采用", "ready"));
+        } else if (retranslated > 0) {
+          const pendingReview = retranslated - adoptedRetrans;
+          retranslationFacts.push(
+            catalogFact(
+              "新译",
+              pendingReview > 0 ? `${pendingReview}节待审` : `${retranslated}/${total}`,
+              "active"
+            )
+          );
+        } else if (translatingCount > 0) {
+          retranslationFacts.push(
+            catalogFact("新译", "重译中", "active")
+          );
+        }
         return {
           translation: [
+            ...retranslationFacts,
             catalogFact("译文", `${completed}/${total}完成`, completed === total ? "ready" : ""),
             catalogFact("采用", `${adopted}/${total}`, adopted === total && adopted ? "ready" : adopted ? "active" : ""),
             ...(versionCount ? [catalogFact("", `共${versionCount}版`)] : []),
@@ -2767,9 +3988,32 @@
         };
       }
 
+      function unitMatchesCatalogFilter(unit) {
+        if (model.catalogFilter === "ready") {
+          return unit.retranslationStatus === "ready_for_review";
+        }
+        if (model.catalogFilter === "adopted") {
+          return unit.retranslationStatus === "adopted";
+        }
+        if (model.catalogFilter === "feedback") {
+          return Number(unit.openFeedbackCount || 0) > 0;
+        }
+        return true;
+      }
+
+      function chapterMatchesCatalogFilter(chapter) {
+        if (model.catalogFilter === "all") return true;
+        return (chapter.sections || []).some(unitMatchesCatalogFilter);
+      }
+
       function renderCatalog() {
+        const book = model.state.book || {};
         const chapterMarkup = (chapter) => {
+          if (!chapterMatchesCatalogFilter(chapter)) return "";
           const facts = chapterCatalogFacts(chapter);
+          const visibleSections = (chapter.sections || []).filter(
+            unitMatchesCatalogFilter
+          );
           return `<div class="chapter-group">
             <button
               class="chapter ${chapter.id === model.chapterId ? "selected" : ""}"
@@ -2788,7 +4032,7 @@
             </button>
             ${chapter.id === model.chapterId && chapter.sections?.length > 1 ? `
               <div class="chapter-sections" aria-label="${escapeHtml(chapter.title)}的小节">
-                ${chapter.sections.map((unit) => `
+                ${visibleSections.map((unit) => `
                   <button
                     class="catalog-section ${unit.unit_id === model.unitId ? "selected" : ""}"
                     data-unit="${unit.unit_id}"
@@ -2806,6 +4050,27 @@
           </div>
         `;
         };
+        const frontItems = (model.state.frontMatter || []).map(chapterMarkup).join("");
+        const partBlocks = model.state.parts
+          .map((part) => {
+            const inner = part.chapters.map(chapterMarkup).join("");
+            if (!inner.trim()) return "";
+            return `
+              <section class="part">
+                <p class="part-title">第${part.number}篇 · ${escapeHtml(part.title)}</p>
+                ${inner}
+              </section>
+            `;
+          })
+          .join("");
+        const readyCount = Number(book.readyForReviewUnitCount || 0);
+        const adoptedNewCount = Number(book.adoptedRetranslationCount || 0);
+        const fbTotal = Number(book.openFeedbackCount || 0);
+        const showFilterStrip =
+          readyCount > 0 ||
+          adoptedNewCount > 0 ||
+          fbTotal > 0 ||
+          model.catalogFilter !== "all";
         el("catalog").innerHTML = `
           <div class="catalog-toolbar">
             <strong>全书目录</strong>
@@ -2817,20 +4082,49 @@
               aria-expanded="true"
             >收起</button>
           </div>
-          ${(model.state.frontMatter || []).length ? `
+          ${showFilterStrip
+            ? `<div class="catalog-filters" role="tablist" aria-label="章节筛选">
+                <button
+                  class="catalog-filter-btn ${model.catalogFilter === "all" ? "active" : ""}"
+                  type="button"
+                  data-catalog-filter="all"
+                >全部</button>
+                <button
+                  class="catalog-filter-btn ${model.catalogFilter === "ready" ? "active" : ""}"
+                  type="button"
+                  data-catalog-filter="ready"
+                >新译待审 ${readyCount}</button>
+                ${adoptedNewCount > 0 || model.catalogFilter === "adopted"
+                  ? `<button
+                      class="catalog-filter-btn ${model.catalogFilter === "adopted" ? "active" : ""}"
+                      type="button"
+                      data-catalog-filter="adopted"
+                    >已采用新译 ${adoptedNewCount}</button>`
+                  : ""}
+                ${fbTotal > 0 || model.catalogFilter === "feedback"
+                  ? `<button
+                      class="catalog-filter-btn ${model.catalogFilter === "feedback" ? "active" : ""}"
+                      type="button"
+                      data-catalog-filter="feedback"
+                    >有批注 ${fbTotal}</button>`
+                  : ""}
+              </div>`
+            : ""}
+          ${frontItems.trim() ? `
             <section class="part">
               <p class="part-title">序言与版本说明</p>
-              ${model.state.frontMatter.map(chapterMarkup).join("")}
+              ${frontItems}
             </section>
           ` : ""}
-          ${model.state.parts.map((part) => `
-            <section class="part">
-              <p class="part-title">第${part.number}篇 · ${escapeHtml(part.title)}</p>
-              ${part.chapters.map(chapterMarkup).join("")}
-            </section>
-          `).join("")}
+          ${partBlocks || '<div class="empty">当前筛选下暂无章节。</div>'}
         `;
 
+        document.querySelectorAll("[data-catalog-filter]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            model.catalogFilter = btn.dataset.catalogFilter;
+            renderCatalog();
+          });
+        });
         document.querySelectorAll("[data-chapter]").forEach((button) => {
           button.addEventListener("click", () => selectChapter(button.dataset.chapter));
         });
@@ -2851,6 +4145,9 @@
         const readyVersions = (audio.versions || []).filter(
           (item) => item.status === "ready"
         );
+        if (!version?.adopted && !readyVersions.length && audio.status === "missing") {
+          return "";
+        }
         const selectedVersion = selectedAudioVersion(unit, version);
         const selectedModel = selectedAudioModel(unit, version);
         const generationPlan =
@@ -3037,15 +4334,111 @@
         `;
       }
 
+      function renderNotesSummary(version, extraNotes = [], isCompare = false) {
+        const tn = version?.translationNotes;
+        if (!tn?.overview && !tn?.notes?.length) return "";
+        const notes = tn.notes || [];
+        const expanded = isCompare ? model.compareNotesOpen : model.readingNotesOpen;
+        return `
+          <section class="notes-summary" aria-label="重译提要">
+            <div class="notes-summary-head">
+              <strong>重译提要</strong>
+              ${notes.length
+                ? `<button class="text-link-btn" id="toggleNotesButton" type="button" aria-expanded="${expanded}">${expanded ? "收起段落说明" : `展开 ${notes.length} 处改动说明`}</button>`
+                : ""}
+            </div>
+            ${tn.overview ? `<div class="notes-summary-body">${escapeHtml(tn.overview)}</div>` : ""}
+            ${expanded && extraNotes.length
+              ? `<div>${extraNotes.map(renderInlineNote).join("")}</div>`
+              : ""}
+          </section>
+        `;
+      }
+
+      function renderSectionFeedbackPanel(unit, isCompare = false) {
+        const feedbacks = unit?.feedbacks || [];
+        const fb = model.feedbackComposer;
+        const sectionComposerOpen = fb.open && fb.rowIndex === -1;
+        const visibleFeedbacks = isCompare
+          ? feedbacks.filter((item) => !item.anchorText)
+          : feedbacks;
+        if (!sectionComposerOpen && !visibleFeedbacks.length) return "";
+        return `
+          <section class="feedback-panel" id="feedbackPanel" aria-label="本节批注">
+            ${visibleFeedbacks.length
+              ? `<div class="feedback-list">
+                  ${visibleFeedbacks
+                    .map(
+                      (item) => `
+                        <div class="feedback-item ${item.status === "resolved" ? "is-resolved" : ""}">
+                          <div class="feedback-item-meta">
+                            <span>${item.status === "resolved" ? "已处理" : "待处理"}${item.anchorText ? ` · 「${escapeHtml(item.anchorText.slice(0, 36))}」` : ""} · ${dateText(item.createdAt)}</span>
+                            <button class="text-link-btn" type="button" data-resolve-feedback="${escapeHtml(item.id)}">${item.status === "resolved" ? "重开" : "标为已处理"}</button>
+                          </div>
+                          <div>${escapeHtml(item.comment)}</div>
+                        </div>
+                      `
+                    )
+                    .join("")}
+                </div>`
+              : ""}
+            ${sectionComposerOpen
+              ? `<div class="feedback-form">
+                  <textarea id="feedbackCommentInput" placeholder="记下你对本节译文的修改意见……">${escapeHtml(fb.comment)}</textarea>
+                  ${fb.error ? `<div class="feedback-error">${escapeHtml(fb.error)}</div>` : ""}
+                  <div class="feedback-form-actions">
+                    <button class="small-action" id="cancelFeedbackButton" type="button">取消</button>
+                    <button class="small-action primary-action" id="submitFeedbackButton" type="button" ${fb.submitting ? "disabled" : ""}>${fb.submitting ? "保存中" : "保存批注"}</button>
+                  </div>
+                </div>`
+              : ""}
+          </section>
+        `;
+      }
+
+      function renderSectionSubtitle(unit, displayed) {
+        if (!unit || !displayed) return "";
+        const adoptedVer = unit.versions?.find((v) => v.id === unit.adoptedVersionId);
+        const parts = [];
+        if (displayed.isRetranslation && !displayed.adopted && adoptedVer) {
+          parts.push(`<span class="dot source_ready" aria-hidden="true"></span><span>新译待审（当前采用：${escapeHtml(adoptedVer.displayLabel || adoptedVer.label)}）</span>`);
+        } else if (unit.retranslationStatus === "translating") {
+          parts.push('<span class="dot source_ready" aria-hidden="true"></span><span>新译正在后台生成</span>');
+        }
+        if (unit.openFeedbackCount > 0) {
+          parts.push(`<span>· ${unit.openFeedbackCount} 条批注待处理</span>`);
+        }
+        return parts.length
+          ? `<p class="reader-subtitle">${parts.join(" ")}</p>`
+          : "";
+      }
+
+      function renderSectionHeadingBlock(unit, activeVersion) {
+        const chapter = currentChapter();
+        const showDistinctTitle =
+          (chapter?.totalSections || 1) > 1 ||
+          unit?.title_zh !== chapter?.title;
+        const subtitle = renderSectionSubtitle(unit, activeVersion);
+        return `
+          <div class="reader-heading">
+            ${showDistinctTitle ? `<h3>${escapeHtml(unit.title_zh)}</h3>` : ""}
+            ${subtitle || (!showDistinctTitle ? `<p class="reader-subtitle">${escapeHtml(activeVersion?.displayLabel || activeVersion?.label || "")}</p>` : "")}
+          </div>
+        `;
+      }
+
       function renderText(unit) {
         const version = displayedVersion(unit);
         const preview = version?.preview || unit?.preview || "";
         if (!preview) {
           return '<div class="empty">尚未形成译文。</div>';
         }
+        const openFbCount = Number(unit.openFeedbackCount || 0);
+        const sectionComposerOpen =
+          model.feedbackComposer.open && model.feedbackComposer.rowIndex === -1;
         return `
           <div class="reader-title">
-            <h3>${escapeHtml(unit.title_zh)}</h3>
+            ${renderSectionHeadingBlock(unit, version)}
             <div class="version-tools">
               ${unit.versions.length > 1
                 ? renderVersionPicker({
@@ -3055,22 +4448,29 @@
                     action: "display",
                     label: "选择阅读版本",
                   })
-                : `<span class="version-tag">${version?.label || ""}</span>`}
+                : `<span class="version-tag">${escapeHtml(version?.displayLabel || version?.label || "")}</span>`}
               ${unit.versions.length > 1
-                ? '<button class="small-action" id="compareButton">比较版本</button>'
+                ? '<button class="small-action" id="compareButton" type="button">比较版本</button>'
                 : ""}
               ${version?.adopted
                 ? '<span class="adopted-mark">已采用</span>'
                 : version?.reviewStatus === "needs_review"
                   ? '<span class="version-tag">待复核</span>'
                 : version
-                  ? '<button class="small-action" id="adoptButton">采用此版本</button>'
+                  ? '<button class="small-action primary-action" id="adoptButton" type="button">采用此版本</button>'
                   : ""}
+              <button
+                class="small-action ${sectionComposerOpen ? "active" : ""}"
+                id="toggleFeedbackButton"
+                type="button"
+              >${openFbCount ? `批注 · ${openFbCount}` : "批注"}</button>
               ${version?.audio?.status === "ready"
-                ? '<button class="small-action" id="narrationStartButton">▶ 朗读本节</button>'
+                ? '<button class="small-action" id="narrationStartButton" type="button">▶ 朗读本节</button>'
                 : ""}
             </div>
           </div>
+          ${renderSectionFeedbackPanel(unit, false)}
+          ${renderNotesSummary(version, [], false)}
           ${renderAudioManager(unit, version)}
           ${renderSpeechPatchPanel(unit, version)}
           ${version?.reviewStatus === "needs_review" && version?.reviewNote
@@ -3085,63 +4485,138 @@
           return '<div class="empty">至少需要两个版本才能比较。</div>';
         }
         const { base, target } = comparisonPair(unit);
+        const targetNotes = target?.translationNotes;
+        const alignedRows =
+          model.diffMode === "split"
+            ? alignComparisonBlocks(base?.preview || "", target?.preview || "")
+            : [];
+        const unmatchedForSplit =
+          model.diffMode === "split" && targetNotes?.notes?.length
+            ? matchTranslationNotesToRows(targetNotes.notes, alignedRows).unmatched
+            : [];
+        const changedRowCount = alignedRows.filter(
+          (r) => r.state !== "unchanged"
+        ).length;
+        const openFbCount = Number(unit.openFeedbackCount || 0);
+        const sectionComposerOpen =
+          model.feedbackComposer.open && model.feedbackComposer.rowIndex === -1;
+
         return `
           <div class="reader-title">
-            <h3>${escapeHtml(unit.title_zh)} · 版本比较</h3>
-            <button class="small-action" id="closeCompareButton">返回正文</button>
-          </div>
-          <div class="diff-toolbar">
-            <div class="diff-choice">
-              <span>原版本</span>
-              ${renderVersionPicker({
-                id: "compare-base",
-                versions: unit.versions,
-                selectedId: base?.id,
-                action: "compare-base",
-                label: "选择作为比较起点的版本",
-              })}
-            </div>
-            <span class="diff-arrow">→</span>
-            <div class="diff-choice">
-              <span>新版本</span>
-              ${renderVersionPicker({
-                id: "compare-target",
-                versions: unit.versions,
-                selectedId: target?.id,
-                action: "compare-target",
-                label: "选择要比较的新版本",
-              })}
-            </div>
-            <div class="diff-mode" role="group" aria-label="差异显示方式">
+            ${renderSectionHeadingBlock(unit, target)}
+            <div class="version-tools">
+              ${target?.adopted
+                ? '<span class="adopted-mark">新版本已采用</span>'
+                : target && target.reviewStatus !== "needs_review"
+                  ? '<button class="small-action primary-action" id="adoptTargetButton" type="button">采用此版本</button>'
+                  : ""}
               <button
-                class="small-action ${model.diffMode === "inline" ? "active" : ""}"
+                class="small-action ${sectionComposerOpen ? "active" : ""}"
+                id="toggleFeedbackButton"
                 type="button"
-                data-diff-mode="inline"
-                aria-pressed="${model.diffMode === "inline"}"
-              >行内</button>
-              <button
-                class="small-action ${model.diffMode === "paragraph" ? "active" : ""}"
-                type="button"
-                data-diff-mode="paragraph"
-                aria-pressed="${model.diffMode === "paragraph"}"
-              >整段</button>
+              >${openFbCount ? `批注 · ${openFbCount}` : "批注"}</button>
+              <button class="small-action" id="closeCompareButton" type="button">返回正文</button>
             </div>
-            <button class="small-action diff-filter" id="diffFilterButton">
-              ${model.diffOnly ? "显示全文" : "只看改动"}
-            </button>
           </div>
-          <div class="diff-legend" aria-label="差异标记说明">
-            <span class="removed">删去</span>
-            <span class="added">新增</span>
-          </div>
-          <div class="prose diff-prose ${model.diffMode === "paragraph" ? "paragraph-mode" : "inline-mode"}">
-            ${renderVersionDiff(
-              base?.preview || "",
-              target?.preview || "",
-              model.diffOnly,
-              model.diffMode
-            )}
-          </div>
+          ${renderSectionFeedbackPanel(unit, model.diffMode === "split")}
+          ${renderNotesSummary(target, unmatchedForSplit, true)}
+          ${model.diffMode === "split"
+            ? `<div class="compare-controls">
+                <div class="compare-controls-left">
+                  <div class="diff-mode" role="group" aria-label="差异显示方式" style="margin-left:0">
+                    <button class="small-action active" type="button" data-diff-mode="split" aria-pressed="true">双列</button>
+                    <button class="small-action" type="button" data-diff-mode="inline" aria-pressed="false">行内</button>
+                    <button class="small-action" type="button" data-diff-mode="paragraph" aria-pressed="false">整段</button>
+                  </div>
+                  <button class="small-action ${model.diffOnly ? "active" : ""}" id="diffFilterButton" type="button">
+                    ${model.diffOnly ? "显示全文" : "只看改动"}
+                  </button>
+                  <button class="small-action ${model.highlightSpans ? "active" : ""}" id="toggleHighlightButton" type="button" aria-pressed="${model.highlightSpans}">
+                    标出差异
+                  </button>
+                </div>
+                <div class="compare-controls-right">
+                  <span class="compare-stat">${changedRowCount}/${alignedRows.length} 处有改动</span>
+                </div>
+              </div>
+              <div class="split-sheet">
+                <div class="split-sheet-head" aria-label="双列对比版本选择">
+                  <div class="split-col-head">
+                    <div class="split-col-picker">
+                      <span class="split-col-role">基线</span>
+                      ${renderVersionPicker({
+                        id: "compare-base",
+                        versions: unit.versions,
+                        selectedId: base?.id,
+                        action: "compare-base",
+                        label: "选择基线版本",
+                      })}
+                    </div>
+                    ${base?.adopted ? '<span class="adopted-mark">当前采用</span>' : ""}
+                  </div>
+                  <div class="split-col-head">
+                    <div class="split-col-picker">
+                      <span class="split-col-role">审阅</span>
+                      ${renderVersionPicker({
+                        id: "compare-target",
+                        versions: unit.versions,
+                        selectedId: target?.id,
+                        action: "compare-target",
+                        label: "选择审阅版本",
+                      })}
+                    </div>
+                    ${target?.adopted
+                      ? '<span class="adopted-mark">当前采用</span>'
+                      : target?.isRetranslation
+                        ? '<span class="version-tag">待审</span>'
+                        : ""}
+                  </div>
+                </div>
+                ${renderSplitSheetRows(alignedRows, unit, target?.id, targetNotes)}
+              </div>`
+            : `<div class="diff-toolbar">
+                <div class="diff-choice">
+                  <span>原版本</span>
+                  ${renderVersionPicker({
+                    id: "compare-base",
+                    versions: unit.versions,
+                    selectedId: base?.id,
+                    action: "compare-base",
+                    label: "选择作为比较起点的版本",
+                  })}
+                </div>
+                <span class="diff-arrow">→</span>
+                <div class="diff-choice">
+                  <span>新版本</span>
+                  ${renderVersionPicker({
+                    id: "compare-target",
+                    versions: unit.versions,
+                    selectedId: target?.id,
+                    action: "compare-target",
+                    label: "选择要比较的新版本",
+                  })}
+                </div>
+                <div class="diff-mode" role="group" aria-label="差异显示方式">
+                  <button class="small-action" type="button" data-diff-mode="split" aria-pressed="false">双列</button>
+                  <button class="small-action ${model.diffMode === "inline" ? "active" : ""}" type="button" data-diff-mode="inline" aria-pressed="${model.diffMode === "inline"}">行内</button>
+                  <button class="small-action ${model.diffMode === "paragraph" ? "active" : ""}" type="button" data-diff-mode="paragraph" aria-pressed="${model.diffMode === "paragraph"}">整段</button>
+                </div>
+                <button class="small-action diff-filter" id="diffFilterButton" type="button">
+                  ${model.diffOnly ? "显示全文" : "只看改动"}
+                </button>
+              </div>
+              <div class="diff-legend" aria-label="差异标记说明">
+                <span class="removed">删去</span>
+                <span class="added">新增</span>
+              </div>
+              <div class="prose diff-prose ${model.diffMode === "paragraph" ? "paragraph-mode" : "inline-mode"}">
+                ${renderVersionDiff(
+                  base?.preview || "",
+                  target?.preview || "",
+                  model.diffOnly,
+                  model.diffMode
+                )}
+              </div>`}
         `;
       }
 
@@ -3156,8 +4631,8 @@
           <div class="versions">
             ${unit.versions.map((version) => `
               <div class="version-row">
-                <strong>${escapeHtml(version.label)}</strong>
-                <p>${escapeHtml(version.summary || version.status)}${version.taskCount ? ` · ${version.taskCount} 个片段` : ""}</p>
+                <strong>${escapeHtml(version.displayLabel || version.label)}</strong>
+                <p>${escapeHtml(version.summary || version.status)}${version.noteCount ? ` · ${version.noteCount} 处说明` : ""}${version.taskCount ? ` · ${version.taskCount} 个片段` : ""}</p>
                 <time>${dateText(version.updatedAt)}</time>
                 <div class="version-actions">
                   <button class="small-action" data-preview-version="${version.id}">预览</button>
@@ -3183,7 +4658,7 @@
         if (!unit || !versionId) return;
         const response = await fetch("/api/adopt", {
           method: "POST",
-          headers: { "content-type": "application/json" },
+          headers: workbenchJsonHeaders(),
           body: JSON.stringify({
             unitId: unit.unit_id,
             versionId,
@@ -3195,13 +4670,60 @@
         await refresh(true);
       }
 
+      async function submitUserFeedback(versionId) {
+        const unit = currentUnit();
+        const fb = model.feedbackComposer;
+        const comment = fb.comment.trim();
+        if (!unit || !comment) {
+          fb.error = "请先填写具体的修改意见。";
+          renderReader();
+          return;
+        }
+        fb.submitting = true;
+        fb.error = "";
+        renderReader();
+        try {
+          const response = await fetch("/api/feedback", {
+            method: "POST",
+            headers: workbenchJsonHeaders(),
+            body: JSON.stringify({
+              unitId: unit.unit_id,
+              versionId: versionId || "",
+              anchorText: fb.anchorText || "",
+              comment,
+            }),
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok) {
+            throw new Error(result.error || "反馈保存失败");
+          }
+          resetFeedbackComposer();
+          await refresh(true);
+        } catch (error) {
+          fb.submitting = false;
+          fb.error = error instanceof Error ? error.message : "反馈保存失败";
+          renderReader();
+        }
+      }
+
+      async function toggleResolveFeedback(feedbackId) {
+        if (!feedbackId) return;
+        const response = await fetch("/api/feedback/resolve", {
+          method: "POST",
+          headers: workbenchJsonHeaders(),
+          body: JSON.stringify({ feedbackId }),
+        });
+        if (!response.ok) return;
+        await refresh(true);
+      }
+
       async function requestAudioGenerationPlan(modelId) {
         const unit = currentUnit();
         const version = displayedVersion(unit);
         if (!unit?.unit_id || !version?.id || !modelId) return;
         const response = await fetch("/api/audio/plan", {
           method: "POST",
-          headers: { "content-type": "application/json" },
+          headers: workbenchJsonHeaders(),
           body: JSON.stringify({ unitId: unit.unit_id, modelId }),
         });
         const result = await response.json().catch(() => ({}));
@@ -3227,7 +4749,7 @@
         if (!unit?.unit_id || !modelId || !planToken) return;
         const response = await fetch("/api/audio/generate", {
           method: "POST",
-          headers: { "content-type": "application/json" },
+          headers: workbenchJsonHeaders(),
           body: JSON.stringify({ unitId: unit.unit_id, modelId, planToken }),
         });
         const result = await response.json().catch(() => ({}));
@@ -3241,7 +4763,7 @@
         if (!unit || !version?.id || !audioVersionId) return;
         const response = await fetch("/api/audio/adopt", {
           method: "POST",
-          headers: { "content-type": "application/json" },
+          headers: workbenchJsonHeaders(),
           body: JSON.stringify({
             unitId: unit.unit_id,
             translationVersionId: version.id,
@@ -3259,7 +4781,7 @@
         if (!unit || !version?.id || !audioVersionId) return;
         const response = await fetch("/api/audio/publish", {
           method: "POST",
-          headers: { "content-type": "application/json" },
+          headers: workbenchJsonHeaders(),
           body: JSON.stringify({
             unitId: unit.unit_id,
             translationVersionId: version.id,
@@ -3377,7 +4899,7 @@
         try {
           const response = await fetch("/api/audio/patch", {
             method: "POST",
-            headers: { "content-type": "application/json" },
+            headers: workbenchJsonHeaders(),
             body: JSON.stringify({
               unitId: unit.unit_id,
               translationVersionId: version.id,
@@ -3552,15 +5074,137 @@
         });
       }
 
+      function injectReadingTranslationNotes(unit) {
+        if (model.view !== "text" || model.compareMode || !model.readingNotesOpen) {
+          return;
+        }
+        const version = displayedVersion(unit);
+        const notes = version?.translationNotes?.notes || [];
+        if (!notes.length) return;
+        const prose = el("reader")?.querySelector(".prose");
+        if (!prose) return;
+        const candidates = Array.from(
+          prose.querySelectorAll(
+            "p, blockquote, .table-wrap, ul, ol:not(.footnotes ol), .footnotes li"
+          )
+        ).filter(
+          (node) => !node.closest(".note-inline, .notes-summary")
+        );
+        const norm = (s) => String(s || "").replace(/\s+/g, "");
+        const unmatched = [];
+        notes.forEach((note) => {
+          const anchor = norm(note.anchorText);
+          const targetNode = anchor
+            ? candidates.find((node) => norm(node.textContent).includes(anchor))
+            : null;
+          if (!targetNode) {
+            unmatched.push(note);
+            return;
+          }
+          if (targetNode.matches(".footnotes li")) {
+            targetNode
+              .querySelector(".footnote-body")
+              ?.insertAdjacentHTML("beforeend", renderInlineNote(note));
+          } else {
+            targetNode.insertAdjacentHTML("afterend", renderInlineNote(note));
+          }
+        });
+        if (unmatched.length) {
+          el("reader")
+            ?.querySelector(".notes-summary")
+            ?.insertAdjacentHTML(
+              "beforeend",
+              `<div>${unmatched.map(renderInlineNote).join("")}</div>`
+            );
+        }
+      }
+
       function bindReaderActions() {
         bindVersionPickers();
         const compareButton = el("compareButton");
         if (compareButton) {
           compareButton.addEventListener("click", () => {
+            resetFeedbackComposer();
             model.compareMode = true;
+            model.diffMode = "split";
             model.compareBaseVersionId = null;
             model.compareTargetVersionId = displayedVersion()?.id || null;
             renderReader();
+          });
+        }
+        el("toggleNotesButton")?.addEventListener("click", () => {
+          if (model.compareMode) {
+            model.compareNotesOpen = !model.compareNotesOpen;
+          } else {
+            model.readingNotesOpen = !model.readingNotesOpen;
+          }
+          renderReader();
+        });
+        el("toggleHighlightButton")?.addEventListener("click", () => {
+          model.highlightSpans = !model.highlightSpans;
+          renderReader();
+        });
+        el("toggleFeedbackButton")?.addEventListener("click", () => {
+          const opening = !(
+            model.feedbackComposer.open && model.feedbackComposer.rowIndex === -1
+          );
+          resetFeedbackComposer();
+          model.feedbackComposer.open = opening;
+          renderReader();
+          if (opening) {
+            requestAnimationFrame(() => el("feedbackCommentInput")?.focus());
+          }
+        });
+        document.querySelectorAll("[data-row-comment]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.rowComment);
+            const sameRow =
+              model.feedbackComposer.open &&
+              model.feedbackComposer.rowIndex === idx;
+            resetFeedbackComposer();
+            if (!sameRow) {
+              model.feedbackComposer.open = true;
+              model.feedbackComposer.rowIndex = idx;
+              model.feedbackComposer.anchorText = btn.dataset.rowQuote || "";
+            }
+            renderReader();
+            if (!sameRow) {
+              requestAnimationFrame(() => el("feedbackCommentInput")?.focus());
+            }
+          });
+        });
+        el("cancelFeedbackButton")?.addEventListener("click", () => {
+          resetFeedbackComposer();
+          renderReader();
+        });
+        el("feedbackCommentInput")?.addEventListener("input", (event) => {
+          model.feedbackComposer.comment = event.currentTarget.value;
+          model.feedbackComposer.error = "";
+        });
+        el("submitFeedbackButton")?.addEventListener("click", () => {
+          const unit = currentUnit();
+          const activeVer = model.compareMode
+            ? comparisonPair(unit).target
+            : displayedVersion(unit);
+          void submitUserFeedback(activeVer?.id || "");
+        });
+        document.querySelectorAll("[data-resolve-feedback]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            void toggleResolveFeedback(btn.dataset.resolveFeedback);
+          });
+        });
+        const adoptTargetButton = el("adoptTargetButton");
+        if (adoptTargetButton) {
+          adoptTargetButton.addEventListener("click", async () => {
+            const target = comparisonPair(currentUnit()).target;
+            if (!target?.id) return;
+            adoptTargetButton.disabled = true;
+            try {
+              await adoptVersion(target.id);
+            } catch {
+              adoptTargetButton.disabled = false;
+              adoptTargetButton.textContent = "未能采用";
+            }
           });
         }
         const closeCompareButton = el("closeCompareButton");
@@ -3771,12 +5415,18 @@
 
       function renderReader() {
         const unit = currentUnit();
-        el("reader").innerHTML =
+        const readerEl = el("reader");
+        readerEl.classList.toggle(
+          "is-wide",
+          model.view === "text" && model.compareMode && model.diffMode === "split"
+        );
+        readerEl.innerHTML =
           model.view === "versions"
             ? renderVersions(unit)
             : model.compareMode
               ? renderComparison(unit)
               : renderText(unit);
+        injectReadingTranslationNotes(unit);
         bindReaderActions();
         syncNarrationForReader(unit);
       }
@@ -3788,12 +5438,17 @@
 
         el("partCount").textContent = state.book.partCount;
         el("chapterCount").textContent = state.book.chapterCount;
-        el("completedUnits").textContent = state.book.completedUnitCount;
-        el("versionCount").textContent = state.book.versionCount;
+        const totalUnits = state.book.totalUnitCount || 76;
+        el("retranslatedUnits").textContent = `${state.book.retranslatedUnitCount || 0}/${totalUnits}`;
+        el("adoptedRetranslations").textContent = `${state.book.adoptedRetranslationCount || 0}/${totalUnits}`;
         el("updated").textContent = `更新 ${dateText(state.updatedAt)}`;
 
-        el("chapterPart").textContent = `第${chapter.partNumber}篇 · ${chapter.partTitle}`;
-        el("chapterTitle").textContent = `${chapter.numberLabel} ${chapter.title}`;
+        el("chapterPart").textContent = chapter.frontMatter
+          ? `序言与版本说明${chapter.author ? ` · ${chapter.author}` : ""}`
+          : `第${chapter.partNumber}篇 · ${chapter.partTitle}`;
+        el("chapterTitle").textContent = [chapter.numberLabel, chapter.title]
+          .filter(Boolean)
+          .join(" ");
         el("chapterStatus").textContent = chapter.statusLabel;
         el("chapterStatus").className = `status ${chapter.status}`;
         el("chapterSections").textContent =
@@ -3934,8 +5589,15 @@
              readingPositionRestored = true;
            }
            if (!currentChapter()) {
+             const readyChapter = allChapters().find((ch) =>
+               (ch.sections || []).some(
+                 (u) => u.retranslationStatus === "ready_for_review"
+               )
+             );
              model.chapterId =
-               next.parts[0]?.chapters[0]?.id || next.defaultChapterId;
+               readyChapter?.id ||
+               next.parts[0]?.chapters[0]?.id ||
+               next.defaultChapterId;
            }
            const current = currentChapter();
            if (

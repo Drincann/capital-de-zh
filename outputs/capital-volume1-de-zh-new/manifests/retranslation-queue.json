@@ -1,0 +1,2661 @@
+{
+  "campaign_id": "capital-v1-full-retranslation-v22",
+  "standard_version": "reader-edition-v22",
+  "edition_lineage": "carbon-retranslation-v22",
+  "translator_label": "本轮重译",
+  "charter_path": "spec/retranslation-charter-v22.md",
+  "charter_sha256": "4bf9ea45b2593ab2119ddabf18172dac3b83b31f3504fd627ecdd0852ab1b7de",
+  "terminology_path": "decisions/terminology.tsv",
+  "terminology_sha256": "38091385d47ec6bc8c7322d3b37db8b7fbc2a268021efbfe029914aa7d93b4b1",
+  "glossary_path": "decisions/glossary-and-scaffolding.json",
+  "glossary_sha256": "28b32f458b2f43f81f5d3f16ccd5291e3ba59c3ebdd7f4fcd9918d76c22db754",
+  "created_at": "2026-12-25T14:32:20.563282+00:00",
+  "updated_at": "2026-12-27T19:32:51.855Z",
+  "total_units": 76,
+  "units": [
+    {
+      "order": 1,
+      "unit_id": "fm01",
+      "chapter_id": "fm01",
+      "part_title": "序言与跋",
+      "chapter_title": "第一版序言",
+      "section_title": "第一版序言",
+      "section_number": 0,
+      "is_front_matter": true,
+      "source_path": "chapters/fm01/source/de-1890.txt",
+      "baseline_adopted_version": "fm01-v1",
+      "baseline_artifact_path": "reader-edition/versions/fm01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-fm01-p0010",
+          "problem": "当前采用稿 `fm01-v1` 有两处失真：（1）把马克思带冷峻反讽色彩的 `zeichne ich keineswegs in rosigem Licht`（绝没有描绘成一片玫瑰色）改成了道德评判式的“绝不是正面人物”，恰好落入马克思本段极力澄清的“道德好人／坏人归罪论”俗套；（2）把贯穿《资本论》全书的方法论核心概念 `Personifikation ökonomischer Kategorien`（经济范畴的人格化／化身——资本与土地所有权通过人来行动，使资本家成为“人格化的资本”）矮化成了日常社会分层意义上的“代表着一定的经济地位”，削掉了“经济关系支配人、把人变成其化身”的理论锋芒。",
+          "suggested_fix": "改为：“为了避免可能的误解，我还要说明一句。我绝没有把资本家和土地所有者的形象描绘成一片玫瑰色。但我在这里谈到个人，只限于把他们看作经济范畴在人身上的化身（人格化），看作特定阶级关系和利益的承担者。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "fm01-v4",
+      "notes_path": "reader-edition/version-notes/fm01-v4.json",
+      "updated_at": "2026-12-27T19:32:51.780Z"
+    },
+    {
+      "order": 2,
+      "unit_id": "fm02",
+      "chapter_id": "fm02",
+      "part_title": "序言与跋",
+      "chapter_title": "第二版跋",
+      "section_title": "第二版跋",
+      "section_number": 0,
+      "is_front_matter": true,
+      "source_path": "chapters/fm02/source/de-1890.txt",
+      "baseline_adopted_version": "fm02-v1",
+      "baseline_artifact_path": "reader-edition/versions/fm02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-fm02-p0010 (and note-001, note-002)",
+          "problem": "德文底本（MEGA II/10）在序跋中采用“按印刷页重新编号”的脚注体制，第12页与第14页各有一个注 `1)`。中文线上稿 `fm02-v1.md` 未作通篇连续编号转换，在同一个 Markdown 文件的第7/13行与第23/25行重复使用了完全相同的脚注标识符 `[^1]`，导致标准 Markdown / GFM / Pandoc 渲染器发生脚注 ID 冲突（覆盖第一条注或点击跳错位置）。",
+          "suggested_fix": "将第23行正文注码 `[^1]` 与第25行注文定义 `[^1]: 德国庸俗经济学中那些满嘴胡话的人……` 统一改为 `[^2]`。"
+        },
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-fm02-p0002 (and p0003, p0005, p0006, p0007, p0008, p0009)",
+          "problem": "《第二版跋》系统性地把 `innerhalb des bürgerlichen Gesichtskreises`（在资产阶级眼界之内）和全文6处 `bürgerliche Oekonomie`（资产阶级政治经济学，其中 `p0006`、`p0009` 马克思还特意给 `„bürgerlichen“` 打了引号以突显其阶级属性）全部改译成“从资本主义立场”“资本主义经济学”，并且直接删掉了 `So weit sie bürgerlich ist, d. h.`（“只要政治经济学是资产阶级的，也就是说……”）这一关键定义语。在现代汉语里，“资本主义经济学”容易被普通读者理解成按研究对象划分的“研究资本主义的经济学”；而马克思恰恰是在按阶级视野界定“资产阶级经济学”（把资本主义制度当作永恒自然终点的经济学），并在 `p0009` 与代表“无产阶级”的政治经济学批判相对照。同时这也与同分片 `ch01-s03-v4` 第9行、`ch01-s04-v3` 第25行的“资产阶级经济学”术语不一致。",
+          "suggested_fix": "第5行改为：“等这些关系真正出现，阶级斗争又已经发展到使他们无法在资产阶级眼界之内继续作不带顾虑的研究了。只要政治经济学还是资产阶级的——也就是说，不是把资本主义秩序看成终将过去的历史发展阶段，而是反过来把它看成社会生产绝对、最终的形态——它就只能在阶级斗争尚未公开、或只零星显露时保持科学性。”并将第7、11、15、17、19、21行的“资本主义（政治）经济学”统一修正为“资产阶级（政治）经济学”（第15、21行保留原文引号作“‘资产阶级’经济学”）。"
+        },
+        {
+          "severity": "low",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-fm02-p0015 (and v1-fm02-p0004 to p0005)",
+          "problem": "俄国评论家考夫曼引文中的俄式德语 `auf andren Gebieten der Biologie` 被死板直译成“类似于生物学其他领域中的发展史”，按现代汉语字面逻辑等于说“经济生活本身就是生物学的一个领域”，令普通读者读到时顿生荒谬感（19世纪俄语语境顺着前句“生活［Leben］一旦越过一个发展时期……”把广义“生命研究”统称生物学，实指与动植物生命界演进史相类似）。此外，同篇《第二版跋》第9—11行谈及英国“《谷物法》”“反谷物法同盟”“皮尔爵士以来的自由贸易立法”时未补一句背景，零背景读者看不出工业资本家为何为《谷物法》与土地贵族激烈搏斗。",
+          "suggested_fix": "第41行改为：“简而言之，经济生活呈现的现象，同生物界（如动植物）的发展演化史十分相似……”（紧接下一段“不同的社会有机体彼此之间的差别，同不同植物和动物有机体之间的差别一样深刻”，文意即完全顺畅）。同时建议在第9行“在英国，它则从《谷物法》开始公开爆发”后补简短说明：“〔译者注：英国《谷物法》通过高关税限制外国粮食进口以维持贵族地主的高粮价和高地租，却推高了工人生活费和工厂主的工资成本，1846年在皮尔首相任内被废除。〕”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "fm02-v2",
+      "notes_path": "reader-edition/version-notes/fm02-v2.json",
+      "updated_at": "2026-12-27T19:32:51.783Z"
+    },
+    {
+      "order": 3,
+      "unit_id": "fm03",
+      "chapter_id": "fm03",
+      "part_title": "序言与跋",
+      "chapter_title": "第三版序言",
+      "section_title": "第三版序言",
+      "section_number": 0,
+      "is_front_matter": true,
+      "source_path": "chapters/fm03/source/de-1890.txt",
+      "baseline_adopted_version": "fm03-v1",
+      "baseline_artifact_path": "reader-edition/versions/fm03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "fm03-v2",
+      "notes_path": "reader-edition/version-notes/fm03-v2.json",
+      "updated_at": "2026-12-27T19:32:51.784Z"
+    },
+    {
+      "order": 4,
+      "unit_id": "fm04",
+      "chapter_id": "fm04",
+      "part_title": "序言与跋",
+      "chapter_title": "第四版序言",
+      "section_title": "第四版序言",
+      "section_number": 0,
+      "is_front_matter": true,
+      "source_path": "chapters/fm04/source/de-1890.txt",
+      "baseline_adopted_version": "fm04-v1",
+      "baseline_artifact_path": "reader-edition/versions/fm04-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "fm04-v2",
+      "notes_path": "reader-edition/version-notes/fm04-v2.json",
+      "updated_at": "2026-12-27T19:32:51.786Z"
+    },
+    {
+      "order": 5,
+      "unit_id": "ch01-s01",
+      "chapter_id": "ch01",
+      "chapter_number": 1,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "商品",
+      "section_title": "商品的两个因素：使用价值和价值",
+      "section_number": 1,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch01/source/de-1890.txt",
+      "baseline_adopted_version": "ch01-s01-v10",
+      "baseline_artifact_path": "reader-edition/versions/ch01-s01-v10.md",
+      "fr_source_path": "chapters/ch01/source/fr-1872-1875.txt",
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch01-s01-p0011",
+          "problem": "当前线上采用稿 `ch01-s01-v10` 同时犯下两重硬伤：（1）彻底删去了《资本论》全书最著名、承担核心理论诊断功能的两个意象——`gespenstige Gegenständlichkeit`（幽灵般的对象性／客观存在，直指价值看不见摸不着却又客观支配交换的诡异性质，与第四节商品拜物教直接呼应）与 `eine bloße Gallerte unterschiedsloser menschlicher Arbeit`（无差别人类劳动的冻胶／凝结物）；（2）把 `gemeinschaftlichen gesellschaftlichen Substanz`（共同的社会实体／实质）偷换成了“共同社会劳动”，混淆了马克思严格区分的“价值的社会实体（抽象人类劳动）”与直接的“共同社会劳动”（商品生产恰恰是彼此独立的私人劳动，不是直接的共同社会劳动！）。",
+          "suggested_fix": "改为：“现在来看看这些劳动产品还剩下什么。它们身上只剩下同一种幽灵般的客观存在——看不见、摸不着任何具体物性，只是一团由无差别人类劳动凝成的‘冻胶’，也就是说，只表明生产中耗费了人类劳动力、积累了人类劳动，而不管这种劳动力是以什么具体方式耗费的。作为这种共同社会实体的结晶，它们就是价值——商品价值。”"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch01-s01-p0010",
+          "problem": "过度压缩推理链并错用并列连接词“与此同时”，在第一章最关键的“从劳动产品推导出抽象人类劳动”处造成隐性跳步。普通读者读到“它们只剩下一个共同点：都是劳动产品。与此同时，我们也不再区分木工、建筑、纺纱等具体劳动”，会立刻产生疑问：既然还承认为劳动产品，为什么“与此同时”又要撇开木工、纺纱等具体劳动？是不是作者人为多加了一条假设？原文其实有严密的因果桥段：“然而，就连‘劳动产品’也已经在我们手里变了样”——既然抽去了使用价值，也就抽去了使它成为桌子、房屋或棉纱的一切具体物质形态；“随着劳动产品的有用性质消失，体现在产品中的劳动的有用性质也必然随之消失（既然不再作为桌子、棉纱来对待，‘做桌子的劳动’和‘纺纱的劳动’的区别也就一并消失了）”。译稿把严格的因果必然（`Mit ... verschwindet ..., es verschwinden also...`）压扁成了平行的“与此同时”，使关键论证断裂。",
+          "suggested_fix": "改为：“现在如果撇开商品体的使用价值，它们就只剩下一个属性：都是劳动产品。然而，就连这个‘劳动产品’也已经在我们手里变了样。一旦撇开它的使用价值，也就同时撇开了使它成为有用物品的一切具体物质成分和形态——它不再是桌子、房屋、棉纱或其他任何具体有用物，一切感官特征都抹去了。既然劳动产品的具体有用性质已经消失，体现在其中的劳动的具体有用性质也就随之消失，木工劳动、建筑劳动、纺纱劳动等具体劳动形式之间的差别自然也一并消失，全都归结为同一种无差别的人类劳动，也就是抽象人类劳动。”"
+        },
+        {
+          "severity": "low",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch01-s01-p0006, v1-ch01-s01-p0007, v1-ch01-s01-p0016",
+          "problem": "19世纪旧度量衡在全书首次出场时完全裸奔，且跨节注释位置严重倒挂：“夸特（Quarter）”“英担（Ctr.）”“蒲式耳（Bushel）”在第一章第一节第29、31、59行首次出现时毫无说明（现代普通读者极易把“一夸特”误猜成“四分之一斤／吨”，对“英担”“蒲式耳”也毫无概念）；直到约一万五千字之后、全书第7次出现“夸特”的 `ch01-s03-v4.md` 第226行，才突然冒出一句 `〔译者注：“夸特”是英国旧时计量谷物的单位。〕`，而“英担”“蒲式耳”则始终无注。这是因为各小节分头按不同版本标准（`v19` vs `v21`）迭代，缺乏跨单元首现术语统筹。",
+          "suggested_fix": "将度量衡说明前移至全书首次出现处（`ch01-s01`），给出直观现代换算量级，并删去 `ch01-s03-v4` 第226行迟到的重复注：第29行首次出现“一夸特小麦”时注“〔译者注：夸特是英国旧制谷物容量单位，1夸特合8蒲式耳，约291升，装小麦重约218公斤〕”；第31行“若干英担铁”注“〔译者注：1英担约合50.8公斤〕”；第59行“八蒲式耳小麦”若前注已交代“1夸特合8蒲式耳（1蒲式耳约36.4升）”即可自然贯通。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch01-s01-v13",
+      "notes_path": "reader-edition/version-notes/ch01-s01-v13.json",
+      "updated_at": "2026-12-27T19:32:51.787Z"
+    },
+    {
+      "order": 6,
+      "unit_id": "ch01-s02",
+      "chapter_id": "ch01",
+      "chapter_number": 1,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "商品",
+      "section_title": "商品中所包含的劳动的双重性质",
+      "section_number": 2,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch01s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch01-s02-v5",
+      "baseline_artifact_path": "reader-edition/versions/ch01-s02-v5.md",
+      "fr_source_path": "chapters/ch01s02/source/fr-1872-1875.txt",
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch01-s02-p0010",
+          "problem": "严重误译并凭空编造句子，导致类比方向完全颠倒、上下文自相矛盾。德文（及法文版 `fr-ch01-s02-p0012`）的原意是：正如在资产阶级社会里，将军或银行家神气显赫，而没有任何头衔的“纯粹普通人”（der Mensch schlechthin）只扮演很寒酸卑微的角色；这里说的“一般人类劳动”也是同样卑微朴素的东西——它（Sie）就是每个普通人不经特殊训练、身体里本来就有的那种简单劳动力的耗费。译稿误读了 `so steht es auch hier... Sie ist...` 的指代衔接，删去 `Sie ist` 的判断结构，凭空塞入一句原文根本没有的“形成价值的不是裁缝或织工这样的具体劳动，而是撇开具体形式后的一般人类劳动”，造成荒唐的逻辑撞车（前句说“具体身份重要、一般人没地位”，紧接着说“这里的劳动也是如此：不看具体劳动、只看一般人类劳动”——明明正相反，怎么叫“也是如此”？）。同段还漏译了“经验表明，这种折算每时每刻都在发生”（`Daß diese Reduktion beständig vorgeht, zeigt die Erfahrung`）以及前文“在同一人交替缝衣和织布的社会状态下，二者只是同一人劳动的不同变换，正如裁缝今天做上衣、明天做裤子”的论证，并把注 `[^15]` 错挂到了前一句上。",
+          "suggested_fix": "改为：“不过，商品价值所表现的只是纯粹的一般人类劳动，是一般人类劳动力的耗费。这就像在资产阶级社会里，将军或银行家扮演着显赫的角色，而没有任何头衔的‘普通人’却只扮演很寒酸的角色一样[^14]，这里说的‘一般人类劳动’也是如此：它不过是每个普通人不经特殊训练、在自己身体里平均具备的那种简单劳动力的耗费。……较复杂的劳动只算作强化了的、或者说倍加的简单劳动，因此少量的复杂劳动等于多量的简单劳动。日常经验表明，这种折算每时每刻都在实际发生。哪怕一件商品是极复杂劳动的产品，它的价值也会把它同简单劳动的产品等量齐观，因而本身也只代表一定数量的简单劳动。[^15]”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch01-s02-v6",
+      "notes_path": "reader-edition/version-notes/ch01-s02-v6.json",
+      "updated_at": "2026-12-27T19:32:51.789Z"
+    },
+    {
+      "order": 7,
+      "unit_id": "ch01-s03",
+      "chapter_id": "ch01",
+      "chapter_number": 1,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "商品",
+      "section_title": "价值形式或交换价值",
+      "section_number": 3,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch01s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch01-s03-v4",
+      "baseline_artifact_path": "reader-edition/versions/ch01-s03-v4.md",
+      "fr_source_path": "chapters/ch01s03/source/fr-1872-1875.txt",
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch01-s03-p0044",
+          "problem": "即便在已升级至 `reader-edition-v21` 标准的 `ch01-s03-v4` 中，等价形式之谜仍被三度主观心理化：（1）把结构性的 `Umgekehrt mit der Aequivalentform`（等价形式则正好相反）译为“等价形式却给人相反的印象”；（2）把马克思刻意使用的直陈句 `also von Natur Werthform besitzt`（上衣就凭它本来的日常实物模样直接表现价值，因而在自然形态上就具有价值形式——紧接着才限定“当然，这一点只在价值关系内部才成立”）加上“仿佛”，削弱了“关系内部真实成立、脱离关系仍看似天然具备”的辩证张力；（3）把客观表象 `scheint ... von Natur zu besitzen` 译成“人们会误以为……”。此外，段末把马克思讽刺经济学家用牲畜、皮革等“商品贱民（Waarenpöbel）”顶替金银来消解货币之谜的辛辣等级隐喻，磨平为寡淡的“普通商品”。",
+          "suggested_fix": "改为：“等价形式则正好相反。它的特点恰恰在于：像上衣这样一个商品体，就凭它本来那副日常模样直接表现价值，因而在自然形态上就具有价值形式。当然，这一点只在麻布把上衣当作等价物的价值关系内部才成立。[^21] 可是，一件东西的属性通常不是由它同别的东西的关系产生，而只是在关系中表现出来；于是，上衣看起来也像是天然就具有等价形式、天然就具有直接可交换的属性，就像它天然有重量、能保暖一样。……为了把金银的神秘色彩解释掉，他们便拿一些不那么耀眼的商品去顶替金银，还总是不厌其烦地背诵那份曾经充当过等价物的‘商品贱民’清单（如牲畜、盐、兽皮之类）。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch01-s03-v5",
+      "notes_path": "reader-edition/version-notes/ch01-s03-v5.json",
+      "updated_at": "2026-12-27T19:32:51.790Z"
+    },
+    {
+      "order": 8,
+      "unit_id": "ch01-s04",
+      "chapter_id": "ch01",
+      "chapter_number": 1,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "商品",
+      "section_title": "商品的拜物教性质及其秘密",
+      "section_number": 4,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch01s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch01-s04-v3",
+      "baseline_artifact_path": "reader-edition/versions/ch01-s04-v3.md",
+      "fr_source_path": "chapters/ch01s04/source/fr-1872-1875.txt",
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch01-s04-p0022 (and ch02 note-001 / Note 36)",
+          "problem": "整条第36号脚注在全书中彻底漏译丢失，导致线上稿与合编章稿从 `[^35]` 直接跳到第二章的 `[^37]`。根因是 MEGA II/10 第82页同时包含第一章第四节末尾与第二章开头，工作底本切分脚本把 `36)` 的正文注码留在了 `ch01s04/source/de-1890.txt` 末尾（`v1-ch01-s04-p0022`），却把注36的正文切到了 `ch02/source/de-1890.txt` 的 `[note-001]`，结果两个单元的译稿都漏掉了这条重要理论注释（马克思在此阐明李嘉图如何把交换价值的“表面相对性”还原为背后作为人类劳动表现的真实关系，以及李嘉图学派为何无力驳倒贝利）。此外，正文引出注36的“善良的道格培里教导守夜人西科尔”未交代出自莎士比亚喜剧《无事生非》中爱把后天教养与天生属性说反的糊涂警官，普通读者看不懂结尾反讽。",
+          "suggested_fix": "正文末尾改为：“说到这里，谁不会想起莎士比亚喜剧《无事生非》里那位爱颠倒黑白的糊涂警官道格培里？他这样教导守夜人西科尔：‘长得体面，是境遇的恩赐；会读会写，却是娘胎里天生的。’[^36]”并补回注36：“[^36]: 《评论》一书的作者和塞缪尔·贝利指责李嘉图把交换价值从纯粹相对的东西变成了绝对的东西。事实正好相反。钻石、珍珠等物品作为交换价值看似只有一种表面的相对性，李嘉图却把它还原为表象背后的真实关系——它们之所以能相互比较，只是因为都表现着人类劳动。李嘉图学派答复贝利时之所以态度粗暴却打不中要害，只是因为他们在李嘉图本人的著作里也找不到价值同价值形式（即交换价值）之间的内在联系。”"
+        },
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch01-s04-p0006",
+          "problem": "漏译了全节最核心的哲学判断 `als das was sie sind`（法文版同样明写 `apparaissent ce qu’ils sont`——“如其本来所是地呈现出来”），并把客观呈现 `erscheinen` 改写为主观视觉“生产者看到的”，又把 `sachliche Verhältnisse der Personen`（人与人之间的物的关系／物化关系）弱化为“人与人之间借助物形成的关系”。在商品拜物教中，私人生产者在生产过程本身中本就没有直接的社会关系，他们的社会联系在现实中就只能作为物的交换而存在；因此这种关系向生产者呈现出来的，恰恰就是“它们在现实中本来的样子”（不是劳动中人与人的直接社会关系，而是人与人之间物化的关系、物与物之间的社会关系）。删去 `als das was sie sind`，再配合第11行把 `oder gesellschaftliche Dinge`（即社会的物）虚化成“又仿佛带着……社会属性”、第51行把 `gegenständlichen Schein`（客观表象）译成“假象”，会把马克思揭示的客观社会关系颠倒矮化成“人们看走了眼的主观错觉”。",
+          "suggested_fix": "改为：“因此，在这些生产者面前，他们各自私人劳动之间的社会关系，就如其实情地表现为它们本来的样子：不是人们在劳动本身中直接结成的社会关系，反而是人与人之间的物的关系，以及物与物之间的社会关系。”（同时第11行去掉多余的“仿佛”，改为“成了一种既可感知又超感官的物，也就是社会的物”；第51行 `gegenständlichen Schein` 统一译为“客观表象”而非“假象”。）"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch01-s04-note-001 (Note 25) and note-005 (Note 29)",
+          "problem": "两处19世纪欧洲历史掌故在无任何说明的情况下直译裸奔，无学科与欧洲近代史背景的普通中国读者完全无法读懂：（1）注25“当世界其他地方似乎都停着不动时，中国和桌子却跳起舞来——为了鼓励其他人”：读者根本看不懂“中国和桌子跳起舞来”是什么意思（指1848年欧洲革命失败后的政治沉寂期，中国爆发了太平天国运动，而欧洲上流社会风靡招魂术“转桌／跳桌热”［Tischrücken］，末尾借伏尔泰《老实人》名句反讽）；（2）注29“李嘉图似乎只知道‘欧文先生的平行四边形’这一种社会形式”：普通读者会把“平行四边形”当成几何图形，不知指英国空想社会主义者罗伯特·欧文设计的按四方形院落布局的合作公社。",
+          "suggested_fix": "在两处注文末补充简短译者说明：注25改为“人们还记得，当世界其他地方似乎都停滞不动时，中国和桌子却开始跳起舞来——为了给别人打气。〔译者注：指1848年欧洲革命失败后的政治沉寂年代，中国爆发了太平天国起义，而欧洲沙龙里则风靡招魂术‘转桌热’；‘为了给别人打气’借用了伏尔泰《老实人》中的反讽名句。〕”；注29相应句改为“除了资产阶级社会，李嘉图似乎只知道‘欧文先生的平行四边形’〔译者注：指英国空想社会主义者罗伯特·欧文设想的四方形合作公社社区〕这一种社会形式。”"
+        },
+        {
+          "severity": "low",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch01-s04-note-007 (Note 31)",
+          "problem": "将 `aus dem dritten und vierten Buch dieser Schrift`（从本书第三册和第四册中）误译为“本书第三卷和第四卷”，与同分片《第一版序言》（`fm01-v1.md` 第27行：“全书计划分为三卷，共含四册。第二卷将收入第二册和第三册……最后的第三卷将收入第四册，讨论理论史”）直接冲突——马克思当时的写作计划只有三卷（Band）、四册（Buch），并不存在“第四卷”。",
+          "suggested_fix": "改为：“李嘉图对价值量的分析并不充分，尽管这已经是其中最好的分析。这一点读者将在本书第三册和第四册中看到。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch01-s04-v4",
+      "notes_path": "reader-edition/version-notes/ch01-s04-v4.json",
+      "updated_at": "2026-12-27T19:32:51.791Z"
+    },
+    {
+      "order": 9,
+      "unit_id": "ch02-s01",
+      "chapter_id": "ch02",
+      "chapter_number": 2,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "交换过程",
+      "section_title": "交换过程",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch02/source/de-1890.txt",
+      "baseline_adopted_version": "ch02-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch02-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch02-p0016",
+          "problem": "在第二章收束“货币拜物教”的画龙点睛段中，把马克思刻意使用的直陈判断 `sind`（“金银刚从大地肚肠里开采出来，同时就是一切人类劳动的直接化身”）擅自加字虚化为“金银仿佛刚从地底出来，就已经是一切人类劳动的直接化身”。在商品交换已结晶出货币的社会里，形成货币的社会中介过程已经在结果中消失，刚挖出来的天然金银在现实经济运行中“真的直接就是”一切人类劳动的社会化身（能直接买到任何劳动产品）——正因为一块天然金属在现实中真拥有这种直接支配一切社会劳动的权力，才构成了“货币的魔力”（`Daher die Magie des Geldes`），绝非“仿佛”的主观幻觉。同段开头还把客观结构表象 `zu besitzen scheint` 矮化为心理色彩极强的“也会给人一种错觉”，并漏掉了马克思极具诊断力的矛盾修辞 `gesellschaftliche Natureigenschaft`（“社会的自然属性”）。",
+          "suggested_fix": "改为：“前面已经看到，哪怕在最简单的价值表现‘x量商品A＝y量商品B’中，用来表现另一件商品价值量的那件物品，看起来也像是不依赖这种关系、天然就具备等价形式这种‘社会的自然属性’。……商品自己什么也不用做，就发现自己的价值形态已经现成地摆在面前，成了存在于它们之外、又同它们并列的一种商品体。金银这些天然物品，刚从大地深处开采出来，在社会上同时就是一切人类劳动的直接化身。货币的魔力就由此而来。”"
+        },
+        {
+          "severity": "low",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch02-p0009",
+          "problem": "“把土地当作货币的设想……始于17世纪的后三分之一，直到一个世纪后的法国资产阶级革命，才第一次有人试图在全国范围内实行”在毫无历史背景提示的情况下，会让普通读者一头雾水：土地搬不走，怎么“当作货币”在全国实行？此处马克思指的是17世纪末英国约翰·布里斯科、休·张伯伦等人提出的“土地银行（以地产作抵押直接发行流通纸币）”设想，以及1789年法国大革命期间以没收的教会和王室地产为抵押在全国发行流通纸币“指券（Assignats）”的历史事件。补入十余字说明即可消除阅读卡点。",
+          "suggested_fix": "改为：“把土地当作货币的设想，只可能出现在已经成熟的资产阶级社会。这个设想始于17世纪最后三十多年〔译者注：指当时英国出现的以土地抵押发行流通纸币的‘土地银行’方案〕，直到一个世纪后的法国资产阶级革命，才第一次有人试图在全国范围内实行〔译者注：指法国大革命政府以没收的教会和王室土地为担保发行的流通纸币‘指券’〕。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch02-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch02-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.792Z"
+    },
+    {
+      "order": 10,
+      "unit_id": "ch03-s01",
+      "chapter_id": "ch03",
+      "chapter_number": 3,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "货币或商品流通",
+      "section_title": "价值尺度",
+      "section_number": 1,
+      "section_count": 3,
+      "is_front_matter": false,
+      "source_path": "chapters/ch03s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch03-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch03-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch03s01-p0017",
+          "problem": "把 `dieser begriffslos sachlichen, aber auch einfach gesellschaftlichen Form` 误译为“从名称本身看不出任何内在含义，却客观存在并由社会共同使用”，同时造成概念失真与虚假转折（`logic_jump_or_connector`）。在马克思拜物教与货币形式分析中，`begriffslos sachlich` 绝不是“客观存在”，而是“看不出背后概念（完全抹去了劳动价值关系痕迹）、纯属外在物象的”（即人与人的社会劳动关系固化为一个冷冰冰的金属重量/货币符号这种“物的形式”），`aber auch einfach gesellschaftlich` 则是说“但同时又简洁明了、全社会直接通用”。译成“看不出任何内在含义，却客观存在”把 `sachlich`（物象化的）错当成“客观存在”，更让普通读者莫名其妙：为什么“名称看不出含义”要同“客观存在”构成“却”的转折？",
+          "suggested_fix": "改为：“另一方面，价值既然有别于商品世界千差万别的具体形体，就必然要发展成这样一种形式：表面上只是冷冰冰的外在物象、完全看不出背后的社会劳动关系，同时却又简洁划一、在全社会直接通用。[^62]”"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch03s01-p0016 (with p0014, p0015, p0018, note-010, note-013)",
+          "problem": "19世纪英国非十进制币制与旧度量衡在多处算账推导中完全裸奔，且“磅/镑/英镑”译名自相混乱，造成十进制背景的现代普通读者算不出账：① 全章未交代 `1英镑 = 20先令、1先令 = 12便士`，也未解释 `1夸特`（英国谷物容量单位，约290升）和金衡 `盎司`（约31.1克），导致读者看到第60行与注61“1盎司黄金 = 3英镑17先令10½便士”、注59“1英镑只等于大约1/4盎司黄金”、注62“把1/4盎司黄金铸成20先令”、第64行“2英镑，也就是大约半盎司黄金”（以及 `ch03-s02` 第15、23行“20码麻布卖2英镑”对应“每码2先令的正常价格”）时，无法算出 `3英镑17先令10½便士 ≈ 3.89英镑`（接近4英镑，故1英镑=20先令≈1/4盎司黄金），按十进制直觉反而会把3英镑17先令误看成接近3.17英镑；② 德语 `Pfund`（英语 `pound`）一词兼指重量“磅”与货币“英镑”，而中文分化为“磅”和“镑”二字；第48、50行把法定货币名称径直译作“磅”（“法律给这些份额取名为磅、塔勒等”），紧接着第54行注57又突变为“英国一镑”，第58、60行又变为“英镑”，令普通读者不知三者实为同一词的分化。",
+          "suggested_fix": "在第48行点明词源关联：“例如英语 pound（德语 Pfund）原本既是重量‘一磅’，也是整整一磅白银的货币名称（即后来的‘英镑’）……货币名称‘镑’就同普通重量名称‘磅’分开了”；第50行将货币名称“取名为磅、塔勒等”更正为“取名为英镑、塔勒等”；并在第60行首次出现英国旧币制算式时随文补一句轻量括注：“例如，英国人不会说1夸特小麦（约290升）等于1盎司黄金（约31.1克），而会说它等于3英镑17先令10½便士〔按英国旧币制1英镑=20先令、1先令=12便士折算，约合3.89英镑，即1英镑约合1/4盎司黄金〕。”（同理在 `ch04-s03` 第44行把生硬易误解为重量单位的“表现为3先令黄金，或者1塔勒”改为“表现为价值3先令——约合德国1塔勒银币——的一定量黄金”。）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch03-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch03-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.793Z"
+    },
+    {
+      "order": 11,
+      "unit_id": "ch03-s02",
+      "chapter_id": "ch03",
+      "chapter_number": 3,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "货币或商品流通",
+      "section_title": "流通手段",
+      "section_number": 2,
+      "section_count": 3,
+      "is_front_matter": false,
+      "source_path": "chapters/ch03s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch03-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch03-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch03s02-p0027",
+          "problem": "关键论证转折句漏译了后半句 `, aber ihre zweite Metamorphose ist nur als Bewegung des Geldes sichtbar`。马克思在这一段专门解释为什么商品流通必然产生“仿佛是货币推动静止的商品在流转”这一相反的客观表象：商品第一次形态变化（卖：麻布换钱）既能看见货币运动，也能看见商品自身运动；**但第二次形态变化（买：拿钱买《圣经》）时，原来的麻布早已退出流通，只剩披着黄金外衣的价值在运动，因此肉眼就只能看见货币在运动了**。现译本只译了前半句“既能看到货币在运动，也能看到商品自身在运动”，把后半句转折彻底漏掉，导致紧接前句“造成一种相反的表象”与后句“整个运动的连续性都落到货币一边”之间发生严重逻辑断链。",
+          "suggested_fix": "补全被漏译的后半句对比：“商品流通本身反而造成一种相反的表象。商品第一次改变形态（出售）时，我们既能看到货币在运动，也能看到商品自身在运动；但商品第二次改变形态（用换来的钱再去购买）时，能看到的就只有货币在运动了。”"
+        },
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch03s02-p0020",
+          "problem": "严重误译了 `Als Goldchrysalide dagegen, worin sie selbst den Weg alles Fleisches wandert`，把第二步（G—W，买《圣经》）错译成了第一步（W—G，麻布变成黄金），造成交易链条上的逻辑悖谬。在马克思的“小麦→2英镑→麻布→2英镑→《圣经》”链条中：麻布在第一步出售（`Während ihrer ersten Wandlung`）时以真身同时开启自身循环、结束第二种商品（小麦）的循环，此时根本不涉及第三种商品；**相反（`dagegen`），到了它以“金蛹”（卖布换来的2英镑黄金）形态行动的下一步（即用这2英镑买《圣经》）时，它一方面在其中走完自己的尘世归宿（圣经成语 `den Weg alles Fleisches wandern`，指变成《圣经》进入织工家中消费、结束自身流通生涯），另一方面同时完成了第三种商品（《圣经》）的第一次形态变化（出售）**。现译写成“等麻布变成黄金这只‘蛹’，原来的麻布形态便在其中消亡。与此同时，这份黄金又结束了第三种商品的第一次形态变化”，细读的读者根本算不通：麻布刚卖成黄金的那一刻，怎么可能同时完成了第三种商品的出售？",
+          "suggested_fix": "改为：“在麻布的第一次变化——出售——中，它以自己的真身同时扮演这两个角色。相反，一旦它化身为黄金这只‘金蛹’继续走完下一步（换成《圣经》退出流通、走完自己的尘世历程），它就同时促成并结束了第三种商品（《圣经》）的第一次形态变化——出售。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch03-s02-v3",
+      "notes_path": "reader-edition/version-notes/ch03-s02-v3.json",
+      "updated_at": "2026-12-27T19:32:51.794Z"
+    },
+    {
+      "order": 12,
+      "unit_id": "ch03-s03",
+      "chapter_id": "ch03",
+      "chapter_number": 3,
+      "part_title": "第1篇 商品和货币",
+      "chapter_title": "货币或商品流通",
+      "section_title": "货币",
+      "section_number": 3,
+      "section_count": 3,
+      "is_front_matter": false,
+      "source_path": "chapters/ch03s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch03-s03-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch03-s03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "note-018 (fn 103, attached to v1-ch03s03-p0021)",
+          "problem": "存在三处叠加的版式结构与译名硬伤（已在源码及编译产物 capital-online-preview/public/content/ch03-s03.json 中双重核实）：① 小节标题 `### c. 世界货币`（第85行）被错放到 `b. 支付手段` 的脚注 `[^103]`—`[^107]` 之前，且 `[^103]:` 内部的 Markdown 表格与出处行（第89—100行）未作4空格缩进，导致线上实际渲染时脚注 `[^103]` 在冒号“等比例缩小：”后直接截断为空，而整张伦敦莫里森—狄龙商行收支表和1858年议会报告出处竟直接漏进正文、顶在 `c. 世界货币` 正文第一段上方；② 表格右栏支出项 `Wechsel nach Datum zahlbar: Pf. St. 302 674`（英文原表 Bills payable after date，即“应付远期汇票/定期付款汇票”）与左栏收入项 `Wechsel ... nach Datum zahlbar` 同构，却被误译为“到期汇票”；③ 表内“远期汇票”“地方银行券”“英格兰银行券”对无金融史背景读者缺乏一句话点拨，读者不易一眼看出表意核心（100万英镑收支中金银铜铸币仅占约1万—3万英镑，约90%靠商业汇票和支票结算）。",
+          "suggested_fix": "将 `[^103]`—`[^107]` 移回 `### c. 世界货币` 标题之前；将 `[^103]:` 下的表格与出处整体缩进4空格归入该脚注；把右栏“到期汇票”更正为“应付远期汇票”（左栏对应“应收银行家和商人的远期汇票”），并在表前或表后补半句点拨：“（表中汇票、支票和银行券均为信用凭证，真正动用金银铜铸币的现金收支仅占总额的1%—3%左右）”。"
+        },
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch03s03-p0007 (and v1-ch03s03-p0026)",
+          "problem": "在同一段（第19行）中连续两次抹掉马克思刻意强调的核心范畴 `Waare`（商品）：① 原文交错对仗 `die Waare als Tauschwerth oder den Tauschwerth als Waare festzuhalten`（“把商品当作交换价值保存下来，或者反过来，把交换价值当作一件商品保存下来”）被改成“把交换价值保存为货币”；② 下文紧接着论证为什么社会权力会变成私人的私有权力时，关键前提 `Das Geld ist aber selbst Waare, ein äußerlich Ding...`（“但货币本身也是商品，是一件人人都可以据为私有的外在之物”）中的 `selbst Waare`（本身也是商品）又被直接删去，只剩“可货币本身也是一种外在的东西”。马克思的论证核心恰恰在于：抽象的社会交换价值之所以能被私人揣进兜里变成私人权力，正因为它化身成了黄金这件具体的“商品”。此外，同单元第110行（`v1-ch03s03-p0026`）及 `ch03-s02` 第151行还将 `Maßstab der Preise`（价格标准）混译为生造词“价格尺度”，模糊了 `ch03-s01` 严格区分的“价值尺度”与“价格标准”（紧接着第112行又说世界市场上金银同时充当“价值尺度”，极易令读者混淆）。",
+          "suggested_fix": "第19行改为：“人一旦能够把商品当作交换价值保存下来，或者反过来，把交换价值当作一件具体商品（金银）保存下来，对黄金的贪欲也就苏醒了……但货币本身也是商品，是一件人人都可以据为私有的外在之物。于是，社会的力量就这样变成了私人手中的私人力量。”（并统一将第110行“不再是本国的价格尺度”改为“不再是本国的价格标准”。）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch03-s03-v2",
+      "notes_path": "reader-edition/version-notes/ch03-s03-v2.json",
+      "updated_at": "2026-12-27T19:32:51.795Z"
+    },
+    {
+      "order": 13,
+      "unit_id": "ch04-s01",
+      "chapter_id": "ch04",
+      "chapter_number": 4,
+      "part_title": "第2篇 货币转化为资本",
+      "chapter_title": "货币转化为资本",
+      "section_title": "资本的一般公式",
+      "section_number": 1,
+      "section_count": 3,
+      "is_front_matter": false,
+      "source_path": "chapters/ch04s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch04-s01-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch04-s01-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch04s01-p0022 (and v1-ch04s01-p0020)",
+          "problem": "在马克思刻画资本作为“自动的主体（automatisches Subjekt）”与“自我运动的实体（sich selbst bewegende Substanz）”的著名哲学诊断段落（第49、73行）中，出现了三处概念矮化与漏译：① 连续三次擅自添加主观比拟词“仿佛”（第49行把 `verwandelt sich so in ein automatisches Subjekt` 译成“成了一个仿佛能自行运动的主体”、把 `Er hat die okkulte Qualität erhalten` 译成“仿佛取得了一种神秘能力”；第73行把 `stellt er sich hier plötzlich dar als eine processirende, sich selbst bewegende Substanz` 译成“成了一个持续运动、仿佛自己推动自己的东西”），并把黑格尔式核心范畴 `Substanz`（实体——与第一章价值的真实实体即人类劳动形成深刻倒置对照）矮化为日常词“东西”，将资本主义流通中客观呈现的结构性倒置弱化为修辞错觉；② `tritt er ... in ein Privatverhältniß zu sich selbst`（“同自己结成了私人关系”，与商品间的社会关系相对立）漏掉了“私人（Privat-）”；③ 漏译三位一体神学反讽的点睛悖论 `sobald der Sohn, und durch den Sohn der Vater erzeugt`（“一旦圣子诞生、并且通过圣子反过来生出了圣父”），导致普通读者看不懂前文为何说100英镑“圣父”与10英镑“圣子”“年龄相同”（因为直到生出10英镑剩余价值这一“圣子”的那一刻，原先的100英镑才真正成为资本这一“圣父”）。",
+          "suggested_fix": "第49行去掉“仿佛”（“由此转化为一个自动的主体……价值获得了一种神秘性质”）；第73行改为：“到了这里，价值却突然表现为一个处在运动过程中的、自我推动的实体，商品和货币都只是它暂时采取的形式。不仅如此，价值现在不再只是表示商品之间的社会关系，而可以说同它自己结成了一种私人关系……因为只有靠新增的10英镑剩余价值，预付的100英镑才成为资本；而一旦成为资本——一旦圣子诞生、并且通过圣子反过来生出了圣父——二者的区别便随即消失，合而为一，成了110英镑。”"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch04s01-p0006 (with p0005, p0011-p0025)",
+          "problem": "德语公式字母 `G—W—G` 在毫无字母释义的情况下突兀登场，且全节在中文字词与德语字母之间四次无规律来回跳变：第13行（`p0005`，原文首次定义 `W-G-W` 和 `G-W-G` 处）把字母删去，全译成“商品—货币—商品”和“货币—商品—货币”；紧接着第17行（`p0006`）第一句却突然抛出“现在仔细考察 G—W—G 这条流通路线……第一阶段是 G—W……第二阶段是 W—G……也就是 G—G”，既未交代 `W` 代表德语 *Ware*（商品）、`G` 代表德语 *Geld*（货币）（前章 `ch03-s02` 第19行也从未解释过这两个德语缩写；而懂英语的现代中文读者极易按英语 *Goods* 把 `G` 误猜成“商品”，造成反向认知干扰），随后第29—37行又突然退回纯中文“商品—货币—商品”，第41—49行再跳回 `G—W—G′`，第75—79行又变成半中文半撇号的“货币—商品—货币′”，记号体系极不统一。",
+          "suggested_fix": "在第13行首次定义处就把中文公式与德语缩写一次性对齐并点明字母含义：“商品流通最直接的形式是‘商品—货币—商品’（简写为 W—G—W，W 来自德语‘商品’ Ware，G 来自德语‘货币’ Geld）……另一种性质不同的形式是‘货币—商品—货币’（G—W—G）”；随后全节统一使用 `W—G—W`、`G—W—G`、`G—W—G′`（必要处辅以“商品—货币—商品”同位呼应），消除四次无规律符号跳变。"
+        },
+        {
+          "severity": "low",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch04s01-p0009 (and note-009 / fn 9)",
+          "problem": "同节两处承担重要理论诊断功能的核心意象被日常词抹平：① 第23行（`p0009`）将 `zwei sachlichen Elemente ... und zwei Personen in denselben ökonomischen Charaktermasken`（“同样两个物的要素——商品和货币，以及戴着同样两副经济角色面具的两个人——买者和卖者”）译成“两个实际要素，以及分别以买者和卖者身份出现的两个人”，既把与“人”对举的 `sachlich`（物的）误译为“实际”，又把马克思贯穿全书的核心诊断范畴 `ökonomische Charaktermaske`（经济角色面具，揭示人在市场中只是经济关系的人格化扮演者）磨平为普通“身份”；② 第61行注9（`note-009`）将 `einen wahren Wehrwolfsheißhunger`（“真正的狼人般的饥渴”——与后文第八章资本对剩余劳动的“狼人般的饥渴”遥相呼应，此处反讽麦克库洛赫把追逐交换价值的资本家美化成对靴子、帽子、鸡蛋如狼人般饥渴的“好公民”）降格为普通俗语“像饿狼一样渴求”。",
+          "suggested_fix": "第23行改为：“每个阶段中相对而立的，都是商品和货币这两个物的要素，以及戴着买者和卖者这两副经济角色面具登场的两个人。”第61行注9改为：“把同一个资本家变成一位好公民，仿佛他只关心使用价值，甚至对靴子、帽子、鸡蛋、印花布和其他再日常不过的使用价值生出了真正的狼人般的饥渴。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch04-s01-v4",
+      "notes_path": "reader-edition/version-notes/ch04-s01-v4.json",
+      "updated_at": "2026-12-27T19:32:51.795Z"
+    },
+    {
+      "order": 14,
+      "unit_id": "ch04-s02",
+      "chapter_id": "ch04",
+      "chapter_number": 4,
+      "part_title": "第2篇 货币转化为资本",
+      "chapter_title": "货币转化为资本",
+      "section_title": "一般公式的矛盾",
+      "section_number": 2,
+      "section_count": 3,
+      "is_front_matter": false,
+      "source_path": "chapters/ch04s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch04-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch04-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch04s02-p0001",
+          "problem": "第二节《一般公式的矛盾》开篇第一句中，马克思用的是断然陈述语气 `widerspricht`（“同前面阐明的一切关于商品、价值、货币和流通本身性质的规律相矛盾”），而非 `scheint zu widersprechen`（“似乎矛盾”）。译文擅自插入“可这似乎……全都矛盾”，改变了命题模态，极易误导普通读者以为这只是表面看错了的假矛盾、马上能在流通内部化解——而实际上马克思在整节都在严格证明这一矛盾在纯粹流通领域内千真万确、绝无可能消除，从而逼出“既在流通中又不在流通中”的二律背反与第三节劳动力商品的出场。同时，原文 `zum Kapital entpuppt`（“破蛹变成资本”）与本节结尾著名的“资本家的毛毛虫（Kapitalistenraupe）→化蝶（Schmetterlingsentfaltung）”首尾呼应，译成“显露为资本”也折损了这一贯穿全节的结构意象。",
+          "suggested_fix": "改为：“货币破蛹变成资本所采取的这种流通形式，同前面讲过的关于商品、价值、货币和流通本身性质的一切规律全都矛盾。”"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch04s02-p0014",
+          "problem": "同时存在18世纪英国币制盲区与静默删改原文修辞两方面问题：① 对无英国钱币史背景的普通读者而言，“把安妮女王时代的一枚小铜币卖到一几尼，也不会因此增加这个国家的贵金属总量”完全看不出悬殊程度和逻辑落点——读者既不知道“几尼（Guinee）”是什么、值多少钱，也不知道它本身就是一枚**金币**（值21先令，比1英镑还多1先令），更算不出它与英国最小铜币“法新（Farthing，值1/4便士）”之间竟相差 **1008倍**！正因为安妮女王法新铜币在英国民间被炒成天价稀世古币、能换回一枚实打实的几尼金币，马克思才拿它比喻“个人靠低值高卖赚得盆满钵满，也绝不会让全国的**贵金属**总量多出一丁点”；不解释“几尼是价值相当于小铜币上千倍的旧金币”，读者甚至看不懂卖铜币怎么会扯上“贵金属总量”。② 此外，线上采用稿 v1 将原文 `ein Jude` 静默抹改为“有人”。",
+          "suggested_fix": "改为：“无论怎样重新分配，都不能让流通中的价值总量增加——正像一个犹太人哪怕把安妮女王时代的一枚法新小铜币（1/4便士）高价卖到一几尼金币（21先令，面值相当于那枚小铜币的一千多倍），也不会因此让这个国家的贵金属总量增加一分一毫一样。一个国家的资本家阶级整体也不可能靠自己占自己的便宜而增加总价值。〔译者注：原文在此借用了19世纪针对犹太古币商的刻板印象修辞；保留并注明是为了忠实呈现历史文本原貌，并非认同该偏见。〕[^30]”"
+        },
+        {
+          "severity": "low",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "note-024 (fn 37) and v1-ch04s02-p0023",
+          "problem": "本节收束处正文与尾注的两句经典立场诊断和格言锋芒被彻底洗白：① 第78行注37中，马克思用精妙的双关语 `Wäre interesseloses Denken also überhaupt sein Interesse`（“因此，倘若不掺私利地思考问题也能算作他[商人或产业资本家]的利益所在的话”）一针见血地诊断了资本家为什么在实践上明知长期平均价格规律，在理论上却绝不肯深究资本从何而来——因为无私的科学思考违背他的阶级私利；译文将其洗白成毫无立场诊断的“如果他们真想把问题想清楚”。② 紧邻的第76行正文收尾名言 `Hic Rhodus, hic salta!`（拉丁格言“这里就是罗得岛，就在这里跳吧！”，典出《伊索寓言》吹牛者在罗得岛跳远的故事，马克思借此要求在等价交换的严格条件内当场解开资本形成之谜）被直接抹去原典意象，替换成平淡的“难题已经摆在这里，拿出答案来吧！”。（类似地，`ch03-s03` 第63行也将 `in prosperitätstrunknem Aufklärungsdünkel`“带着被繁荣冲昏头脑的启蒙傲慢”平淡译作“自信地说”。）",
+          "suggested_fix": "第76行末句改为：“这就是问题的全部条件。‘这里就是罗得岛，就在这里跳吧！’——不用找别的借口，就在这些条件底下当场解开难题吧！”第78行注37该句改为：“因此，倘若不掺私利地思考问题也能算作这些商人和产业资本家的利益所在，他们就本该这样提出资本形成的问题：……”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch04-s02-v3",
+      "notes_path": "reader-edition/version-notes/ch04-s02-v3.json",
+      "updated_at": "2026-12-27T19:32:51.796Z"
+    },
+    {
+      "order": 15,
+      "unit_id": "ch04-s03",
+      "chapter_id": "ch04",
+      "chapter_number": 4,
+      "part_title": "第2篇 货币转化为资本",
+      "chapter_title": "货币转化为资本",
+      "section_title": "劳动力的买和卖",
+      "section_number": 3,
+      "section_count": 3,
+      "is_front_matter": false,
+      "source_path": "chapters/ch04s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch04-s03-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch04-s03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "note-015 (fn 51, attached to v1-ch04s03-p0019)",
+          "problem": "注51被大幅静默删节（中德字符比低至 0.139，468字对3357字符），造成四重硬伤：① 原注全部 6 处议会蓝皮书与官方调查出处（1862年特里门希尔面包房雇工申诉报告、1855年面包掺假调查委员会报告、哈萨尔医生《掺假揭露》、1864年枢密院医官第6次公共卫生报告、1853年工厂视察员报告、1864年童工雇佣委员会第3次报告）被100%删光；② 因删去前两处出处，后文突兀冒出“1855年委员会作证时”（既不知什么委员会，主谓结构还像“委员会在作证”）与无头人名“特里门希尔解释说”；③ 漏译 `❲aber noch mehr in schottischen❳`（“在苏格兰农业地区更是如此”），且“一英石面粉，别处卖1先令10便士，赊购却要2先令4便士”未换算英石（14磅≈6.35公斤）与1先令=12便士（22便士涨到28便士，贵出逾27%）；④ 删去童工雇佣委员会整段英文证词及 `tommy shop`（托米铺），并把机制歪曲为“预支往往在矿主自己的商店里以商品形式发放”——原文除了实物预支外，专门引证煤矿主为规避禁令在中间各周末名义上“预支现金（advance cash）”，但发钱地点就设在矿主自家的杂货铺里，“工人在铺子这一头领到现金，转到另一头就得花出去”。",
+          "suggested_fix": "补全6处官方调查报告出处与“苏格兰农业地区更是如此”；将无头句改为“约翰·戈登爵士在1855年议会面包掺假调查委员会上作证说……政府调查专员特里门希尔解释说……”；为面粉例补注“（1英石等于14磅，约6.35公斤；按1先令=12便士折算，每英石从22便士涨到28便士，贵了近三成）”；并在末尾如实译出证词：“《童工雇佣委员会第三次报告》（伦敦，1864年，第38页第192号）指出：‘煤矿主的普遍做法是每月发一次工资，中间每周末给工人预支一点现金。但这笔现金就在铺子里（即所谓“托米铺”，矿主自己开的杂货铺）发放，工人在柜台这一头刚领到钱，到另一头就得花掉。’”"
+        },
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch04s03-p0011",
+          "problem": "在界定“劳动力的价值怎样确定”的核心定义段中，静默漏译了整句理论命题 `Soweit sie Werth, repräsentirt die Arbeitskraft selbst nur ein bestimmtes Quantum in ihr vergegenständlichter gesellschaftlicher Durchschnittsarbeit.`（“就劳动力具有价值而言，劳动力本身也只代表一定量物化在它身上的社会平均劳动。”），并压缩删去了紧随其后的前提推导 `Ihre Produktion setzt also seine Existenz voraus. Die Existenz des Individuums gegeben...`（“因此，生产劳动力要以这个活人的存在为前提。在个人已经存在的前提下……”）。被删掉的这句定义恰恰是第三篇揭开剩余价值秘密的基石：把“已经物化在劳动力身上的过去社会平均劳动量”（决定工资/劳动力价值）与“劳动力在使用中能够新付出的活劳动”（创造更大价值）严格区分开来，绝不能省去。",
+          "suggested_fix": "补全核心定义与前提推导：“劳动力同其他商品一样，它的价值由生产并不断恢复这种特殊商品所需的劳动时间决定。就劳动力具有价值而言，它本身也只代表一定量物化在它身上的社会平均劳动。不过，劳动力只作为活人的能力而存在，因此生产劳动力首先要以这个活人的存在为前提。在个人已经存在的前提下，生产劳动力，就是维持和再生产他自身的生命。”"
+        },
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch04s03-p0019",
+          "problem": "同时存在命题适用范围弱化与核心批判概念丢失：① 原文连用三个全称判断 `In allen Ländern...`、`Ueberall...`、`überall...`（“在一切实行资本主义生产方式的国家里……到处……到处……”），揭示工资后付制是资本主义的普遍规律，译文却弱化为“通常”；② 更关键的是，原文 `Ueberall schießt daher der Arbeiter dem Kapitalisten den Gebrauchswerth der Arbeitskraft vor` 刻意使用政治经济学专门术语 `vorschießen`（“预付”，对照 `ch04-s01` 注3及本节注49资产阶级经济学家宣称资本家向工人“预付”生活资料/工资的教条），正面颠倒资产阶级教条——**到处都是工人把劳动力的使用价值预付给资本家**！译文把“预付”整句抹平合并为平淡的“先让资本家使用自己的劳动力”，彻底丢失了这一概念反击锋芒。",
+          "suggested_fix": "改为：“在一切实行资本主义生产方式的国家里，劳动力都要等购买合同规定的劳动期限结束以后才拿到报酬，比如每周结束时才发工资。因此，到处都是工人先把劳动力的使用价值预付给资本家：他在拿到劳动力的价格以前，就先让买者消费自己的劳动力；也就是说，到处都是工人向资本家提供信用。”"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch04s03-p0021 (and v1-ch04s03-p0020)",
+          "problem": "第四章结尾最著名的讽刺高潮（第59、67行）被多处磨平为温吞的教科书套话，且反倒没解决普通读者对“边沁”的陌生感：① 马克思著名的喜剧性陡降排比——先连举法国大革命与自然法三大崇高理念“自由、平等、所有权”，第四项突然砸出资产阶级功利主义庸人专名“还有边沁！”并在下文连呼四声感叹号“自由！……平等！……所有权！……边沁！”——译文先在首句塞入解释腔“以及边沁式的个人利益原则”，接着更把第四声感叹号 `Bentham!` 直接删去人名改成“个人利益！”，既毁掉了从神圣口号跌落到市侩人名的反讽锋芒，又仍未告诉无哲学背景的普通读者“边沁”是谁；② `ein wahres Eden`（“简直是一座真正的‘天赋人权’伊甸园”）被弱化为“确实像一个……乐园”，马克思戏仿“全知天意（allwissende Vorsehung）”生造的讽刺词 `einer allpfiffigen Vorsehung`（“绝顶精明算计的天意”，讽刺资产阶级把商人的鬼精算计捧成天意）被洗白成虔诚套话“无所不知的天意”；③ 紧接其前的第59行（`p0020`）把鄙夷辛辣的 `Das Geheimniß der Plusmacherei`（“‘多赚一笔’的发财把戏/赚钱勾当的秘密”）磨平为中性学术词“价值增殖的秘密”。",
+          "suggested_fix": "第59行末句改为：“‘多赚一笔’这套发财把戏的秘密，终于要揭穿了。”第67行改为：“劳动力的买卖在流通领域或商品交换的界限内进行，那里简直是一座真正的‘天赋人权’伊甸园！在那里独自占统治地位的，是自由、平等、所有权，还有——边沁！〔译者注：杰里米·边沁（1748—1832），英国功利主义哲学家，主张人人只顾追逐私利就能自然凑成最大多数人的共同利益。〕自由！……平等！……所有权！……边沁！因为双方都只盘算自己……仿佛靠着事物预定的和谐，或者在一位绝顶精明算计的‘天意’庇佑下，大家只顾自己、谁也不替别人着想，结果却共同成就了彼此的利益、公共利益和整体利益。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch04-s03-v3",
+      "notes_path": "reader-edition/version-notes/ch04-s03-v3.json",
+      "updated_at": "2026-12-27T19:32:51.797Z"
+    },
+    {
+      "order": 16,
+      "unit_id": "ch05-s01",
+      "chapter_id": "ch05",
+      "chapter_number": 5,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "劳动过程和价值增殖过程",
+      "section_title": "劳动过程",
+      "section_number": 1,
+      "section_count": 2,
+      "is_front_matter": false,
+      "source_path": "chapters/ch05/source/de-1890.txt",
+      "baseline_adopted_version": "ch05-s01-v7",
+      "baseline_artifact_path": "reader-edition/versions/ch05-s01-v7.md",
+      "fr_source_path": "chapters/ch05/source/fr-1872-1875.txt",
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch05-s01-p0021 / note-010",
+          "problem": "反语误译为顺承，扭曲了马克思与托伦斯的逻辑关系：正文 `p0021` 刚刚论证完，单看一般劳动过程（包括原始人用石头击杀野兽），根本看不出任何特定的社会关系，更谈不上资本。注9随即反讽道 `Aus diesem höchst logischen Grund`（“大概正是凭着这般‘高明透顶的逻辑’，托伦斯上校才从野蛮人的石头里发现了——资本的起源”），嘲笑托伦斯把任何工具都当成资本的荒谬推理。译文却译成“托伦斯根据同样的逻辑……发现了‘资本的起源’”，既抹平了反讽，又在字面上变成“托伦斯遵循与马克思正文相同的逻辑得出了这一结论”，令普通读者困惑。",
+          "suggested_fix": "大概正是凭着这种“高明透顶的逻辑”，托伦斯上校才从原始人投出的石头里发现了——资本的起源。他说：“……”"
+        },
+        {
+          "severity": "low",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch05-s01-p0008",
+          "problem": "脚注锚点错位及同节译名不一：德文注6紧跟 `Produktionsmittel`（生产资料），专门解释为什么水里尚未捕获的鱼也算捕鱼的“生产资料”；注7紧跟 `produktive Arbeit`（生产劳动）。译文把 `[^6][^7]` 一并堆在第二句末尾“也就是生产劳动。[^6][^7]”，导致解释“生产资料”的注6错挂到“生产劳动”上。（此外，同一文件第45行注8将 `Cherbuliez` 译为“舍尔比利埃”，仅隔23行到第68行注10又译成“谢尔比利埃”；另 `ch05-s02` 第39行将19世纪德英计量单位 `ein Centner`〔约50千克/1英担〕误译为十进制公制“一公担”〔100千克〕。）",
+          "suggested_fix": "将 `[^6]` 移回第一句末尾：“如果从劳动过程的结果，也就是产品出发来看，劳动对象和劳动手段都是生产所需的物质条件，合称生产资料。[^6] 劳动本身则表现为生产产品的劳动，也就是生产劳动。[^7]”（并将同节注8、注10中的 `Cherbuliez` 统一译名。）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch05-s01-v8",
+      "notes_path": "reader-edition/version-notes/ch05-s01-v8.json",
+      "updated_at": "2026-12-27T19:32:51.798Z"
+    },
+    {
+      "order": 17,
+      "unit_id": "ch05-s02",
+      "chapter_id": "ch05",
+      "chapter_number": 5,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "劳动过程和价值增殖过程",
+      "section_title": "价值增殖过程",
+      "section_number": 2,
+      "section_count": 2,
+      "is_front_matter": false,
+      "source_path": "chapters/ch05s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch05-s02-v4",
+      "baseline_artifact_path": "reader-edition/versions/ch05-s02-v4.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch05-s02-p0026",
+          "problem": "第五章全章高潮句删掉了核心对立范畴“死劳动（`todte Arbeit`）”及著名的《浮士德》诊断意象 `als hätt’ es Lieb’ im Leibe`：原文刻意将“活的劳动力（`lebendige Arbeitskraft`）”并入“死的对象性”与“过去的、物化的、死的劳动（`todte Arbeit`）”相对照，并化用歌德《浮士德》第一部莱比锡酒窖之歌中吞下毒药后狂乱窜动的老鼠（“就像肚里害了相思病/欲火攻心一样”），刻画死劳动吸纳活劳动后化为有灵性的怪物、狂热自行增殖的拜物教癫狂。译文删去 `todte [Arbeit]` 和整个 `als hätt’ es Lieb’ im Leibe` 分句，把《资本论》最著名的批判名句之一削平为普通说明文。（类似地，`ch05-s01` 第65行 `p0025` 也删去了“作为活的酵母〔`als lebendigen Gährungsstoff`〕并入死的形成要素”，导致该段末尾“就像酒窖里的发酵过程一样”失去了前文伏笔。）",
+          "suggested_fix": "这样，他就把价值——过去的、已经物化的死劳动——变成了资本，变成了自行增殖的价值，变成一头被注入灵魂的怪物，仿佛害了相思病似的狂热“干活”起来。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch05-s02-v5",
+      "notes_path": "reader-edition/version-notes/ch05-s02-v5.json",
+      "updated_at": "2026-12-27T19:32:51.799Z"
+    },
+    {
+      "order": 18,
+      "unit_id": "ch06-s01",
+      "chapter_id": "ch06",
+      "chapter_number": 6,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "不变资本和可变资本",
+      "section_title": "不变资本和可变资本",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch06/source/de-1890.txt",
+      "baseline_adopted_version": "ch06-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch06-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch06-p0011",
+          "problem": "拆去括号并抽掉桥接词导致“因此”因果错位，且后文专业概念含混：1）原文括号内 `(Der Mensch selbst ... jener Kraft.)` 是针对前句“价值只能存在于某种使用价值、某种‘物（Ding）’中”作出的补充答疑（说明即便劳动力有价值也不例外，因为人作为劳动力的单纯存在本身也是有生命的自然之“物”）；随后的 `Geht daher der Gebrauchswerth verloren...`（“因此，一旦使用价值丧失，价值也就随之丧失”）承接的是括号之前的命题。译文拆掉括号并隐去“物”的呼应，使“因此，一件东西如果失去使用价值，其中的价值也会一同失去”紧接在“劳动则是这种能力以物质形式表现出来的活动”之后，造成明显的推理跳步。2）同段后两句把 `wie die Metamorphose der Waaren zeigt`（回指第三章“商品的形态变化”，即商品在买卖交换中变换物质载体）泛译为“商品的变化已经说明”，普通读者极易误解为商品本身的物理变化或变质。",
+          "suggested_fix": "价值除了可以用货币符号来象征性表示外，在现实中只能存在于某种有用的物（使用价值）之中。（哪怕是人本身，如果单纯作为劳动力的载体来看，也是一个自然物——尽管是有生命、有自我意识的物；劳动本身则是这种力量以物质形式表现出来的活动。）因此，一件东西如果失去使用价值，其中的价值也会一同失去。……正如前文分析商品买卖中的形态变化时已经看到的，价值必须存在于某种使用价值中，但具体存在于哪一种使用价值中并不重要。"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch06-p0014 / note-004",
+          "problem": "句法误译导致“据此”指代错乱，且静默删去最通俗的日常例证：1）德文先重申正文原理（`Man hat im Text gesehn...`），接着说 `Danach zu beurtheilen die folgende Begriffsverwechslung`（“据此原理，便可以评判下面这种概念混淆”），主语是马克思和读者；译文删去了重申的原理，把 `Danach zu beurtheilen` 误译为“有人曾据此批评李嘉图”，导致“据此”错误指向前一句“无法靠定期维修消除、最终必然让工具报废的损耗”（那位1821年匿名作者批评李嘉图的依据根本不是“报废损耗”，而是“织每一双袜子都离不开整台织袜机”）。2）静默删去了原文极生动的比喻与英文引文（“连医生也治不好、终究导致死亡的损耗——就像一把小刀，终有一天会磨损到连刀匠看了都说‘不值得再换新刀片了’的地步”），而这恰恰是帮助普通读者秒懂“不可逆折旧”的最佳生活实例。",
+          "suggested_fix": "正文讨论的是那种连医生也治不好、一步步走向报废的损耗，即“无法靠日常修补恢复的磨损——好比一把刀，终归会用到连刀匠都说‘不值得再换新刀片’的地步”。正文已经说明，一台机器会完整地进入每一次劳动过程，却只是一部分一部分地进入同时进行的价值增殖过程。用这个道理来衡量，就能看清下面这种概念混淆错在哪里：有人曾批评李嘉图，说一双长袜的价值中不应只包含制造织袜机的工程师劳动的一部分，因为每一双长袜都必须动用整台机器才能织出来……这位极其自鸣得意的“聪明人”，在概念混乱的争辩中只碰对了一点……"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch06-p0016 / note-005",
+          "problem": "漏掉 `Jungfrau`（未婚处女）的核心前提，导致普通读者完全看不懂笑点与论证逻辑：欧洲著名笑话（源自马里亚特《见习军官伊齐》等）中，自称守贞的未婚女仆（`Jungfrau`）未婚生子败露后，竟辩解说“可这孩子只有一点点大呀！”。马克思借此讽刺罗雪尔说“自然界几乎不生产交换价值”：正如未婚处女不可能因为“孩子很小”就不算破戒生子，自然界本身既然不含人类劳动，就根本不生产任何交换价值，绝不存在“只生产一点点交换价值”的折中余地。译文把 `Jungfrau` 笼统译为“愚蠢少女面对自己的孩子，只能辩解说孩子‘很小很小’”，读者根本不明白一个母亲面对自己的孩子为什么要靠“孩子很小”来“辩解”。（同注末句 `wofür er z. B. (!!!) Zinsen verlangt` 还漏译了 `z. B.`〔“例如”〕，使紧随其后的三个感叹号 `（！！！）` 失去了讽刺罗雪尔心虚塞入“例如”一词的靶子。）",
+          "suggested_fix": "他大概正因为如此又说：“自然界几乎不生产交换价值。”罗雪尔笔下的自然界在交换价值问题上的处境，活像笑话里那个未婚生子的傻姑娘，竟辩解说生下的孩子“只有一点点大”（意思是：自然界要么根本不生产交换价值，绝不可能“只生产一点点”）。……他还（？！）克制了自己的享受，为此要求例如（！！！）利息。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch06-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch06-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.800Z"
+    },
+    {
+      "order": 19,
+      "unit_id": "ch07-s01",
+      "chapter_id": "ch07",
+      "chapter_number": 7,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "剩余价值率",
+      "section_title": "劳动力的剥削程度",
+      "section_number": 1,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch07s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch07-s01-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch07-s01-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch07s01-p0017 / v1-ch07s01-p0018 / v1-ch07s01-p0019",
+          "problem": "马克思明确交代这两段是让读者动手练熟计算方法的练习算例（“下面用几个例子把这种看法练熟”），但全书自第1章至此从未交代19世纪英国非十进制币制（`1英镑 = 20先令 = 240便士`，`1先令 = 12便士`）及谷物容量换算（`1夸特 = 8蒲式耳`）。习惯十进制的现代普通读者根本算不出：1）`7¾便士 × 10,600磅 = 82,150便士` 为什么约合 `342英镑`、`12¼便士 × 10,000磅` 为什么等于 `510英镑`；2）“小麦每夸特售价 80 先令，每英亩平均收获 22 蒲式耳”怎么推出“因此每英亩收入 11 英镑”（需先按 `80先令÷8 = 10先令/蒲式耳` 算出 `220先令`，再按 `÷20` 折成 `11英镑`）；3）表格左栏 `1英镑9先令 + 2英镑10先令 + 3英镑10先令`（`6英镑29先令`）为什么合计 `7英镑9先令`，再加右栏 `3英镑11先令` 为什么恰好等于每英亩总收入 `11英镑`。（同理，`ch05-s02` 第43行 `15先令÷10=1先令6便士` 与 `ch06-s01` 第59行“从6便士涨到1先令……变成原来的两倍”也因缺省 `1先令=12便士` 让读者卡壳。）",
+          "suggested_fix": "在纺纱厂算例首次跨币制折算处补一句简短夹注或页下注：“〔译者注：英国旧币制 1 英镑 = 20 先令 = 240 便士（1 先令 = 12 便士）；10,600 磅 × 7¾ 便士 = 82,150 便士，除以 240 约合 342 英镑，下同。〕”；在雅各布算例补注：“他假定小麦每夸特（合 8 蒲式耳）售价 80 先令（即每蒲式耳 10 先令），每英亩平均收获 22 蒲式耳，因此每英亩收入 220 先令，即 11 英镑。”（建议同时在 `ch05-s02` 第43行首次出现先令折便士处随文括注“1先令=12便士”。）"
+        },
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch07s01-p0010 / note-005",
+          "problem": "德语学术惯用语误译造成荒唐的逻辑断层：德文 `Man vergleiche z. B. die höheren und niedren Theile der Mathematik` 意为“不妨拿高等数学和初等数学对比一下（就会看到同一个数学术语在二者中常有不同含义）”。译文把 `Man vergleiche A und B`（试比较A与B）误译成“比如数学也分为高等部分和初等部分”——普通读者顺读下来会一头雾水：“数学分为高等数学和初等数学”跟前一句“同一个术语具有不同含义”有什么关系？",
+          "suggested_fix": "同一个术语在不同场合具有不同含义确实不太方便，但任何科学都很难完全避免。不妨对比一下高等数学和初等数学（许多同一术语在两者中的含义就不尽相同）。"
+        },
+        {
+          "severity": "medium",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch07s01-p0019",
+          "problem": "文献校勘失察，照搬了1890年德文第四版排字工重文误植：雅各布1815年英文原表为 `Seed (wheat): £1 9s.; Manure: £2 10s.`，本仓库所存1867年德文第一版 TEI XML（`de-1867.megadigital.xml`）、法文版（`Engrais`）、1887年英文版（`Manure`）及《马克思恩格斯全集》（MEW Bd. 23）第二行均仅为 `Dünger`（肥料），无 `(Weizen)`。1890年版排印时误将上一行 `Samen (Weizen)` 的括号词重排到 `Dünger` 后（MEGA II/10 正文保留原印面并在校勘记中订正，紧接下一段 `p0020` 也只说 `für Samen und Dünger`）。译文机械照译为“肥料（小麦） | 2 英镑 10 先令”，会让普通读者百思不得其解：为什么种一英亩小麦只用 1 英镑 9 先令的小麦做种子，却要用将近两倍（2 英镑 10 先令）的“小麦”去当肥料？",
+          "suggested_fix": "将表格第二行左栏 `肥料（小麦）` 订正为 `肥料`（必要时可在版本校勘底稿备查，正文通俗版无需保留1890年排印重文误植）。"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch07s01-p0011 / note-006",
+          "problem": "时间连接词误译造成古今颠倒，且批判锋芒被大幅洗白：1）原文以 `heurigen Tags`（如今）对比 `dagegen „auf den niedrigsten Kulturstufen...“`（而在文明程度最低的阶段，即远古蒙昧时期）；译文紧接“今天的剩余价值……”之后写成“到了‘文明程度最低的阶段’，则是强者迫使弱者节俭”，“到了……”在中文里表示顺时间往后推进，仿佛人类从今天往后“到了”最低文明阶段。2）马克思对自诩“政治经济学界的修昔底德”的罗雪尔连珠炮式的讽刺——`Mit wahrhaft Gottsched’scher Genialität`（凭着戈特舍德式的学究天才）、`Wilhelm Thucydides Roscher`（威廉·“修昔底德”·罗雪尔）、回扣注22的 `„z. B. Zins verlangt“`（要求“例如利息”）、`wirklicher Ignoranz`（真正的无知）以及 `verfänglich-polizeiwidrigem Resultat`（害怕得出犯忌的、有违警察法令的结论）——被悉数削平为温吞的“威廉·罗雪尔声称……既缺乏真正的分析，又害怕……得出危险的结论”。",
+          "suggested_fix": "自诩“经济学界修昔底德”的威廉·罗雪尔先生，凭着十足老学究式的“天才”发现：如今剩余价值或剩余产品的形成及其积累，靠的是资本家的“节俭”，资本家为此要求“例如利息”；可是在远古“文明程度最低的阶段”，却是“强者迫使弱者节俭”。（前引书，第 82、78 页。）究竟是迫使弱者节省劳动，还是节省当时根本不存在的剩余产品？罗雪尔之流除了真的无知，还出于辩护士的畏惧，不敢认真分析价值和剩余价值，生怕得出犯忌的、违背警察法令的结论，于是只好把资本家为占有现成剩余价值而编造的辩护借口，偷换成剩余价值产生的原因。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch07-s01-v3",
+      "notes_path": "reader-edition/version-notes/ch07-s01-v3.json",
+      "updated_at": "2026-12-27T19:32:51.801Z"
+    },
+    {
+      "order": 20,
+      "unit_id": "ch07-s02",
+      "chapter_id": "ch07",
+      "chapter_number": 7,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "剩余价值率",
+      "section_title": "产品价值怎样分布在产品的各个部分中",
+      "section_number": 2,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch07s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch07-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch07-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch07-s02-v2",
+      "notes_path": "reader-edition/version-notes/ch07-s02-v2.json",
+      "updated_at": "2026-12-27T19:32:51.802Z"
+    },
+    {
+      "order": 21,
+      "unit_id": "ch07-s03",
+      "chapter_id": "ch07",
+      "chapter_number": 7,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "剩余价值率",
+      "section_title": "西尼尔的“最后一小时”",
+      "section_number": 3,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch07s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch07-s03-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch07-s03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch07s03-p0006 / note-003",
+          "problem": "同一句连犯三处硬伤：1）词义180度译反：`vermöncht` 源自 `Mönch`（修道士/僧侣），指把西尼尔的“节欲（Abstinenz）”涂上修道士式的宗教苦行色彩、捧高为神圣的“禁欲弃世/苦行奉献（Entsagung）”，替资本家脸上贴金；译文却凭空译成方向完全相反的“却把它贬成了‘牺牲’”。2）双关专名误作字面职业：`Wirthe, Schulzen und andre Michels` 是马克思著名的姓氏双关，点名嘲讽把资本美化为 `Entsagung` 的德国庸俗经济学家马克斯·维尔特（Max Wirth，姓氏字面义“客店老板”）和赫尔曼·舒尔策-德里奇（Hermann Schulze-Delitzsch，姓氏字面义“乡长”）这类“德国米歇尔（呆头呆脑的庸人）”；直译成“客店老板、乡长和其他普通人”会让读者莫名其妙：客店老板和乡长为何会去翻译英国政治经济学的拉丁源术语？3）跨节人名失统一：`Herr Roscher` 在前两节（`ch06-s01` 注22、`ch07-s01` 注30）及后一章均译“罗雪尔”，此处突变为“罗舍”。",
+          "suggested_fix": "德国经济学家罗雪尔把它译成“克制”，还算准确；他那些拉丁文底子较差的德国同行——维尔特、舒尔策之流〔译者注：指德国庸俗经济学家马克斯·维尔特与舒尔策-德里奇，两人的姓氏在德语中恰好也是“客店老板”和“乡长”〕以及其他庸人——却给它披上修道士外衣，捧成了苦行僧式的“禁欲奉献”。"
+        },
+        {
+          "severity": "high",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch07s03-p0002 / note-001",
+          "problem": "严重中文数量歧义导致核心时间算账崩塌：现代汉语中“一个半小时”固定指 1.5 小时，“两个半小时”固定指 2.5 小时。1）正文第7行西尼尔引文刚说“全部净利润都来自最后一小时”，紧接着却写“也就是每天最后两个半小时，生产出10%的净利润”，未加引号或“时段”二字，普通读者第一眼必然读成“最后 2.5 小时”，与“最后一小时”迎头相撞；第9行“工人在两个半小时，也就是一小时内补回工资”同样显得前言不搭后语。2）更严重的是注32（第19行）把德文 `½ Arbeitsstunde`（0.5工作小时）译成“一个半小时”：“在这3个半小时中，一个半小时生产……5000英镑……最后两个半小时，也就是最后一小时……”，按自然中文读成 `1.5小时 + 1小时 = 2.5小时 ≠ 1.5小时`，账目彻底算不通。",
+          "suggested_fix": "统一把作为计量单位的“半小时”显式标为时段：正文第7行改为“每天有23段‘半小时’……剩下的 \\(2/23\\)，也就是每天最后两段‘半小时’（共1小时），生产出10%的净利润”；第9行改为“工人在两段‘半小时’（即1小时）内补回工资”；注32第19行改为“还剩3段‘半小时’（共1½小时），生产……毛利润。其中1段‘半小时’生产 \\(1/23\\times115000=5000\\) 英镑，只补偿厂房和机器的磨损；最后两段‘半小时’，也就是最后一小时，生产……净利润”。"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch07s03-p0001",
+          "problem": "三处辛辣反讽被译成正经褒奖，导致普通读者把马克思的挖苦读反成称赞：1）`der Clauren unter den englischen Oekonomen` 指19世纪德国以甜腻、媚俗、肤浅著称的通俗言情小说家海因里希·克劳伦（Heinrich Clauren），马克思借此嘲讽西尼尔华而不实、迎合资产阶级口味的甜腻文风；译文不加任何说明地写成“以经济学问和优美文风闻名，堪称英国经济学家中的‘克劳伦’”，无背景读者必然以为“克劳伦”是文豪典范。2）`folgendes Erbauliche` 是十足的反语（“下面这段‘教益深远’的妙论/奇文”），译成严肃褒义词“其中有这样一段发人深省的话”，彻底把讽刺洗成了正面肯定。3）`Preisfechter`（受雇出战的“职业拳击手/雇佣打手”）也被磨平为中性的“辩护士”。",
+          "suggested_fix": "1836年的一个晴朗早晨，以所谓“经济学学识”和“漂亮文风”名噪一时的拿骚·W·西尼尔——堪称英国经济学家里的“克劳伦”〔译者注：19世纪德国以甜腻庸俗著称的畅销言情小说家〕——从牛津被传唤到曼彻斯特。这一次，他不是去教政治经济学，而是去学政治经济学。工厂主挑中他充当雇佣打手，去迎战刚颁布的工厂法，以及要求进一步实行十小时工作日的运动……在这本小册子里，我们可以读到下面这段“妙论”："
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch07-s03-v2",
+      "notes_path": "reader-edition/version-notes/ch07-s03-v2.json",
+      "updated_at": "2026-12-27T19:32:51.803Z"
+    },
+    {
+      "order": 22,
+      "unit_id": "ch07-s04",
+      "chapter_id": "ch07",
+      "chapter_number": 7,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "剩余价值率",
+      "section_title": "剩余产品",
+      "section_number": 4,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch07s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch07-s04-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch07-s04-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "low",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch07s04-p0001 / note-002",
+          "problem": "正文删去马克思括注的同义术语 `(surplus produce, produit net)`（即旧经济学所说的“净产品”），切断了正文“剩余产品”与注34中李嘉图“实际净收入”、霍普金斯“净财富（net wealth）”之间的概念桥梁；加之注34末句“人们总想把净财富说成对劳动阶级有利，尽管这种好处显然并不来自它是‘净’财富”直译生硬，普通读者既不知“净财富”就是扣除工人工资后归有产者占有的剩余产品，也看不懂“这种好处显然并不来自它是‘净’财富”在说什么。",
+          "suggested_fix": "正文第5行改为：“我们把这部分产品称为‘剩余产品’（旧经济学也称‘净产品’）。”注34末句改为：“奇怪的是，正如托马斯·霍普金斯所说，有些人总爱把归有产者占有的‘净财富’（即剩余产品）说成对工人阶级有利，‘尽管就算它对工人有什么好处，也绝不是因为它是扣除了工人工资的“净”财富’。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch07-s04-v2",
+      "notes_path": "reader-edition/version-notes/ch07-s04-v2.json",
+      "updated_at": "2026-12-27T19:32:51.804Z"
+    },
+    {
+      "order": 23,
+      "unit_id": "ch08-s01",
+      "chapter_id": "ch08",
+      "chapter_number": 8,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "工作日",
+      "section_title": "工作日的界限",
+      "section_number": 1,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch08s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch08-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch08-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch08s01-p0009",
+          "problem": "把客观社会关系的两极表现主观化为个人视角差异：原文“auf deiner Seite ... erscheint”（在你那一侧/资本这一极上客观表现为资本增殖）与“ist auf meiner Seite”（落在我这一侧/工人身上其现实实质就是劳动力的超额耗费），刻意用 erscheint（客观经济表现形态）与 ist（工人生理实质消耗）构成不对等的本体论对照。译文改成对称的主观心理表述“在你看来，这是资本增殖；在我看来，却是劳动力的额外消耗”，把客观生产关系在买卖双方身上的双重现实矮化成了“公说公有理、婆说婆有理”的主观看法。",
+          "suggested_fix": "同一过程，落在你那一侧表现为资本的价值增殖，落在我这一侧却是劳动力的超额耗费。"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch08s01-p0010",
+          "problem": "压缩过度造成关键推理论据跳步，并删削核心哲学诊断词：上一段刚承认“商品一旦卖出，怎样使用便属于买方”，那么工人凭什么还能“以卖方身份”按商品交换规律限制买方的使用时间？原文给出了不可或缺的桥梁前提——“另一方面，所卖商品的特殊性质（die specifische Natur der verkauften Waare，即劳动力长在卖方活人身上，买方过度消费会毁掉商品再生产本身）包含着买方消费它的界限”。译文删掉这一前提，直接跳到“工人则以卖方身份主张自己的权利”，造成逻辑跳步；同时删去了马克思著名的“这里于是出现了一个二律背反（Antinomie，即同一商品交换规律同时推出两条彼此冲突的合法权利）”，并将“强力/暴力（Gewalt）”软化为中性的“力量”。",
+          "suggested_fix": "资本家以买方身份主张自己的权利，力求把工作日拉得尽可能长，最好把一个工作日变成两个。另一方面，劳动力这种所卖商品的特殊性质，本身又给买方怎样消费它划定了界限，因此工人也以卖方身份主张自己的权利，要求把工作日限制在特定的正常长度内。于是这里就出现了一个“二律背反”：权利对抗权利，而双方同样都盖着商品交换规律的合法印章。在平等的权利之间，决胜负的是强力。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch08-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch08-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.805Z"
+    },
+    {
+      "order": 24,
+      "unit_id": "ch08-s02",
+      "chapter_id": "ch08",
+      "chapter_number": 8,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "工作日",
+      "section_title": "对剩余劳动的贪欲：工厂主和领主",
+      "section_number": 2,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch08s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch08-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch08-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "low",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch08s02-p0018",
+          "problem": "把异化称谓常规化为现代职场普通名词，削弱了前后句的论证衔接：英国工厂行话直接管成年工人叫“full-times”（“全时”/“全时者”），管童工叫“half-times”（“半时”/“半时者”），连“人/工（worker）”字都省掉了，直接拿时间长度称呼活人——这正是下一句“在这里，工人不过是劳动时间的人格化”的直接语言铁证。译文添上“工”字译成现代汉语习见的“全时工”“半时工”，普通读者读起来觉得只是正常的用工分类名称，体会不到活人被直接叫作一段时间的荒诞感与论证冲击力。",
+          "suggested_fix": "在这方面，最能说明问题的莫过于英国工厂里的正式叫法：把干满全天的工人直接叫作“全时”（full-times），把依法每天只能干 6 小时的 13 岁以下儿童直接叫作“半时”（half-times）。[^63] 在这里，工人不过是劳动时间的人格化。人与人之间的一切差别，都被抹成了“全时者”和“半时者”的差别。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch08-s02-v2",
+      "notes_path": "reader-edition/version-notes/ch08-s02-v2.json",
+      "updated_at": "2026-12-27T19:32:51.806Z"
+    },
+    {
+      "order": 25,
+      "unit_id": "ch08-s03",
+      "chapter_id": "ch08",
+      "chapter_number": 8,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "工作日",
+      "section_title": "没有法定剥削限制的英国工业部门",
+      "section_number": 3,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch08s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch08-s03-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch08-s03-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch08s03-p0010",
+          "problem": "引文边界抹除导致话语归属错位与反讽失效：德文仅对“主要企业”“损失利润”“充分理由”“失去（午饭）”加了引号——皇家调查委员会之所以被马克思讽刺为“天真”（meint naiv），是因为委员会竟天真地以为对资本家而言“害怕损失利润”不算剥夺童工午饭的“充分理由”；而句中的“即占有他人劳动的时间”以及“像给蒸汽机添煤加水、给车轮上油那样把食物当作劳动工具的辅助材料塞给工人”，完全是马克思本人的犀利定性。译文拆掉内部引号，把整整两句话统统挂在“委员会报告却天真地认为……”名下，不仅把马克思的政治经济学批判安到了英国官方委员会头上，还让普通读者一头雾水：谴责压榨童工、揭露占有他人劳动，为什么反而叫“天真”？",
+          "suggested_fix": "调查委员会的报告竟天真地以为，一些“主要企业”害怕损失时间——说白了就是失去占有他人劳动的时间——从而害怕“损失利润”，算不上“充分理由”，不该因此就让未满 13 岁的儿童和 13 至 18 岁的青少年在连续 12 到 16 小时的劳动中“失去”午饭时间，或者像给蒸汽机添煤加水、给羊毛加肥皂、给车轮上油那样，在生产进行当中把食物当作劳动工具的辅助材料直接塞进他们嘴里。[^73]"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch08s03-p0012",
+          "problem": "英文词义误译加古希腊哲学典故裸奔：19 世纪英语中 sophisticated goods 意为“掺了假的商品”（词根直接来自 sophist“诡辩家”，字面即“经过诡辩术篡改的东西”），马克思正是顺着这个词根双关讽刺“这种‘诡辩术’（Sophistik）比普罗泰戈拉更会把黑说成白，比爱利亚学派更能让人亲眼看到一切真实之物不过是假象”。译文按现代英语 sophisticated 的褒义误译成“做高深处理”“高深学问”，既切断了“掺假 = 诡辩术”的双关桥段，又让“普罗泰戈拉”（古希腊著名诡辩家）和“爱利亚学派”（主张感官所见的现实世界皆为假象的古希腊哲学学派）在无哲学背景的普通读者面前毫无着落。",
+          "suggested_fix": "英国人还幽默地把掺假商品叫作“诡辩化了的东西”（英语 sophisticated 既指掺假，又源于“诡辩”）。的确，这种商业“诡辩术”比古希腊诡辩家普罗泰戈拉更善于颠倒黑白，也比主张“现实世界皆为假象”的古希腊爱利亚学派更能让人亲眼见识：一切真东西怎样变成了假货。[^76]"
+        },
+        {
+          "severity": "low",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch08s03-p0021 (note-034)",
+          "problem": "关键政治定性词“Sklaverei”（奴隶制）被模糊化为泛泛的“奴役”，掩盖了整条脚注的论证落点：脚注 [^90] 集中揭露英国保守党喉舌（《泰晤士报》《旗帜报》及卡莱尔）在美国南北战争期间借伦敦女帽工累死事件公开替美国南方蓄奴主辩护、攻击废奴派。因此马克思点破：英国保守党平日对城市雇佣工人假装出来的“同情”泡沫一戳破，露出的内核就是公开拥护“奴隶制（Sklaverei）”！译成宽泛的“奴役”，普通读者容易误以为只是泛指城市工人受奴役，看不出马克思是在揭穿保守党借劳工苦难为美国黑人奴隶制张目的政治真面目。（类似地，ch08-s01 脚注 [^40] 末尾“1867 年以后，佩托的结局和施特劳斯贝格一样”未点明施特劳斯贝格是因铁路投机欺诈丑闻轰然破产的金融大亨，也让普通读者看不懂对“以虔诚著称”的佩托爵士的反讽落点。）",
+          "suggested_fix": "至此，保守党对城市雇佣工人——当然绝不包括农村雇佣工人！——假装同情的肥皂泡终于破灭了。这个泡沫包着的内核就是——奴隶制！"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch08-s03-v3",
+      "notes_path": "reader-edition/version-notes/ch08-s03-v3.json",
+      "updated_at": "2026-12-27T19:32:51.807Z"
+    },
+    {
+      "order": 26,
+      "unit_id": "ch08-s04",
+      "chapter_id": "ch08",
+      "chapter_number": 8,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "工作日",
+      "section_title": "日夜劳动：轮班制度",
+      "section_number": 4,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch08s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch08-s04-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch08-s04-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch08s04-p0007",
+          "problem": "一处立场反转加一处实质漏译：1）马克思括号批注“Wie cynisch naiv!”是痛斥资本家“真是无耻得天真！/多么厚颜无耻的天真！”（cynisch 指犬儒、恬不知耻），现采用稿 v2 却译成褒义的“说得真是天真而坦率！”，把批判洗白成了夸奖；2）紧接着埃利斯用官腔套话粉饰利润损失后，马克思专门摘出其英文原词并辛辣嘲讽“Welche breimäulige Phraseologie!”（多么满嘴浆糊、吞吞吐吐的漂亮套话！），v2 将这一整句括号反讽完全漏译。",
+          "suggested_fix": "埃利斯接着说：“……我们反对禁止 18 岁以下男孩上夜班，只是因为开支会增加，这也是唯一的理由。”（真是无耻得天真！）“我们认为，增加的开支会超过这个行业在兼顾顺利经营的前提下所能合理承受的限度。”（“在兼顾顺利经营的前提下所能合理承受”！多么吞吞吐吐、粉饰太平的套话！）“这里劳动力稀缺，实行这种规定后可能不够用。”换句话说，埃利斯和布朗公司可能会陷入一种“可怕”的处境：不得不把劳动力的价值足额付给工人。[^100]"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch08s04-p0001",
+          "problem": "第四节开篇纲领段中一连串承担理论诊断功能的核心意象被全部抹平为温吞的管理学白话：1）呼应第一节“资本是吸血鬼”命题的“Vampyrdurst nach lebendigem Arbeitsblut”（吸血鬼对活生生的劳动鲜血的干渴，且延长到夜晚只是一剂“姑息止痛药 Palliativ”）被洗白成平淡的“暂时缓解资本对活劳动的渴求”；2）“昼夜不停地被吸干（ausgesaugt）”“白天和夜间被吞食的劳动力（verspeisten Arbeitskräften）”被净化为中性的“不可能昼夜不停地被使用”“让不同的工人轮班”；3）紧扣前句生产资料“闲置/休耕（brach liegen）”的反讽农业隐喻“这种轮作制（Wechselwirtschaft）”以及延续血液意象的“血气方刚/血液充沛的青年时期（vollblütigen Jugendperiode）”均被删去。",
+          "suggested_fix": "把工作日越过白天的自然界限、一直拉长到夜里，也只是一剂权宜的缓解药，只能勉强解一解资本那吸血鬼般对活生生劳动鲜血的干渴。因此，占有一天 24 小时内的全部劳动，是资本主义生产的内在冲动。可是，昼夜不停地吸干同一批劳动力在生理上办不到；为了越过这道生理障碍，资本就必须让白天和夜间被它吞食的劳动力轮流替换……人们知道，这种换班制——这种拿活人当土地不留休耕期的“轮作制”——在英国棉纺织业血气方刚的早期阶段曾占主导地位……"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch08s04-p0010",
+          "problem": "缺乏 19 世纪英国钢铁厂“熟练工包工雇童工”背景说明，导致普通读者算不清账、看不懂推理：现代读者默认所有工人都由公司直接雇佣发薪，因此先读到上一段“桑德森先生不知道自己付给儿童多少工资”，紧接着又读到本段“成年工人能以更低的代价使用男孩的劳动”“少掉从男孩身上得到的一半收益”，会陷入困惑：怎么会是“成年工人”雇男孩并从男孩身上赚取“收益”？实际上当时英国重工业普遍实行包工计件制——厂主按产量付钱给成年熟练工，再由熟练工自己雇男孩当帮手并从计件收入中分给男孩几先令（把“教手艺”抵作部分工钱），厂主借此压低自己付给成年工人的基本工资。不点明这一层制度背景，读者很难一遍读通桑德森的话与马克思紧接着的换算揭露。",
+          "suggested_fix": "为什么男孩不能只在白天学手艺？桑德森给出的理由是（当时英国钢铁厂实行熟练工包工制，由成年工人自己雇男孩当帮手并付工钱）：“成年工人每周轮换白班和夜班。如果男孩只上白班，成年工人就会有一半时间同自己班里的男孩分开，从男孩身上赚到的那份收益就会少掉一半。因为成年工人教男孩手艺被折算成男孩工资的一部分，成年工人才能用更低廉的工钱使唤男孩。男孩若不能跟着上夜班，每个成年工人从中所获的收益都会少掉一半。”换句话说……"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch08-s04-v4",
+      "notes_path": "reader-edition/version-notes/ch08-s04-v4.json",
+      "updated_at": "2026-12-27T19:32:51.807Z"
+    },
+    {
+      "order": 27,
+      "unit_id": "ch08-s05",
+      "chapter_id": "ch08",
+      "chapter_number": 8,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "工作日",
+      "section_title": "争取正常工作日：从十四世纪中叶到十七世纪末强制延长工作日的法律",
+      "section_number": 5,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch08s05/source/de-1890.txt",
+      "baseline_adopted_version": "ch08-s05-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch08-s05-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch08s05-p0009",
+          "problem": "核心算账结论误译：德文 aufbringbar wäre（动词 aufbringen，对应配第英文原著“the 1/10 abovementioned might be raised”）意为“能够筹集出来/征集足额”，das Zehntel der oben erwähnten Steuer 指配第在前文提议征收的那笔“占开支十分之一的税款”（每天 10 小时外多干半小时即多产 1/20，每周 20 顿饭少吃周五晚上一顿即少吃 1/20，一增一减刚好腾出 1/10 来交这笔十分之一税）。译文把 aufbringbar（可筹集出）误译为“前面提到的税收便可以增加同样的数额”（误作把原有税额再提高 10%），歪曲了配第的财政算式；同时还把马克思在括号里加的历史注释“当时主要指农业工人”直接塞进配第的引号内，仿佛 17 世纪的配第自称“当时”。",
+          "suggested_fix": "政治经济学之父、也可算统计学创始人的威廉·配第，在 17 世纪最后三分之一时期写道：“工人”——当时主要指农业工人——“每天劳动 10 小时，每周吃 20 顿饭，也就是工作日每天三顿，星期日两顿。由此可以清楚看出，如果他们愿意星期五晚上禁食（每周少吃二十顿中的一顿），并把午餐时间从现在的两小时（上午 11 点到下午 1 点）缩短为一个半小时（每天十小时外多干半小时），那么只要他们多劳动 \\(\\frac{1}{20}\\)、少消费 \\(\\frac{1}{20}\\)，前面提到的那笔十分之一税款就可以筹集出来了。”[^119]"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch08-s05-v2",
+      "notes_path": "reader-edition/version-notes/ch08-s05-v2.json",
+      "updated_at": "2026-12-27T19:32:51.808Z"
+    },
+    {
+      "order": 28,
+      "unit_id": "ch08-s06",
+      "chapter_id": "ch08",
+      "chapter_number": 8,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "工作日",
+      "section_title": "争取正常工作日：用法律限制劳动时间，1833—1864年的英国工厂法",
+      "section_number": 6,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch08s06/source/de-1890.txt",
+      "baseline_adopted_version": "ch08-s06-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch08-s06-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch08s06-p0031",
+          "problem": "严重误译导致原意反转且上下文逻辑断裂：法国空想社会主义者傅立叶（译文亦未作任何背景点明）主张通过轮换“短时劳动”让劳动本身产生乐趣与“吸引力”（Attraktion der Arbeit）；马克思在此用牛顿力学双关指出，假接力制把“劳动的吸引力”变成了“资本的引力”（die Attraktion des Kapitals）——即紧接着两句后用物理学成对动词 anziehen（吸进）和 abstoßen（排斥/推开）描写的：资本像磁铁一样把工人吸进工厂半小时、一小时，又排斥出去。译文把主格属格“资本（对工人的）吸扯引力”误译成“现在，吸引人的已经不是劳动，而是资本”，变成夸赞“资本很吸引人”，既违背工人痛恨假接力制的事实，也切断了与后文“吸进、推开”的物理隐喻呼应，令普通读者完全摸不着头脑。",
+          "suggested_fix": "空想社会主义者傅立叶曾幽默地设想用一次次“短时劳动”让劳动本身产生吸引力，也未曾想出这般花样——只不过在这里，“劳动的吸引力”变成了“资本吸扯工人的引力”。……在每天 15 小时的开工时段内，资本像磁铁一样，一会儿把工人吸进厂里干半小时、1 小时，一会儿又把他排斥出去，然后再吸进来、再推开，在零碎的时间片断里把他来回驱赶，却始终攥住他不放，直到凑满 10 小时劳动。"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch08s06-p0026 (and note-022)",
+          "problem": "连续三处高门槛西方文学、罗马法与宗教史典故完全裸奔，普通读者无法读懂：1）正文刚说完让 8 岁童工连续干活挨饿，突然独立成段冒出一句“对，胸口！契约上就是这样写的。”（且与下文“夏洛克”之间还隔了 4 条脚注），普通读者根本不知道这是莎士比亚《威尼斯商人》中夏洛克在法庭上坚持按借据从债务人“胸口”割下一磅肉的台词，莫名其妙不知谁的胸口；2）所附脚注 [^152] 抛出“夏洛克式的《十表法》”，未说明这就是古罗马《十二铜表法》的前身，更未说明其关键条文是允许债权人直接切割无力偿债者的肉体；3）紧接着“正如道默关于基督教圣餐的假说一样”完全不解释 19 世纪德国学者道默曾提出“早期基督教圣餐礼真正在分食人肉人血”的假说，读者根本看不懂它与“煮食债务人肉”有何关系。",
+          "suggested_fix": "正文第 95 行改为：“‘对，就是胸口！契约上就是这么写的！’[^152]（就像《威尼斯商人》里的夏洛克非要按借据从欠债人胸口割下一磅肉一样，）在童工问题上，厂主死抓 1844 年法律的字面规定……”；脚注 [^152] 相应补足最小背景：“……由此便有了古罗马《十表法》（《十二铜表法》前身）那条夏洛克式的规定——允许债权人切割破产债务人的身体。兰盖曾提出一种假说，认为罗马贵族债权人会不时到台伯河对岸，用煮熟的债务人肉大摆宴席；这与德国学者道默猜测早期基督教圣餐礼真的分食人肉一样，真伪这里姑且不论。”"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch08s06-p0009",
+          "problem": "决定 1844 年与 1847 年工厂法得以通过的核心历史因果——“《人民宪章》”与“谷物法”——在文中完全裸奔。无 19 世纪英国史背景的普通读者不知道《人民宪章》是工人争取普选权的政治纲领，更不知道《谷物法》是限制外国廉价粮食进口、借高粮价维持贵族地主高地租的关税法；因此读到下文时无法理解：为什么废除谷物法就能许诺“面包增加一倍”？为什么这会威胁“保守党人的地租这一最神圣的利益”？为什么第 49 行“渴望报复的保守党人”又会反过来支持工人的十小时法案去打击工厂主？",
+          "suggested_fix": "特别是从 1838 年起，工厂工人把十小时法案当作经济斗争的口号，把争取普选权的《人民宪章》当作政治斗争的口号。……他们正要发动废除《谷物法》（限制外国廉价粮食进口、保护贵族地主高粮价与高地租的关税法）的运动，需要工人帮助才能取胜！因此，他们许诺，自由贸易的千年盛世一到，不仅便宜的面包会大上一倍，还会通过十小时法案。[^137] ……最后，代表地主利益的保守党人见自己最神圣的利益——地租——受到威胁，也满怀愤怒和“人道精神”，猛烈抨击工厂主对手的“卑劣做法”。[^138]"
+        },
+        {
+          "severity": "medium",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch08s06-p0016 (note-013)",
+          "problem": "19 世纪英国非十进制币制算账障碍：全章从未交代“1 英镑 = 20 先令、1 先令 = 12 便士”。在此处脚注 [^143] 中，译者甚至专门增补了一句解说：“原来每周领取 10 先令的人，先因普遍降薪 10% 被扣掉 1 先令，又因缩短工时被扣掉 1 先令 6 便士，合计 2 先令 6 便士……这个实际例子中的两项扣减分别占原工资的 10% 和 15%，总降幅正好是 25%”，却偏偏漏掉了关键进位“1 先令 = 12 便士（6 便士即半先令）”，导致习惯十进制的现代普通读者看到“10 先令扣 1 先令 6 便士”会下意识算成 1.6 ÷ 10 = 16%（合计 26%），反而困惑为什么译文说“正好是 15% 和 25%”。（同理，ch08-s03 第 65 行“华氏 75 到 90 度”与 ch08-s06 第 201 行“华氏 90 至 100 度……达到 100 度以上”也未像 ch08-s04 第 25 行那样换算摄氏度，易让中国读者误把“100 度以上”当成沸水温度而非约 38℃ 闷热烘房。）",
+          "suggested_fix": "[^143]: “我发现，原来每周领取 10 先令的人，先因普遍降薪 10% 被扣掉 1 先令，又因缩短工时被扣掉 1 先令 6 便士，合计扣掉 2 先令 6 便士。尽管如此，大多数人仍然坚持支持十小时法案。”同上。（按英国旧币制 1 先令 = 12 便士，1 先令 6 便士即 1.5 先令，两项扣减分别占原工资 10 先令的 10% 和 15%，总降幅正好是 25%。）"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch08s06-p0033",
+          "problem": "滥加转折连词“可”制造虚假转折：前句引述乡村小镇厂主抱怨大城市厂主有条件靠接力制规避法律、自己却找不到足够人手照办；后句德文以“Und”（“而且/要知道，平等地剥削劳动力，正是资本的首要人权！”）一针见血点明这些厂主之所以抱怨不公的内在原因。译文强行加上转折词“可在资本看来……”，把因果揭露变成了跟前句对立的转折关系，令读者误以为后句在反驳前句。（同篇第 45 行 v1-ch08s06-p0012 也将原本一气呵成的定语从句拆断并强加“可我们已经看到……”，同时把“作为现代生产方式的自然规律［als Naturgesetze］”弱化成了比喻“像……自然规律”。）",
+          "suggested_fix": "“……大城市的厂主有条件规避法律，乡村小镇的厂主却找不到足够人手实行接力制，更不用说把工人从一家工厂调到另一家。”要知道，所有资本都能同等程度地榨取劳动力，这正是资本的首要人权！"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch08-s06-v2",
+      "notes_path": "reader-edition/version-notes/ch08-s06-v2.json",
+      "updated_at": "2026-12-27T19:32:51.809Z"
+    },
+    {
+      "order": 29,
+      "unit_id": "ch08-s07",
+      "chapter_id": "ch08",
+      "chapter_number": 8,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "工作日",
+      "section_title": "争取正常工作日：英国工厂法对其他国家的影响",
+      "section_number": 7,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch08s07/source/de-1890.txt",
+      "baseline_adopted_version": "ch08-s07-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch08-s07-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch08s07-p0003 (and p0007)",
+          "problem": "全章总结节中多处锋芒、话语层次与核心意象受损：1）第 9 行把马克思的直接定性“正常工作日的确立是一场旷日持久、或多或少隐蔽着的内战的产物”（Bürgerkrieg，呼应第六节第 133 行被译成“阶级斗争”的 halbhundertjährigen Bürgerkrieg）软化为比喻“像一场漫长的内战”，且将本节标题刚用过的核心术语“正常工作日（Normalarbeitstag）”突兀改译为“标准工作日”；2）同段末尾把全部从属于“尤尔控诉说（daß...）”的一整句拆断，另起一句“与之相反，资本却在勇敢地捍卫‘劳动的完全自由’”，脱离了尤尔的间接引语框架，读起来像马克思自己的叙述断言；3）第 39 行全章收束句删去了“保护（„Schutz“）”的反讽引号及海涅名句意象“折磨他们的毒蛇（die Schlange ihrer Qualen）”，磨平为“为了保护自己，不再受这种痛苦无休止地折磨”。",
+          "suggested_fix": "第 9 行改为：“因此，正常工作日的确立，是资本家阶级和工人阶级之间一场旷日持久、或多或少隐蔽着的内战的产物。……因此，工厂制度的哲学家尤尔愤怒地控诉英国工人阶级，说他们竟然把‘工厂法的奴隶制’写在自己的旗帜上，去对抗那个正男子汉般英勇地为‘劳动的完全自由’而战的资本，真是洗刷不掉的耻辱。[^192]”；第 39 行改为：“为了给自己争得‘保护’、抵御那条折磨他们的毒蛇，工人们必须把头脑聚拢起来，作为一个阶级迫使国家制定法律……”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch08-s07-v2",
+      "notes_path": "reader-edition/version-notes/ch08-s07-v2.json",
+      "updated_at": "2026-12-27T19:32:51.810Z"
+    },
+    {
+      "order": 30,
+      "unit_id": "ch09-s01",
+      "chapter_id": "ch09",
+      "chapter_number": 9,
+      "part_title": "第3篇 绝对剩余价值的生产",
+      "chapter_title": "剩余价值率和剩余价值量",
+      "section_title": "剩余价值率和剩余价值量",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch09/source/de-1890.txt",
+      "baseline_adopted_version": "ch09-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch09-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch09-p0014",
+          "problem": "同一处同时存在核心范畴篡改与关键前提句整句漏译：1）概念与算式失真：原文 `das Minimum des vorgeschoßnen Kapitals` 指雇1名工人（干12小时，含8小时必要劳动+4小时剩余劳动所需的全部生产资料 `c` 与工资 `v`）所需的“预付总资本最低限额（`c₁+v₁`）”，雇8名工人必须把这笔预付总资本放大到8倍（`8(c₁+v₁)`）；译文却擅自塞入“购买一份劳动力所需”，把基数缩成单纯的可变资本 `v₁`（仿佛雇8名工人连一分钱原料和工具都不用买，直接与前两句“还要购买供这4小时使用的生产资料”自相矛盾）。2）静默漏译整句理论前提：漏译 `In diesem Fall wäre bloßer Lebensunterhalt...`（“但在这种情况下，他生产的目的就只是维持生计，而不是增加财富；可资本主义生产恰恰以增加财富为前提”），导致下一句突然冒出“同时还把得到的剩余价值拿出一半重新转化为资本”缺乏推理支点。",
+          "suggested_fix": "资本家必须至少雇用两名工人，才能仅靠每天占有的剩余价值维持一名普通工人的生活。但在这种情况下，他生产的目的就只是勉强糊口，而不是增加财富——可资本主义生产恰恰以增加财富为前提。如果他哪怕只想过得比普通工人好一倍，同时把生产出来的剩余价值拿出一半重新转化为资本，他就必须随着工人人数增至8人，把预付资本的最低限额（含购买劳动力和12小时生产资料的全部预付资本）也提高到原先雇1人时的 8 倍。"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch09-p0012",
+          "problem": "误加转折连接词“却”制造虚假逻辑转折，且斯宾诺莎反典故缺省背景造成理解障碍：1）庸俗经济学“确实什么也没有学到”与它“拿表面现象反对支配现象的规律”是一脉相承的因果/表现关系，原文并无转折；译文硬加“却”字（“确实什么也没有学到，却……拿表面现象反对支配现象的规律”），造成逻辑拧巴。2）斯宾诺莎在《伦理学》第一部分附录中的名言是“无知不是论据（Ignorantia non est argumentum）”，马克思结合莱布尼茨“充足理由（hinreichender Grund）”反讽庸俗经济学把自己“搞不懂价值规律如何与平均利润率相容的无知”当成推翻规律的充足论据。译文仅写“它不赞成斯宾诺莎，反而相信‘无知就是充分的理由’”，普通读者既不知斯宾诺莎原话是什么，也看不懂“无知就是充分的理由”究竟指什么理由。",
+          "suggested_fix": "庸俗经济学“确实什么也没有学到”，因此在这里也像在别处一样，紧抓着表面现象来反对支配现象的规律。斯宾诺莎曾说“无知不是论据”，庸俗经济学却反其道而行之，把自己的“无知”当成了推翻规律的“充足理由”。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch09-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch09-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.811Z"
+    },
+    {
+      "order": 31,
+      "unit_id": "ch10-s01",
+      "chapter_id": "ch10",
+      "chapter_number": 10,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "相对剩余价值的概念",
+      "section_title": "相对剩余价值的概念",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch10/source/de-1890.txt",
+      "baseline_adopted_version": "ch10-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch10-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch10-p0009",
+          "problem": "严重扭曲甚至颠倒了马克思关于“内在规律—竞争强制—资本家主观动机”三者关系的核心认识论命题。原文说的是：资本主义生产的“内在规律（immanenten Gesetze）”如何在众多资本的外部运动中表现出来，作为竞争的强制规律发生作用，“并因此作为推动行动的动机进入单个资本家的意识（als treibende Motive dem individuellen Kapitalisten zum Bewußtsein kommen）”。正因单个资本家在主观意识里感受到的只是“降价抢市场、多赚超额利润”等竞争动机，根本没有意识到自己是在执行“降低全社会劳动力价值以提高一般剩余价值率”的内在规律，马克思才紧接着用“天体真实运动与肉眼表象运动”作比，并在上一段明言单个资本家“目的并不一定是相应降低劳动力价值”。译文写成“并让资本家自觉地按这些规律行动”，把“内在规律以竞争动机的倒置形式进入资本家意识”篡改成了“资本家自觉认知并遵循资本主义内在规律行动”，与上下文直接冲突。",
+          "suggested_fix": "资本主义生产的内在规律，怎样在众多资本的外部运动中表现出来，怎样作为竞争的强制规律起作用，从而在单个资本家头脑里化作推动他行动的动机，这里暂且不谈。"
+        },
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch10-p0004 / note-001",
+          "problem": "在马尔萨斯（1815年）的直接引文引号内，擅自把原文的“producing labour（生产劳动）”篡改为马克思创立的范畴“生产劳动力”。《资本论》第一卷（尤其第六章与第十九章）的核心批判之一，正是指出包括斯密、李嘉图、马尔萨斯在内的古典政治经济学从未区分“劳动（labour）”与“劳动力（labour-power）”，始终只能说“劳动的价格”“生产劳动的成本”（同一脚注前文引范德林特“The Price of Labour”时译文也译作“劳动的价格”）。把“劳动力”塞进马尔萨斯的直接引文引号内，既伪造了文献引文，又抹杀了古典经济学与马克思之间的关键范畴分水岭。",
+          "suggested_fix": "“生活必需品的价格，其实就是生产劳动的成本。”（马尔萨斯：《地租的性质与发展研究》，伦敦，1815年，第48页注。——古典经济学家常把“劳动力”说成“劳动”。）"
+        },
+        {
+          "severity": "high",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch10-p0011",
+          "problem": "这是第十章论证“超额剩余价值同样来自缩短必要劳动时间”最核心的一段算账推导，但全文未点明英国旧币制“1先令=12便士”，直接抛出一连串非十进制折算与带分数，令习惯十进制的现代普通读者完全算不出账：①“24件按每件10便士出售，共得20先令”（需24×10=240便士÷12=20先令）；②“生产资料价值12先令，其中14⅖件商品的售价刚好补回”（读者在十进制下看12与10只会算出1.2，看不出12先令=144便士，144÷10=14.4=14⅖件）；③“劳动力价格是5先令，相当于6件商品的售价”（需5先令=60便士÷10便士=6件）；④ 后文“工人现在只需劳动7½小时……就能补回这5先令”（需12小时创造新价值货币表现8先令，即每小时2/3先令，5÷(2/3)=7.5小时）。不补入简短的币制换算过渡，普通读者一遍顺读必然在此中断或放弃验算。",
+          "suggested_fix": "这个资本家现在一天生产 24 件商品，按每件 10 便士出售，共卖得 240 便士，即 20 先令（按英国旧币制 1 先令 = 12 便士计）。24 件商品耗用的生产资料共值 144 便士（12 先令），按每件售价 10 便士算，要卖出 14⅖ 件（14.4 件）才刚好补回预付的不变资本。剩下的 9⅗ 件（9.6 件）商品，体现 12 小时工作日新创造的价值。一天的劳动力价格是 5 先令（60 便士），正好相当于 6 件商品的售价。因此，必要劳动体现在 6 件商品中，剩余劳动体现在 3⅗ 件（3.6 件）商品中。必要劳动和剩余劳动的比例，原来按社会平均条件是 5∶1，现在变成了 6∶3.6，即 5∶3。……这 8 先令就是 12 小时工作日新创造价值的货币表现（平均每小时表现为 2/3 先令）……但资本家仍然只支付 5 先令购买一天的劳动力，工人现在只需劳动 7½ 小时（5 ÷ 2/3），而不是原来的 10 小时，就能补回这 5 先令。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch10-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch10-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.812Z"
+    },
+    {
+      "order": 32,
+      "unit_id": "ch11-s01",
+      "chapter_id": "ch11",
+      "chapter_number": 11,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "协作",
+      "section_title": "协作",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch11/source/de-1890.txt",
+      "baseline_adopted_version": "ch11-s01-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch11-s01-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch11-s01-v3",
+      "notes_path": "reader-edition/version-notes/ch11-s01-v3.json",
+      "updated_at": "2026-12-27T19:32:51.813Z"
+    },
+    {
+      "order": 33,
+      "unit_id": "ch12-s01",
+      "chapter_id": "ch12",
+      "chapter_number": 12,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "分工和工场手工业",
+      "section_title": "工场手工业的双重起源",
+      "section_number": 1,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch12s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch12-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch12-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch12s01-p0001",
+          "problem": "“工场手工业（Manufaktur）”是整章第十二章乃至第四篇的核心历史范畴，但在现代日常汉语里“工场”与“工厂”同音近义，不具政治经济学背景的普通读者极易把“工场手工业”误解为早期机器工厂，或对“工场+手工业”这一生硬复合词感到困惑。无论第十一章首次提及还是第十二章开篇正式立题，译文都未作半句落地解释，反而写出“在工场手工业中发展出典型形态……主导了真正的工场手工业时期”的同义反复，且后文与脚注又频繁简称为“工场”（并同“真正的工厂”混见），令普通读者直到读完第一节末尾才勉强拼出“原来此时还没有机器、全靠手工工具”这一基本前提。",
+          "suggested_fix": "以分工为基础的协作，在“工场手工业”（即机器大工业出现之前，资本家把大批工匠集中到同一手工工场里、仍靠手工工具按分工协作生产的经营方式）中发展出典型形态。作为资本主义生产过程的一种代表性形式，它主导了真正的工场手工业时期——粗略地说，从16世纪中叶一直持续到18世纪最后三十多年。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch12-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch12-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.814Z"
+    },
+    {
+      "order": 34,
+      "unit_id": "ch12-s02",
+      "chapter_id": "ch12",
+      "chapter_number": 12,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "分工和工场手工业",
+      "section_title": "局部工人及其工具",
+      "section_number": 2,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch12s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch12-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch12-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch12s02-p0001",
+          "problem": "当前线上采用稿 ch12-s02-v1 把马克思极具批判诊断力度的核心命题“把自己的整个身体变成它自动运转的片面器官（seinen ganzen Körper in ihr automatisch einseitiges Organ verwandelt）”洗白成了正面褒奖式的“变成专门执行这项动作的熟练工具”：① 彻底抹去了“自动的（automatisch，丧失主体意识）”与“片面的（einseitiges，肉体畸形化）”两个批判限定词，反译成褒义的“熟练”；② 把“器官（Organ，隶属于‘总体工人’的躯体器官）”偷换成“工具（Werkzeug）”，直接混淆了本节标题《局部工人及其工具》刻意区分的两大要素；③ 紧接着第三句又漏译了核心范畴“结合而成的总体工人（Der kombinirte Gesammtarbeiter）”及“清一色这样片面的（lauter solchen einseitigen）局部工人”。",
+          "suggested_fix": "具体来看，一个工人如果一辈子只做同一道简单工序，就会把自己的整个身体变成只会自动执行这一动作的片面器官。因此，他完成这道工序所需的时间，会少于轮流完成一系列不同工序的手工业者。然而，构成工场手工业这个活的生产机制的“结合总体工人”，恰恰全是由这样片面的局部工人组成的。"
+        },
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch12s02-p0001 / note-002",
+          "problem": "脚注 [^28] 将托马斯·霍吉斯金英文原句“Easy labour is transmitted skill.”中的“Easy labour”误译为《资本论》核心价值论范畴“简单劳动”。在《资本论》第一章第二节及本篇第十二章第三节中，“简单劳动（einfache Arbeit / simple average labour）”特指无需专门训练与技能的平均非熟练劳动；而此处正文讲的是工人长期专注同一动作后“学会怎样用最少的力气达到预期效果”，并把“操作诀窍”代代相传，霍吉斯金所说的“Easy labour”指“做起来轻松省力（驾轻就熟）的劳动”（MEW 第23卷亦严格译作 Leichte Arbeit 而非 Einfache Arbeit）。译成“简单劳动，就是传承下来的技能”，不仅译错英文词义，更在全书内部制造了“简单劳动=传承下来的专门技能”的严重概念自相矛盾。",
+          "suggested_fix": "[^28]: “做起来轻松省力的劳动，不过是世代传下来的窍门。”（托马斯·霍吉斯金，前引书，第 48 页。）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch12-s02-v3",
+      "notes_path": "reader-edition/version-notes/ch12-s02-v3.json",
+      "updated_at": "2026-12-27T19:32:51.815Z"
+    },
+    {
+      "order": 35,
+      "unit_id": "ch12-s03",
+      "chapter_id": "ch12",
+      "chapter_number": 12,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "分工和工场手工业",
+      "section_title": "工场手工业的两种基本形式：异质式和有机式",
+      "section_number": 3,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch12s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch12-s03-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch12-s03-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch12-s03-v3",
+      "notes_path": "reader-edition/version-notes/ch12-s03-v3.json",
+      "updated_at": "2026-12-27T19:32:51.816Z"
+    },
+    {
+      "order": 36,
+      "unit_id": "ch12-s04",
+      "chapter_id": "ch12",
+      "chapter_number": 12,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "分工和工场手工业",
+      "section_title": "工场手工业内部的分工和社会内部的分工",
+      "section_number": 4,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch12s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch12-s04-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch12-s04-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch12-s04-v2",
+      "notes_path": "reader-edition/version-notes/ch12-s04-v2.json",
+      "updated_at": "2026-12-27T19:32:51.817Z"
+    },
+    {
+      "order": 37,
+      "unit_id": "ch12-s05",
+      "chapter_id": "ch12",
+      "chapter_number": 12,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "分工和工场手工业",
+      "section_title": "工场手工业的资本主义性质",
+      "section_number": 5,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch12s05/source/de-1890.txt",
+      "baseline_adopted_version": "ch12-s05-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch12-s05-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch12s05-p0010 / note-018",
+          "problem": "本条脚注存在一处实质漏译、一处古希腊文严重误译及一处背景裸奔：① 静默删掉了马克思引用的修昔底德《伯罗奔尼撒战争史》第1卷第141章伯里克利原话及出处（“亲身耕作的人打仗时更愿意拿身体去拼，而不是拿钱财去打仗”），仅用空洞的“就这样说过”敷衍；② 将古希腊格言“παρ’ ὧν γὰρ τὸ εὖ, παρὰ τούτων καὶ τὸ αὔταρκες”（τὸ εὖ 为中性抽象名词“富裕/美好福祉”，与 τὸ αὔταρκες“自给自足/独立自主”相对照，意为“因为靠前者固然能带来富裕［或把事做好］，靠后者才能带来独立自足”或字面“福祉之所在，亦即自给自足之所在”）错译为“他们认为，真正做得好的人也应当能够自给自足”，凭空造出“真正做得好的人”和“应当”，且与本注开头“他会许多工作，却样样做不好”（要做精一门手艺就不能样样自给）形成逻辑打架；③ 末句“三十僭主政权”无任何年代与背景提示，无古典学背景的普通读者不知所指。",
+          "suggested_fix": "[^79]: “他会许多活计，却样样做不好。”雅典人以商品生产者的身份自认优于斯巴达人，因为斯巴达人打仗时只能出人力，却拿不出金钱；修昔底德笔下的伯里克利在鼓动雅典人参加伯罗奔尼撒战争的演说中就这样说过：“自食其力的农夫打仗时，更愿意拿身体去拼，而不是拿钱财去打。”（《伯罗奔尼撒战争史》第 1 卷第 141 章。）尽管如此，即使在物质生产上，雅典人的理想仍是同劳动分工相反的“自给自足”，正如古希腊格言所说：“前者带来富裕，后者才带来独立自足。”还应注意，直到公元前 403 年雅典“三十僭主”寡头政权垮台时，没有土地的雅典公民还不到五千人。"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch12s05-p0002 / note-003",
+          "problem": "古典典故裸奔导致正文与脚注逻辑脱节：正文第7行直接抛出“梅涅尼乌斯·阿格里帕那个荒唐的寓言”，未交代这是古罗马贵族梅涅尼乌斯·阿格里帕用来劝阻平民罢工的“肚腹与四肢”寓言（把不劳而获的罗马贵族比作“胃/肚腹”，把劳动平民比作只管干活的“四肢器官”）；结果普通读者翻看第19行脚注 [^64]“珊瑚群体中的每个个体，实际上都像整个群体的胃。不过，它把养料送给群体，而不是像罗马贵族那样从群体取走养料”时，完全看不明白为什么脚注突然冒出“整个群体的胃”和“罗马贵族”，马克思辛辣绝伦的反讽也随之落空。",
+          "suggested_fix": "于是，古罗马贵族梅涅尼乌斯·阿格里帕那则荒唐的“肚腹与四肢”寓言（把贵族比作胃、把平民比作手脚器官）仿佛成真了：一个完整的人竟真的被缩减成只起单一身体器官作用的残片。[^64]"
+        },
+        {
+          "severity": "medium",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch12s05-p0011 / note-024",
+          "problem": "脚注锚点严重错位导致注释指代失真，且专名译法跨章不一与背景缺失：① 德文底本中注号 85) 紧贴在“因此，整个工场手工业时期都充满了对工人缺乏纪律的抱怨”句末，用以说明“正文所说的情况（即工场手工业工人不服管束、缺乏纪律），在英国比在法国更明显，在法国又比在荷兰更明显”；译文却把 [^85] 向后挪了整整五句话，挂在段末“而‘阿克莱创造了秩序’。[^85]”之后，使读者误以为“在英国比在法国更明显……”是在说阿克莱创造工厂秩序或工场随工人跨国迁移。（类似锚点后移至段末的问题也见于 ch10-s01 第43行 [^7]。）② 此处“Arkwright”译作“阿克莱”且无任何说明（普通读者不知他是率先建立水力纺纱机器工厂的英国工业家，正呼应下一章大工业），而紧接着 ch13-s01 第31、61行同一人又改译为“阿克莱特”。",
+          "suggested_fix": "因此，整个工场手工业时期都充满了对工人缺乏纪律的抱怨。[^85] 即使没有同时代人的整整一图书馆证词，事实本身也足以说明问题。从 16 世纪直到大工业兴起，资本始终无法占用工场手工业工人的全部可用劳动时间。工场往往寿命很短，工人迁入或迁出一个国家，工场也随之迁移。“必须用这种或那种办法建立秩序。”1770 年，前面多次引用的《论商业和贸易》作者这样喊道。66 年后，安德鲁·尤尔博士又发出同样的呼声。他说，以“劳动分工这一经院哲学教条”为基础的工场手工业缺少“秩序”，而率先建立机器纺纱工厂的“阿克莱特创造了秩序”。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch12-s05-v2",
+      "notes_path": "reader-edition/version-notes/ch12-s05-v2.json",
+      "updated_at": "2026-12-27T19:32:51.818Z"
+    },
+    {
+      "order": 38,
+      "unit_id": "ch13-s01",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "机器的发展",
+      "section_number": 1,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s01-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s01-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch13-s01-p0003",
+          "problem": "滥加因果连词“因为”导致整句归谬逻辑彻底反置。马克思是在反驳“靠人力驱动就是工具、靠自然力驱动才是机器”的荒谬标准：照此标准，古老的牛拉犁成了“机器”，而克劳森的圆织机**尽管**每分钟能织出惊人的 96000 个线圈，却**只因**由一名工人用手摇动，就只算一件“工具”。译文写成“克劳森的圆织机却只是工具，因为一名工人用手驱动它时，它每分钟能织出96000个线圈”，把“每分钟能织出96000个线圈”（证明它是高效机器的反差事实）写成了“它只是工具”的原因，普通读者顺读至此会立刻因因果倒挂而卡壳。",
+          "suggested_fix": "照这个标准，各个时代都用过的牛拉犁倒成了机器；而克劳森的圆织机尽管每分钟能织出96000个线圈，只因由一名工人用手驱动，反倒只算一件工具。"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch13-s01-p0006 / note-008",
+          "problem": "集漏译、双关断裂、无源引号与定语误译于一处：① 漏译了关键对比分句“während der Wind Holland frei machte（而风却使荷兰获得了自由）”，把它改写成与后句重复的“把土地从水里夺了回来”，摧毁了马克思将德国封建领地法谚“空气使人沦为农奴（Luft macht eigen，反用城市法谚‘城市空气使人自由’）”与“风却使荷兰获得自由”并置的辛辣对仗；② 原文第二句再次双关使用“eigen machen（使人沦为农奴依附私产 / 使土地归人所有）”，译文却凭空给“交到人手里”加上引号——前文根本没有出现过这五个字，令读者莫名其妙引号在引什么；③ 把“der Grund und Boden für den Holländer（使土地归荷兰人所有）”误译成“荷兰人的土地”，造成“被风‘交到人手里’的……是荷兰人的土地”（既然本就是荷兰人的土地，何来交到人手里？）的语义拧巴。",
+          "suggested_fix": "德国有句封建法谚叫“领地的空气使人沦为农奴（归主人所有）”，而风却使荷兰获得了自由。在这里，风使之归人所有的不是荷兰人本身，而是供荷兰人占有的土地。"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch13-s01-p0008",
+          "problem": "将“Throstlespinnerei（翼锭纺纱机/翼锭纺纱厂，与同节脚注 [^91] 及 ch13-s02 第11行译作‘翼锭纺纱机’的 throstle 为同一词）”误译为“水力纺纱厂”，导致译文变成“阿克莱特的水力纺纱厂从一开始就使用水力”这样令人失笑的同义反复废话，既丢失了“连续纺纱的翼锭纺纱工艺从一开始就采用水力驱动”的真实技术史信息，又造成同一术语在同节内部译名断裂。（顺带指出，本节第57行“走锭纺纱机的回车动作要由工人完成”中的“回车”在现代汉语中极易被普通读者误作电脑键盘回车键，也宜顺手点明为“把拉出纺纱的走锭滑车推回机架的动作”。）",
+          "suggested_fix": "阿克莱特的翼锭纺纱机（一种连续牵伸加捻的纺纱机）从一开始就是用水力驱动的。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s01-v3",
+      "notes_path": "reader-edition/version-notes/ch13-s01-v3.json",
+      "updated_at": "2026-12-27T19:32:51.818Z"
+    },
+    {
+      "order": 39,
+      "unit_id": "ch13-s02",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "机器向产品转移的价值",
+      "section_number": 2,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s02-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s02-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch13-s02-p0009 / note-010",
+          "problem": "与 ch10-s01 脚注 [^1] 同属系统性范畴误植，且同时混淆“价值/货币价值”与“价格”，造成中文病句：① 李嘉图原文“much less labour than that which they displace”中的代词“that”指代前文的“labour（劳动）”，李嘉图并无“劳动力”概念，译文却在直接引文内篡改为“它们所替代的劳动力”；② 原文“even when they are of the same money value”指“即便机器与它所替代的劳动（李嘉图所谓劳动的货币价值，即工资总额）具有相同的货币价值”，译文既把“money value（货币价值）”偷换为“价格”，又写出“即使价格同它们所替代的劳动力相等”这种“价格等于劳动力”的主宾失配病句。（相邻正文第29行 p0010 也把马克思第一层推导中的“Maschinenwerth und dem Werth der von ihr ersetzten Arbeitskraft［机器价值同它所替代的劳动力价值］”提前改写成了“机器的价格同它所替代的劳动力价格”，抹平了原文从“价值差额”推进到工资偏离价值后“价格差额”的层次。）",
+          "suggested_fix": "[^116]: “这些无声的工作者（指机器）所耗费的劳动，总是远少于它们所替代的劳动，即便二者的货币价值相等。”（李嘉图，前引书，第40页。）"
+        },
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch13-s02-p0002",
+          "problem": "本段原文两次明确调用第五章建立的《资本论》基石范畴对子——“劳动过程（Arbeitsproceß）”与“价值增殖过程（Verwerthungsproceß）”，并在紧贴本段末尾的脚注 [^109]（第17行）批评李嘉图“也没有说明劳动过程和价值增殖过程的一般区别”。译文为求省字，在正文中把两处核心范畴全部抹去，改写为“生产产品时/生产时”与“形成产品价值时/形成价值时”：① 不仅把“价值增殖过程（Verwerthungsproceß）”降格混淆成了一般商品生产的“价值形成过程（形成产品价值）”，② 还导致读者读到本段脚注 [^109]“没有说明劳动过程和价值增殖过程的一般区别”时，看不出正文刚刚运用的正是这一对范畴。",
+          "suggested_fix": "首先要指出，机器总是整台进入劳动过程（即具体制造产品的过程），却始终只是一部分一部分地进入价值增殖过程（即核算成本并生产剩余价值的过程）。它加到产品上的价值，绝不会超过它平均磨损掉的价值。……其实，我们已经看到，任何真正的劳动工具都是如此：它总是整件投入劳动过程，却只按每天的平均损耗，一点一点地进入价值增殖过程。"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch13-s02-p0008",
+          "problem": "短短四句话叠加了三层未作说明的19世纪英国统计习惯与非十进制换算，普通读者根本算不通数字是怎么推出来的：①“两名半工人”未说明是按多台机组折算的平均配工（或2名成年工配1名半日童工），字面读来十分怪异；②“450枚纱锭×每周13盎司=365又5/8磅棉纱”隐含英制常衡“1磅=16盎司”（450×13=5850盎司÷16=365⅝磅），无此换算现代读者无从得出365又5/8；③“两名半工人、每天工作10小时、每周……总共只需150个劳动小时，也就是15个10小时工作日”隐含19世纪英国工厂“每周工作6天”（2.5人×6天×10小时=150小时），现代读者按双休5天或全周7天心算会得出125或175小时，看不出150小时的来历。",
+          "suggested_fix": "贝恩斯先生说，450枚走锭纺纱机纱锭连同配套前道设备，由一马力蒸汽动力驱动，平均只需配2.5名工人（例如两套设备共配5人，或2名成年工配1名半日童工）。[^112] 在每天工作10小时、每周工作6天的制度下，每枚自动走锭纺纱机纱锭每周可纺出13盎司中等支数的棉纱；450枚纱锭每周共纺5850盎司，按1磅=16盎司折算，即2.5名工人每周可纺出365又5/8磅棉纱。把大约366磅棉花纺成这些棉纱（暂且不计损耗），总共只需投入150个劳动小时（2.5人×6天×10小时），也就是15个10小时工作日。若改用手工纺车，一名纺纱工每60小时只能纺出13盎司棉纱，要纺完这450份13盎司棉花，就需要2700个10小时工作日，共27000个劳动小时。[^113]"
+        },
+        {
+          "severity": "low",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch13-s02-p0004",
+          "problem": "线上采用稿存在明显文字衍误与无效注音式注释：原文“eine Elle Geweb（一厄尔织物）”被印成了“每厄尔布（一种长度单位）的布”，在括号前后重复出现了两个“布”字，让普通读者误以为单位名称叫“厄尔布”；同时括号内仅写“（一种长度单位）”而未给出近似公制长度（英国1厄尔约合1.14米/45英寸），与同段“每盎司棉纱”“每英担铁”一样缺少现代读者可感知的尺度提示。（此外，同节第33行脚注 [^111] 还漏掉了马克思在笛卡尔引文内插入第三人称德文括注的括号，写成“笛卡尔在《方法论》中写道：‘通过他引入哲学的方法……我们可以……’”，造成引文内第三人称“他”与第一人称“我们”打架，修订本节时宜一并补回方括号。）",
+          "suggested_fix": "这样，每盎司（约28克）棉纱或每厄尔（英国旧长度单位，约1.14米）布匹，只分摊到极小的一部分价值。……所以每英担（约50.8公斤）铁增加的价值很少。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s02-v3",
+      "notes_path": "reader-edition/version-notes/ch13-s02-v3.json",
+      "updated_at": "2026-12-27T19:32:51.819Z"
+    },
+    {
+      "order": 40,
+      "unit_id": "ch13-s03",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "机器生产对工人的直接影响",
+      "section_number": 3,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s03-v3",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s03-v3.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch13-s03-p0034 (note-059)",
+          "problem": "注178末尾连续出现两处实质性误译（且因缺少缩进脱离了 Markdown 脚注块）：第一，代词指代完全译错——德文中地名 `Lancashire` 为中性名词，而阴性代词 `sie` 明确回指紧邻的阴性主语 `die Baumwollfabrik`（棉纺织厂/棉纺织业），`derartigen Fabriken` 回指前句“纱线和织物制造业（Fabrikation von Garn und Gewebe）”的全部纺织工厂。对照本章第五节马克思所列1861年全英棉纺织业统计（棉纺厂2,887家占全英纺织厂总数6,378家的45.2%，棉纺纱锭3,039万枚占83.3%，蒸汽织机399,992台占81.4%，棉纺工人451,569人占全英纺织工人总数的58.2%）即可确证：这组百分比是“全英棉纺织业在全英整个纺织工业中所占的比重”，译文把 `sie` 误译成“它（兰开夏）”，把全国产业结构占比篡改成了兰开夏一郡的地区占比。第二，前句 `relativ fiel` 指工人人数“相对于所推动的机器规模和资本量下降”（呼应正文 p0030“机器相对于工人的数量增加了”），译文擅自补成“相对于工厂数量却下降了”，凭空捏造了“平均每家工厂雇工人数减少”的错误结论。",
+          "suggested_fix": "将该段缩进两格归入 `[^178]` 脚注内，并改译为：“在这两个十一年期里，就业工人的绝对人数虽然增加，但相对于机器设备和生产规模却下降了。参见《工厂视察员报告，截至1862年10月31日》，第63页。兰开夏以棉纺织厂为主。至于棉纺织业本身在整个纱线和织物制造业中占有多大比重，只看下面这组数字就清楚了：在英格兰、威尔士、苏格兰和爱尔兰所有这类纺织厂中，仅棉纺织厂一类就占了工厂总数的45.2%、全部纱锭的83.3%、全部蒸汽织机的81.4%、带动机器的全部蒸汽马力的72.6%，以及就业总人数的58.2%。（同上，第62—63页。）”"
+        },
+        {
+          "severity": "high",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch13-s03-p0007",
+          "problem": "当前线上采用的 `v3` 修订稿（标注为 `reader-edition-v21` 标准）在第49—51行出现了严重的编辑残留硬伤：同一句德文被紧挨着重复翻译了两遍——第49—50行先保留了旧版平淡草稿，第51行又接上补回“资本主义生产的精神由此‘光芒四射’”反讽锋芒的新译句而未删旧句，普通读者顺读至此会立刻卡壳。此外，原文 `praktischen Kniffen und Schlichen`（实操中的花招和诡计）在两版中均被简化为泛泛的“各种手段/种种手段”。",
+          "suggested_fix": "删去第49—50行的重复旧稿，仅保留并润色合并后的单句：“所谓教育条款写得敷衍潦草，又缺乏执行法律的行政机构，使强制教育大半沦为一纸空文；再加上工厂主公开反对这项教育法，并在实际操作中耍尽花招和诡计来规避它——资本主义生产的精神，就在这一切里‘光芒四射’。”"
+        },
+        {
+          "severity": "low",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch13-s03-p0030 (note-050)",
+          "problem": "直接照搬了1890年德文第四版实体书的原始页码“（见第405页注109a）”，而中文 Markdown 读者版并无对应页码（德文第四版第405页对应本书第十三章第二节注109a）。同样的问题也出现在 `ch13-s09-v2.md` 第145行注322恩格斯第四版补注中，将 `(S. 295)` 直译为“（见第295页）”（对应本书第八章第六节，且该段因未缩进脱离了 `[^322]` 脚注块），普通读者在电子版或通俗版中根本无从查考“第405页”与“第295页”指何处。",
+          "suggested_fix": "将德文原书页码统一改写为中文读者版可定位的章节与注文编号：`ch13-s03-v3.md` 第296行改为“（见本章第二节注109a）”；`ch13-s09-v2.md` 第145行缩进并入 `[^322]` 脚注块内，同时将“（见第295页）”改为“（见第八章第六节）”。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s03-v4",
+      "notes_path": "reader-edition/version-notes/ch13-s03-v4.json",
+      "updated_at": "2026-12-27T19:32:51.820Z"
+    },
+    {
+      "order": 41,
+      "unit_id": "ch13-s04",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "工厂",
+      "section_number": 4,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s04-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s04-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch13-s04-p0008",
+          "problem": "同一段内存在一处关键概念误译与一处古典典故“裸奔”：1）尤尔引文中的 `die das Alter der Mannbarkeit zurückgelegt haben`（英文原著为 `past the age of puberty`）指“过了青春期（发育成熟期，约十三四岁）才招进厂的人”，而非现代汉语的“成年工人”。这正是呼应前文 p0005“工人都要从小接受训练，学会让自己的动作适应自动机”——一旦过了青春期尚未被机器规训定型，就很难再被驯化成自动机的顺从器官；误译为“几乎不可能从成年工人中找到适合自动体系的助手”会让普通读者误以为工厂里没有成年工人，逻辑费解。2）段末 `Fabrik-Lykurge` 直译为`那些为工厂立法的“莱库古”`而无任何解释，普通读者不知莱库古（Lycurgus）是古斯巴达以严苛法典著称的立法者，既读不懂典故，也体会不到马克思讽刺小厂主自封铁血立法者却专靠工人“违法”罚款发财的反讽。（此外，该文件第1行一级标题还残留了未替换的内部代号 `# ch13s04`。）",
+          "suggested_fix": "将尤尔引文末句改译为：“即使到了今天，这套制度已经组织得十分完备，要想从过了青春期才进厂的工人当中找到适合自动体系的好帮手，也几乎不可能。”并将段末改译为：“那些自封为工厂‘莱库古’（古斯巴达以严苛法典著称的立法者）的厂主们绞尽立法心机，尽量让工人违反规章比遵守规章更能给自己赚钱。[^190]”（同时将文件第1行 `# ch13s04` 修正为 `# 第十三章 机器和大工业`。）"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch13-s04-p0008 (note-012)",
+          "problem": "19世纪英国非十进制币制（1英镑=20先令，1先令=12便士）在关键算账推导中完全“裸奔”，使习惯十进制的现代读者既算不出推导过程，更看不出罚款与周工资之间的惊人倍数（同时原文反讽 `die angenehme Gewohnheit`〔“雅好/美妙习惯”〕也被磨平为“习惯”）。此处迟到10分钟罚1先令6便士（=1.5先令）→每小时（×6）罚9先令→每天（按10小时计=90先令）罚4英镑10先令；因为日罚款用“英镑+先令”表示，而女工周工资用“10至12先令”表示，不知“1英镑=20先令”的普通读者根本看不出“一天罚款（90先令）竟相当于女工整整7.5到9周（近两个月）的全部工资”！同理，在 `ch13-s08-v1.md` 第7行钢笔尖价格对比（手工业“七英镑四先令”→工场手工业“八先令”→工厂批发价“二至六便士”）中，因未换算7英镑4先令=144先令=1728便士，普通读者也完全看不出价格先降到1/18、再暴跌至原来1/864至1/288的震撼幅度。",
+          "suggested_fix": "在首次涉及跨级币制换算处补入简明括号换算（并恢复反讽语气）：“这位哈勒普有个‘美妙的习惯’，工人早晨迟到就要扣工资：迟到两分钟扣6便士，三分钟扣1先令（1先令=12便士），十分钟扣1先令6便士。照此换算，每小时要罚9先令，一天（10小时）就要罚4英镑10先令（合90先令，1英镑=20先令），而这些女工全年的平均周工资从来不超过10至12先令——也就是说，按这标准罚一天，就抵得上她们干将近两个月！”（`ch13-s08-v1.md` 第7行亦同样加括号注明“七英镑四先令〔合144先令，即1728便士，相当于每枚1先令〕……八先令〔96便士〕……二至六便士”。）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s04-v2",
+      "notes_path": "reader-edition/version-notes/ch13-s04-v2.json",
+      "updated_at": "2026-12-27T19:32:51.821Z"
+    },
+    {
+      "order": 42,
+      "unit_id": "ch13-s05",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "工人与机器的斗争",
+      "section_number": 5,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s05/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s05-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s05-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch13-s05-p0002",
+          "problem": "第13—15行连续出现三处阻碍普通读者理解的问题：1）把羊毛梳理业使用的 `Kardirmaschinen`（梳毛机/梳理机；阿克莱特的梳理机当时被推广用于羊毛梳理）误译成专指棉纺的“梳棉机”，导致“五万名靠梳理羊毛生活的工人请愿反对梳棉机”在逻辑上自相矛盾；2）把单数名词 `der Antijakobiner-Regierung eines Sidmouth, Castlereagh u. s. w.`（以西德茅斯、卡斯尔雷等人为代表的英国反雅各宾派政府）误用复数代词“让它们采取……”，仿佛西德茅斯和卡斯尔雷是好几个政府，且“卢德运动”“西德茅斯、卡斯尔雷等反雅各宾政府”对无欧洲近代史背景的普通读者完全裸奔（此外同节第75—76行 `Halbzeitlern` 仅译“半日制童工”，未点明其系“按工厂法须半天做工、半天上学的童工”，导致读者看不懂为何工厂裁减70名童工反而会使女校学生减少；且全文件机械按句硬换行，致第33行 `[^196a]` 与17处右引号 `”` 掉到行首）。",
+          "suggested_fix": "改译为：“五万名过去靠手工梳理羊毛谋生的工人，则向议会请愿，反对粗梳机和阿克莱特式的梳毛机。十九世纪最初十五年，英国各工业区特别是因采用蒸汽织机而爆发了大规模捣毁机器的运动——即以传说中带头砸织机的工人卢德命名的‘卢德运动’。当时敌视法国大革命民主派（雅各宾派）的英国保守党政府（以内政大臣西德茅斯、外交大臣卡斯尔雷等人为代表）便借此大施镇压，采取了最反动的暴力措施（甚至立法对捣毁机器者处以死刑）。”（同节第76行将“半日制童工”译为“按工厂法规定半天做工、半天上学的半日制童工”，并合并全篇被硬回车拆碎的段落与行首标点。）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s05-v3",
+      "notes_path": "reader-edition/version-notes/ch13-s05-v3.json",
+      "updated_at": "2026-12-27T19:32:51.822Z"
+    },
+    {
+      "order": 43,
+      "unit_id": "ch13-s06",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "关于被机器排挤的工人的“补偿理论”",
+      "section_number": 6,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s06/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s06-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s06-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch13-s06-p0016",
+          "problem": "第149—167行在同一段的人口扣减算账中，对无引号的 `unproduktiv`（马克思政治经济学意义上不创造剩余价值的“非生产性”雇佣劳动，如120.8万名主要为女性的家仆“服务阶级”）与带讽刺引号的 `„unproduktiven“ Weiber, jungen Personen und Kinder`（1861年英国人口普查口径中未登记有偿职业的家庭主妇及居家未成年家属）不加区分地一律译为“非生产性”，且未作任何落地说明。普通读者顺读时会发现明显的算账悖论：前一句刚把百余万女仆等“服务阶级”定义为从事“非生产性工作”的人，下一句又说从2006万总人口中“扣除所有‘非生产性’的妇女、少年和儿童”后还剩800万人，结果紧接着的表格里，这800万人当中居然又包含1,208,648名绝大部分为女性的“服务阶级”！此外，同节第55行 p0008 把资产阶级经济学家蔑视现实的 `handgreiflichen Widersprüche bloßer Schein der gemeinen Wirklichkeit`（把触手可及的矛盾说成“庸俗现实中的纯粹假象，在理论上根本不存在”）译成“现实中那些明明存在的矛盾都只是表象。既然机器本身没有这些问题，理论上当然也就没有”，漏译 `gemeinen`（庸俗的）且将“假象”译成“表象”，也造成了“明明存在的矛盾只是表象→因此不存在”的汉语逻辑拧巴。",
+          "suggested_fix": "在第158行点明英国人口普查引号词汇的实际口径：“从中扣除年纪太大或太小、不能劳动的人，再扣除人口普查归入‘非生产性’人口（即没有外出受雇从业、在料理家务或就学）的所有妇女、少年和儿童……”；并将第55行改译为：“资产阶级经济学家于是干脆宣布：只要脱离现实、单独考察机器本身，就能分毫不差地证明，所有那些触手可及的现实矛盾都只是‘粗俗现实’造成的纯粹假象；就机器本身而言，因而也就理论而言，这些矛盾根本不存在！”"
+        },
+        {
+          "severity": "low",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch13-s06-p0010",
+          "problem": "度量衡单位混译：把德文旧布匹长度单位 `Elle` / `Ellen`（埃尔，德国1埃尔约合0.57—0.67米，英国1埃尔约合1.14米）直接译成了英制单位“码”（`Yard`，约合0.914米）。马克思在第十三章中严格区分 `Yard`（如 `ch13-s03` 注178表中的 `y.`、`ch13-s08` p0016 的 `30 Yards`）与 `Elle`，此处虽系举例推演、不影响4倍比例关系，但将 `Elle` 静默替换为“码”混淆了不同度量单位。",
+          "suggested_fix": "忠实译为“埃尔”（首次出现可加简短括号说明）：“机器生产的商品，例如一埃尔（欧洲旧布匹长度单位，约合0.6米）机器织布，比它取代的同类手工产品便宜……假设不到原来人数的工人生产出四十万埃尔机器织布，而手工生产原来只有十万埃尔。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s06-v3",
+      "notes_path": "reader-edition/version-notes/ch13-s06-v3.json",
+      "updated_at": "2026-12-27T19:32:51.823Z"
+    },
+    {
+      "order": 44,
+      "unit_id": "ch13-s07",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "机器生产发展中的工人排斥和吸收：棉纺织业的危机",
+      "section_number": 7,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s07/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s07-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s07-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch13-s07-p0011",
+          "problem": "译文在 `...angelegten Kapitals.` 与 `Was den Umfang der Lähmung betrifft...` 之间凭空捏造了两句德文底本完全不存在的作者议论：“这说明，棉花短缺‘有利于工厂主’，并不等于每个工厂主都获利。至于幸存的工厂主怎样把损失转嫁给工人，后面的材料会具体说明。”这不仅违反忠实原则乱补原文没有的推论，而且扭曲了马克思的论证方向：马克思用 `Allerdings...`（诚然……）提起这批靠投机拼凑起来的微型织布厂主破产，是为了驳斥借小厂破产否认“棉荒正合工厂主心意”的辩解——指出他们虽占厂主头数的三分之一，在棉业总资本中占比却微不足道，且即便没有这场被戏称为 `Baumwollpech`（“棉花倒霉事”，译文削平为“棉花短缺”）的棉荒，本将爆发的商业危机照样会淘汰他们，而棉荒恰恰替大资本避免了商业危机、消化了积压存货并淘汰了小竞争者。译者脑补的“并不等于每个工厂主都获利”把马克思有力的反驳削弱成了温吞的折中限定。",
+          "suggested_fix": "彻底删去凭空捏造的两句议论，保留马克思原有的反讽与紧凑论证：“这些小厂主大多破产了。就算没有这场‘棉花倒霉事’，原本即将爆发的商业危机也照样会让他们破产——棉荒反而把那场危机挡住了。他们虽然占工厂主总人数的三分之一，所占的资本在棉纺织业总资本中却微不足道。再看全行业停工的规模：据可靠估计，到1862年10月，60.3%的纱锭和58%的织机已经停转。”"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch13-s07-p0011",
+          "problem": "正文第89行插入了一句毫无信息量、酷似模型草稿抱怨残留的译者注：“〔译者注：这里没有进一步说明地方当局具体做了什么。〕”既打断阅读节奏，又暴露了对全书上下文的失察：马克思其实就在本章第四节注183（普雷斯顿等地市政当局把失业棉纺工人编入工资低于常规工人的市政公共工程苦役）及后文第二十三章第五节、本节前文史密斯医生最低活命口粮调查中，明确交代过棉荒期间市政当局与救济委员会在厂外拿失业工人做的“活体试验”（测算维持工人不饿死的最低救济标准、以低薪户外筑路苦役折磨失业纺织工）。（此外，本文件第1行一级标题同样残留了裸代号 `# ch13s07`。）",
+          "suggested_fix": "删去失当的抱怨式译者注，改为真正帮普通读者打通上下文的简明说明（或直接落地）：“工人不仅在厂内被工厂主拿来做试验，到了厂外还要充当市政当局的试验品（如棉荒期间按苛刻的最低活命口粮发放救济，或把失业纺织工编入低薪市政筑路苦役，参看本章第四节注183）。”（并将第1行 `# ch13s07` 修正为 `# 第十三章 机器和大工业`。）"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch13-s07-p0012",
+          "problem": "英国棉纺织业编年与总结段（第79、91行）同时存在概念误译与19世纪英国历史典故“裸奔”：1）第91行把 `Seit 1833 wird Ausdehnung der asiatischen Märkte erzwungen durch „Zerstörung der Menschenrace“` 译为“1833年以后，人们靠‘毁灭人种’强行扩大亚洲市场”——既把被动语态（英国资本强行开拓亚洲市场）虚化成不知所指的“人们”，又把英文借词 `Menschenrace`（对应英文 `destruction of the human race`，指大批人口的毁灭，即1833年取消东印度公司贸易垄断后英国机器棉布冲垮印度手工织工致其饿殍遍野及对华鸦片贸易/战争造成的生命浩劫）误译成现代汉语带有种族灭绝色彩的“毁灭人种”，令普通读者一头雾水。2）第79行 `谷物法` 与 `zur Feier des „big loaf“`（译为“为了庆祝承诺中的‘大面包’，工资普遍降低10%甚至更多”）完全没有交代历史背景：无19世纪英国史背景的普通读者不知《谷物法》是抬高粮价的粮食进口关税法，更不知“大面包（big loaf）”是自由贸易派工厂主鼓动工人支持废除《谷物法》时许诺的“廉价大面包”，因而看不懂“前脚废除《谷物法》，后脚降薪10%来‘庆祝大面包’”的辛辣反讽。（另第79行 `den ganzen Quark`〔这堆破烂货〕也被洗白成了中性的“这些货物”。）",
+          "suggested_fix": "第79行补足最小必要背景与反讽语气：“1842年，工厂主把工人关在厂外停工，企图逼政府废除限制外国廉价粮食进口的《谷物法》……1846年起初继续上升，随后出现衰退迹象，《谷物法》被废除。1847年爆发危机；自由贸易派当初许诺废除《谷物法》就能让工人吃上廉价的‘大面包’，结果工厂主‘庆祝大面包’的方式，却是把工资普遍砍掉10%甚至更多！……1860年……印度、澳大利亚等市场被塞得满满当当，直到1863年还没能把这堆破烂货消化完。”第91行改译为：“1833年（取消东印度公司贸易垄断）以后，亚洲市场的扩张更是靠‘成批毁灭人命’（如印度手工棉织工大批饿死）强行打开的。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s07-v2",
+      "notes_path": "reader-edition/version-notes/ch13-s07-v2.json",
+      "updated_at": "2026-12-27T19:32:51.824Z"
+    },
+    {
+      "order": 45,
+      "unit_id": "ch13-s08",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "大工业对工场手工业、手工业和家庭劳动的改造",
+      "section_number": 8,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s08/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s08-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s08-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch13-s08-p0026",
+          "problem": "本分片在 `ch13-s08`（第156行 p0026）与 `ch13-s09`（第11行 p0005、第141行 p0034）中，系统性地把马克思的核心批判范畴 `Anarchie der Produktion` / `gesellschaftliche Anarchie`（生产的无政府状态/社会无政府状态）改译成了现代教科书式的“生产本身没有计划”“在无计划状态中”或泛泛的“混乱”。在《资本论》第四篇（承接第十二章第四节“工场手工业内部的分工和社会内部的分工”）中，“无政府状态（Anarchie）”有极精确的结构诊断含义：在单个工厂内部是资本家如军营般的专制计划与秩序（`Ordnung`），而在全社会各个独立追逐私利的资本之间则是无人统辖、盲目厮杀的“无政府状态（Anarchie）”（普通读者对“无政府状态”一词也完全能懂）。改译为“生产本身没有计划”不仅冲淡了 `ch13-s09` 第141行“每个作坊内部的规律和秩序（Ordnung）”与“整个资本主义生产的无政府状态（Anarchie）”的锋利对立，还把前资本主义个体小生产也具有的“无计划”同资本主义特有的市场竞争“无政府状态”混为一谈。（同一节 `ch13-s09` 第11行还把与之并列的 `im ununterbrochnen Opferfest der Arbeiterklasse`〔工人阶级无休止的血祭/献祭狂欢〕磨平为平淡的“无休止的工人牺牲”。）",
+          "suggested_fix": "恢复“无政府状态”并点明其含义：`ch13-s08-v1.md` 第156行改译为“但更大得多的根源在于资本主义生产本身的无政府状态——即各家资本各自为战、盲目追逐市场订单而无人统辖；而这种无政府状态本身，又以资本能够不受约束地随意压榨劳动力为前提”。`ch13-s09-v2.md` 第11行改译为“怎样在拿工人阶级不断献祭的惨剧、对劳动力毫无节制的挥霍，以及社会生产的无政府状态所造成的浩劫中肆虐发泄”；第141行改译为“加剧整个资本主义生产的无政府状态和周期性灾难”。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s08-v2",
+      "notes_path": "reader-edition/version-notes/ch13-s08-v2.json",
+      "updated_at": "2026-12-27T19:32:51.825Z"
+    },
+    {
+      "order": 46,
+      "unit_id": "ch13-s09",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "工厂立法（卫生和教育条款）及其在英国的普遍推行",
+      "section_number": 9,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s09/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s09-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s09-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch13-s09-p0027",
+          "problem": "1866年英国议会《矿业特别委员会报告》证词编号发生大规模整体错位（在 p0027、p0030、p0031 三段中共计 31 处编号张冠李戴）。德文底本在这些专题摘录中采用“前置编号”体例（即 `(n. xxx.)` 置于所引问答之前，如 p0029 开篇直接以 `(n. 360.)` 起首、p0031 末尾写作 `Endlich (n. 1042): „Könnt Ihr...“` 均可确证）。译文改为后置括号时：1）在 p0027（第119行“2. 教育”）中，因第454项包含两句连续引文，译者误把本属下一问的前置编号 `(n. 441‒443.)` 当作上一问的后置编号，导致此后从 `441—443` 直至 `1647` 的全部 16 处编号整体顺延错位一格（甚至把前一位证人的第723项标成下一位证人的“第1634项”，而真正的第1647项问答完全漏标编号）；2）在 p0030（第131行“5. 虚假计量等问题”）中，误把 `(n. 1071.)` 标在马克思的概括导语后，导致第1071、1072、1073三项依次错位、末问漏标；3）在 p0031（第135行“6. 矿山检查”）中，又误把 `(n. 234 sqq.)` 标在马克思导语后，导致从 `234` 至 `589` 的 12 处编号全部错位一格（甚至把 `[n. 298, 299.]` 标在马克思叙述句“这种盘问连调查委员会主席终于也觉得太荒唐”之后，把关于老矿通风费用的 `(n. 531.)` 标在主席关于下级视察员的插话之后，第589项则漏标）。",
+          "suggested_fix": "按德文前置编号与原蓝皮书问答的一一对应关系全面复位 p0027、p0030、p0031 的后置编号：1）p0027：“为什么不送孩子上夜校？……资产者于是总结说：‘那么，你们反对教育？’——‘绝不是！可是……’”（第454项）“1860年的法律不是已经要求矿主……检查上学证明吗？”——“法律确实这样规定，雇主却不这样做。”（第441—443项）“按你们的看法，这条规定没有普遍执行？”——“根本没有执行。”（第444项）……“工人为什么不拒绝使用这些男孩？”——“这不由他们选择。”（第723项）“你们要求议会干预吗？”——“……必须由议会立法强制实行。”（第1634项）……“矿区有足够的学校吗？”——“没有。”（第1646项）“如果国家要求每个孩子都上学，哪里会凭空出现足够的学校？”——“我认为，只要形势真的提出要求，学校自然就会建起来。”（第1647项）；2）p0030 删去导语后的“（第1071项）”，将（第1071项）（第1072项）（第1073项）依次移至三组问答之后；3）p0031 删去导语后的“（第234项及以下）”及马克思叙述句后的“（第298、299项）”，将（第234项及以下）至（第589项）依次归还各自对应的证词与主席插话。"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch13-s09-p0002",
+          "problem": "既抹平了马克思对资产阶级庸俗经济学“节欲论（Abstinenz）”的著名理论讽刺，又将马克思的方括号批注混入了工厂视察员的原话引号之内。英国工厂视察员报告原文写的是制陶作坊在“长达二十年甚至彻底戒绝（abstinence / Enthaltung）任何粉刷清洁工作之后”终于刷了墙；马克思抓住 `Enthaltung`（戒绝/禁欲）一词，用方括号插话喝彩：`❲dieß ist die „Abstinenz“ des Kapitals!❳`——直刺西尼尔等人把资本利润美化为资本家“节欲（Abstinenz）”报酬的辩护论：原来资本家的“节欲”，就是二十年一毛不拔、绝不给毒气弥漫的作坊刷一次墙！译文把 `Enthaltung` 译成平淡的“没有做过这种工作”，把 `„Abstinenz“` 改译成“‘节制’开支”，还不加方括号直接用破折号塞进视察员引文内部（同节第121行 p0028 亦把马克思嘲讽资产阶级议员假慈悲的舞台旁白 `(Herz von Stein!)` 用破折号混入议员台词“即使如此——真是铁石心肠！——你们仍决心……”），使跨章呼应第22章“节欲论”的理论锋芒与说话人边界双双丧失。",
+          "suggested_fix": "保留“戒绝/节欲”双关并用方括号标明马克思插话：“‘1864年的工厂法使陶器业两百多间作坊得到粉刷和清洁，而在此之前，这些作坊已经整整二十年甚至从头到尾“戒绝”了任何这类清洁工作〔看哪，这就是资本的“节欲”！——即庸俗经济学吹嘘资本家靠克制享受来积累资本的所谓美德〕；27878名工人在里面工作……’”（同节第121行亦改为：“‘即使如此’〔好一副铁石心肠！——马克思按〕‘你们仍决心断掉她们这项生计？’”）。"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch13-s09-p0002",
+          "problem": "错加转折连词“可是，”并拆断了原文“如果说……（间接侵犯财产权），那么……（直接剥夺财产）！”的递进对比结构。德文 `Nun wohl! Wenn der Fabrikakt indirekt ... in das Eigenthumsrecht ... eingreift ..., so würde ... mit einem Schlag direkt expropriiren!` 是一个完整的层进句：先退一步指出工厂法的其他规定还只是“间接（indirekt）”侵犯小资本家的财产权，再推进一步指出一旦立法强制规定每人500立方英尺空气空间，就会一举“直接剥夺（direkt expropriiren）”成千上万小资本家的财产。译文把一整个复合句生拆成两句，在前半句开头硬塞进一个虚假转折词“可是，”（紧接在“每人五百立方英尺空气只能算勉强够用的最低标准”之后，毫无转折逻辑），又把后半句的 `direkt expropriiren` 弱化成“失去经营条件”，切断了“间接侵犯财产权”与“直接剥夺财产”的严密对应，导致普通读者看不懂上下句为何突然转折。",
+          "suggested_fix": "恢复“如果说（间接侵犯财产权）……那么（直接剥夺财产）”的层进推理结构：“英国医生一再异口同声地指出，持续劳动时，每人五百立方英尺空气空间只够算勉强维持的最低标准。那好！如果说工厂法的其他强制规定还只是间接加速小作坊变成大工厂，因而只是间接侵犯小资本家的财产权、保证大资本家的垄断，那么一旦用法律强制规定作坊必须给每名工人留出足够的空气空间，就会一下子直接剥夺成千上万小资本家的财产！”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s09-v3",
+      "notes_path": "reader-edition/version-notes/ch13-s09-v3.json",
+      "updated_at": "2026-12-27T19:32:51.826Z"
+    },
+    {
+      "order": 47,
+      "unit_id": "ch13-s10",
+      "chapter_id": "ch13",
+      "chapter_number": 13,
+      "part_title": "第4篇 相对剩余价值的生产",
+      "chapter_title": "机器和大工业",
+      "section_title": "大工业和农业",
+      "section_number": 10,
+      "section_count": 10,
+      "is_front_matter": false,
+      "source_path": "chapters/ch13s10/source/de-1890.txt",
+      "baseline_adopted_version": "ch13-s10-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch13-s10-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch13-s10-p0002 (note-003)",
+          "problem": "注325将马克思批驳穆勒的括号插话误归到了李比希名下，造成引文归属与前后文逻辑自相矛盾。德文底本中，李比希毫无批判地引用并赞叹 J. S. 穆勒最早表述了农业报酬递减规律；括号内 `(Herr Mill wiederholt sogar das Ricardo’sche Schulgesetz in falscher Formel...)` 是马克思直接插在穆勒英文引文中间的辛辣批注。译文把马克思这段括号批注移出引号之外，未加任何“马克思按”标识，反而把出处“见李比希，前引书，第1卷第143页及注”放在这段批注之后，使读者误以为是李比希在书中批评穆勒“错误复述了李嘉图学派的规律”，紧接着读下一句马克思嘲笑李比希“竟把 J. S. 穆勒说成这一理论的第一个提出者”时便会产生严重逻辑冲突。",
+          "suggested_fix": "把出处紧接在李比希引文之后，或用方括号明确标出马克思的插话：“李比希接着说：‘这条规律最早由J. S. 穆勒在《政治经济学原理》第一卷第217页中这样表述：“在其他条件不变时，土地产品增加的比例会低于所雇工人增加的比例〔马克思按：穆勒先生甚至把李嘉图学派的这条规律复述错了——因为在英国农业不断进步的同时，所雇农业工人人数一直在减少，真按穆勒的公式，这条在英国提出、针对英国的规律，恰恰在英国根本无法适用〕，这是农业生产的普遍规律。”奇怪的是，穆勒当时并不知道这条规律的原因。’（李比希，前引书，第1卷第143页及注。）”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch13-s10-v2",
+      "notes_path": "reader-edition/version-notes/ch13-s10-v2.json",
+      "updated_at": "2026-12-27T19:32:51.827Z"
+    },
+    {
+      "order": 48,
+      "unit_id": "ch14-s01",
+      "chapter_id": "ch14",
+      "chapter_number": 14,
+      "part_title": "第5篇 绝对剩余价值和相对剩余价值的生产",
+      "chapter_title": "绝对剩余价值和相对剩余价值",
+      "section_title": "绝对剩余价值和相对剩余价值",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch14/source/de-1890.txt",
+      "baseline_adopted_version": "ch14-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch14-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch14-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch14-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.828Z"
+    },
+    {
+      "order": 49,
+      "unit_id": "ch15-s01",
+      "chapter_id": "ch15",
+      "chapter_number": 15,
+      "part_title": "第5篇 绝对剩余价值和相对剩余价值的生产",
+      "chapter_title": "劳动力价格和剩余价值怎样变化",
+      "section_title": "工作日的长度和劳动强度不变，劳动生产力可变",
+      "section_number": 1,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch15s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch15-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch15-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch15-s01-p0013",
+          "problem": "19世纪英国非十进制币制（1英镑＝20先令，1先令＝12便士）在本分片长达7.5万字的多处算账推导中全程零说明裸奔（经全文检索，ch14—ch22无任何一处交代“1先令＝12便士”）。此处（第31—33行）在一天创造价值总额为6先令的前提下，直接推算工资降到“3先令8便士、3先令6便士或3先令2便士”时，剩余价值升到“2先令4便士、2先令6便士或2先令10便士”（译者已暗中修正了德文底本误印的 3 sh. 4 d.，这一点很好），紧接着下一段又由“3先令”减半直接得出“新价值是1先令6便士……只降到2先令10便士”（后续 ch18-s01 第9—11行“3先令÷12＝3便士”“3.6便士×12＝3先令7.2便士”，ch22-s04 第15行“20¾便士……还不到3芬尼”亦同）。习惯十进制（1元＝10角）的现代普通读者看到“6减3.8等于2.4”“3的一半是1先令6便士，而2先令10便士比3先令小”时，极易卡在算术换算上算不出账。",
+          "suggested_fix": "在本分片首次进入先令—便士算账处（ch15-s01 第31行，或 ch18-s01 第9行）随文用括注交代一句换算关系：“比如，劳动生产力提高，使劳动力价值从4先令降到3先令，必要劳动从8小时降到6小时，劳动力的价格却可能只降到3先令8便士、3先令6便士或3先令2便士等（英国旧币制1先令等于12便士）。这样，从6先令总额中扣除后，剩余价值就只升到2先令4便士、2先令6便士或2先令10便士等。”"
+        },
+        {
+          "severity": "medium",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch15-s01-p0001 (note-001)",
+          "problem": "脚注 [^9b] 直接照搬1890年德文第四版纸书页码“第281页”，在无原版页码标的线上/现代中文通俗读者版中完全悬空，且漏译署名 D. H.（Der Herausgeber，即编者恩格斯）。经与 MEGA II/10 页码比对，德文第四版第281页对应第十章《相对剩余价值的概念》中讨论的例外情形（个别资本家率先采用新生产方法提高生产力，在生活必需品尚未普遍降价时也能暂时获得超额剩余价值；以及同章前面排除过的把工资压到劳动力价值以下的情形）。普通读者看到“不包括第281页讨论的情况”完全无从查找（此外，同分片 ch14-s01-v1.md 第65行注 [^9a] 把“——D. H.”原样保留为神秘拉丁缩写而未译为“——编者〔恩格斯〕”，第23、39行注 [^1]、[^3] 把本章首次引用的 l. c.［前引书］误译成指向上一条注释的“同上”）。",
+          "suggested_fix": "[^9b]: 第三版编者注：第十章讨论过的那种情况（个别资本家率先提高劳动生产力而暂时获得超额剩余价值的情况），这里当然也不包括在内。——恩格斯"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch15-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch15-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.829Z"
+    },
+    {
+      "order": 50,
+      "unit_id": "ch15-s02",
+      "chapter_id": "ch15",
+      "chapter_number": 15,
+      "part_title": "第5篇 绝对剩余价值和相对剩余价值的生产",
+      "chapter_title": "劳动力价格和剩余价值怎样变化",
+      "section_title": "工作日和劳动生产力不变，劳动强度可变",
+      "section_number": 2,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch15s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch15-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch15-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch15-s02-v2",
+      "notes_path": "reader-edition/version-notes/ch15-s02-v2.json",
+      "updated_at": "2026-12-27T19:32:51.830Z"
+    },
+    {
+      "order": 51,
+      "unit_id": "ch15-s03",
+      "chapter_id": "ch15",
+      "chapter_number": 15,
+      "part_title": "第5篇 绝对剩余价值和相对剩余价值的生产",
+      "chapter_title": "劳动力价格和剩余价值怎样变化",
+      "section_title": "劳动生产力和劳动强度不变，工作日可变",
+      "section_number": 3,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch15s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch15-s03-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch15-s03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch15-s03-v2",
+      "notes_path": "reader-edition/version-notes/ch15-s03-v2.json",
+      "updated_at": "2026-12-27T19:32:51.831Z"
+    },
+    {
+      "order": 52,
+      "unit_id": "ch15-s04",
+      "chapter_id": "ch15",
+      "chapter_number": 15,
+      "part_title": "第5篇 绝对剩余价值和相对剩余价值的生产",
+      "chapter_title": "劳动力价格和剩余价值怎样变化",
+      "section_title": "劳动时间、劳动生产力和劳动强度同时变化",
+      "section_number": 4,
+      "section_count": 4,
+      "is_front_matter": false,
+      "source_path": "chapters/ch15s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch15-s04-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch15-s04-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch15-s04-v2",
+      "notes_path": "reader-edition/version-notes/ch15-s04-v2.json",
+      "updated_at": "2026-12-27T19:32:51.831Z"
+    },
+    {
+      "order": 53,
+      "unit_id": "ch16-s01",
+      "chapter_id": "ch16",
+      "chapter_number": 16,
+      "part_title": "第5篇 绝对剩余价值和相对剩余价值的生产",
+      "chapter_title": "剩余价值率的各种公式",
+      "section_title": "剩余价值率的各种公式",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch16/source/de-1890.txt",
+      "baseline_adopted_version": "ch16-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch16-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch16-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch16-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.832Z"
+    },
+    {
+      "order": 54,
+      "unit_id": "ch17-s01",
+      "chapter_id": "ch17",
+      "chapter_number": 17,
+      "part_title": "第6篇 工资",
+      "chapter_title": "劳动力的价值或价格怎样转化为工资",
+      "section_title": "劳动力的价值或价格怎样转化为工资",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch17/source/de-1890.txt",
+      "baseline_adopted_version": "ch17-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch17-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch17-p0006 (note-004)",
+          "problem": "脱离西斯蒙第法文原段语境机械直译马克思括注，造成普通读者完全读不通的指代错乱。在西斯蒙第《商业财富论》原段中，前一句先出现了“穷工人”和“富人”，随后说每当用“已经完成的劳动（即资本家垫支的物化劳动）”去交换“尚待完成的劳动（即工人将要付出的活劳动）”时，后者（马克思加注 le capitaliste，意指这笔归资本家所得的活劳动）的价值必须高于前者（马克思加注 le travailleur，意指那笔付给工人的物化劳动）。截断后的中文句里只有“已经完成的劳动”（前者）和“尚待完成的劳动”（后者）两个先行词，直译为“后者（资本家）的价值会高于前者（工人）”，普通读者要么误读成“资本家的人身价值高于工人”，要么把“后者（资本家）”对应到“尚待完成的劳动”、把“前者（工人）”对应到“已经完成的劳动”，与正文“物化劳动交换活劳动”的逻辑彻底拧反。",
+          "suggested_fix": "“人们不得不同意——这也算一版‘社会契约’——每当用已经完成的劳动去交换尚待完成的劳动时，后者（归资本家所得的那份活劳动）的价值，要高于前者（付给工人的那份已物化劳动）。”（西蒙德，即西斯蒙第：《商业财富论》，日内瓦，1803年，第1卷，第37页。）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch17-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch17-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.833Z"
+    },
+    {
+      "order": 55,
+      "unit_id": "ch18-s01",
+      "chapter_id": "ch18",
+      "chapter_number": 18,
+      "part_title": "第6篇 工资",
+      "chapter_title": "计时工资",
+      "section_title": "计时工资",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch18/source/de-1890.txt",
+      "baseline_adopted_version": "ch18-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch18-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch18-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch18-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.834Z"
+    },
+    {
+      "order": 56,
+      "unit_id": "ch19-s01",
+      "chapter_id": "ch19",
+      "chapter_number": 19,
+      "part_title": "第6篇 工资",
+      "chapter_title": "计件工资",
+      "section_title": "计件工资",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch19/source/de-1890.txt",
+      "baseline_adopted_version": "ch19-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch19-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch19-p0006",
+          "problem": "译者为通俗化而自行增补的解释句，把马克思的“本质—表现形式”关系彻底说反了。原文等式“一天劳动的价值＝劳动力一天的价值”意在说明：表面上所谓的“一天劳动的价值”（进而劳动时间的价格），归根结底是由“劳动力一天的价值”决定的；在工资这种表面形式中，是本质上的“劳动力一天的价值”被包装、说成了“一天劳动的价值（或工资）”。译文却写成“在工资这种表现形式中，一天劳动的工资被说成劳动力一天的价值”——现实中的日常工资表象和资产阶级经济学从来不会把日工资说成“劳动力一天的价值”（后者恰恰是被工资表象掩盖、需要科学分析才能揭示的本质），这既颠倒了第六篇的核心命题，也让普通读者一头雾水。",
+          "suggested_fix": "劳动时间的价格归根结底仍由一个等式决定：所谓“一天劳动的价值”，实际上就等于劳动力一天的价值（也就是说，在工资这种表现形式中，劳动力一天的价值被说成了一天劳动的价值）。因此，计件工资只是计时工资的一种变形。"
+        },
+        {
+          "severity": "high",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch19-p0015 (note-019)",
+          "problem": "脚注 [^62] 剥除了报纸引文的全部引号，并删去马克思揭露性的“（！）”，导致雇主在法庭上的辩护口径变成了马克思本人的无引号正面断言；同时正文第43行漏译了关键定性词 mit Recht。原文注62从“起诉地毯织工工会……”到末尾全系伦敦保守派报纸《旗帜报》转述自由贸易派领袖约翰·布莱特公司诉工会的报道，且马克思在“付出同样的劳动（！）”处特意插入感叹号，嘲讽厂主谎称看管高速新织机无需增加劳动强度（前文注60刚戳穿过此谎言）。中文稿拿掉全部引号和“（！）”后，“工人无权分享雇主投资改良机器所获得的利润……使工人付出同样劳动后的收入同以前完全一样”读起来完全像马克思亲口认可的事实。与此同时，正文第43行又漏译了 mit Recht（站在雇佣劳动制度的规则上完全有理地——揭示只要在雇佣劳动框架内，工人卖的只是劳动力而非产品，资本拒绝分享生产力成果就完全符合商品交换规律），双重抹平了全章收束处的批判锋芒。",
+          "suggested_fix": "正文第43行改为：“站在雇佣劳动制度的立场上，资本完全有理由把工人的这种要求斥为对雇佣劳动性质的粗暴误解。[^62]” 脚注 [^62] 恢复引文引号与感叹号：“1861年10月26日的伦敦《旗帜报》报道了约翰·布莱特公司在罗奇代尔治安法庭提起的一桩诉讼，‘起诉地毯织工工会的代理人，指控他们进行恐吓。布莱特的合伙人采用了新机器，过去生产一百六十码地毯所需的时间和劳动（！），现在可以生产二百四十码。工人无权分享雇主投资改良机器所获得的利润。因此，布莱特公司提议把每码工资从1.5便士降到1便士，使工人付出同样劳动后的收入同以前完全一样。不过，这毕竟在名义上降低了工资，据说工人声称自己事先没有得到充分通知。’”"
+        },
+        {
+          "severity": "low",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch19-p0013",
+          "problem": "正文中马克思明确列出的两份关键议会蓝皮书标题被整段静默删去，导致文献指称彻底失落（英国议会每个会期发布的蓝皮书多达数十种，仅写“1813—1814年和1814—1815年会期发布的两份蓝皮书”根本无法辨认这两份均围绕《谷物法》展开的调查报告）；同时，“蓝皮书”和“反雅各宾战争”两个19世纪欧洲历史专有名词直接裸奔，无历史背景的普通读者不知道“蓝皮书”是英国议会或政府官方调查报告、也不知道“反雅各宾战争”是指1793年起英国联合欧洲君主国反对法国大革命的对法战争。",
+          "suggested_fix": "关于这一时期工资的变化，英国议会发布的两份官方调查报告（因蓝色封面俗称“蓝皮书”）提供了重要材料：一份是1813—1814年会期的《关于谷物法请愿书特别委员会的报告和证词》，另一份是1814—1815年会期的《上议院委员会关于谷物生产、贸易和消费状况及一切有关法律的报告》。这两份材料用确凿文献证明，自1793年英国发动反对法国大革命的“反雅各宾战争”以来，劳动价格一直在下降。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch19-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch19-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.835Z"
+    },
+    {
+      "order": 57,
+      "unit_id": "ch20-s01",
+      "chapter_id": "ch20",
+      "chapter_number": 20,
+      "part_title": "第6篇 工资",
+      "chapter_title": "不同国家的工资差异",
+      "section_title": "不同国家的工资差异",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch20/source/de-1890.txt",
+      "baseline_adopted_version": "ch20-s01-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch20-s01-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch20-p0005",
+          "problem": "ch20-s01-v2（reader-edition-v19 修订稿）试图把“货币的相对价值更小”改写得更直白，却既改偏了价值概念，又留下了普通读者跨不过去的逻辑跳步。在世界市场上，同一单位世界货币（金银）在各国代表相同的国际价值量，并非“每单位货币所代表的价值量更小”；发达国家更小的是“货币的相对价值（Der relative Werth des Geldes）”——因为发达国家同样1小时本国劳动在世界市场上创造更多国际价值、换回更多货币，反过来就意味着同样1单位货币只折合更少的本国劳动时间（相对于本国劳动和国内物价的购买力更低）。同时译文删去了“用货币表示出来的劳动力等价物”这一中间桥梁，仅靠一个“由此”从“产品表现为不同的价格总额”硬跳到“每单位货币所代表的价值量更小，名义工资也会更高”，无经济学背景的读者完全看不出“为什么本国一小时产出卖的钱更多，每单位货币代表的价值反而更小、工资又自动更高”。",
+          "suggested_fix": "因此，同一时间内，各国生产出的同种商品数量不同，这些产量在世界市场上的国际价值不同，换成的货币总额也不同：较发达国家一小时劳动换得的货币更多。反过来说，同样一单位货币在较发达国家折合的本国劳动时间就更少（即货币相对于本国劳动和商品的相对价值更低）。因此，用来支付劳动力等价物的货币数额——也就是名义工资——在较发达国家也会更高。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch20-s01-v3",
+      "notes_path": "reader-edition/version-notes/ch20-s01-v3.json",
+      "updated_at": "2026-12-27T19:32:51.836Z"
+    },
+    {
+      "order": 58,
+      "unit_id": "ch21-s01",
+      "chapter_id": "ch21",
+      "chapter_number": 21,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "简单再生产",
+      "section_title": "简单再生产",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch21/source/de-1890.txt",
+      "baseline_adopted_version": "ch21-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch21-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch21-p0020 (note-015)",
+          "problem": "正文漏标脚注锚点 [^14]，且紧邻句子静默删去马克思的感叹号与戏剧典故。第59行“大部分都可以在十二个月内划算地更新和改进。”后漏掉了 [^14] 引用标记；虽然第73行写有 [^14] 的完整译文（揭露工厂主平时压工资时改口说工人手艺六个月就能学会的两副嘴脸），但因正文无锚点，线上已发布的构建产物（capital-online-preview/public/content/ch21-s01.json）已将整条注14彻底丢弃。同时，紧接下一句又删去了 erlaubt (!) 中揭露资产阶级伪善的“（！）”（标榜自由市场的厂主竟要求政府连“允许”工人移民都不行），并整句漏译了 Dieser Herzensstoß erinnert an Hofmarschall Kalb.（席勒名剧《阴谋与爱情》中宫廷侍卫长卡尔布听说宰相要辞职时惊呼“那我可怎么办”的丑态）。",
+          "suggested_fix": "相比之下，他们操作的其他机器，大部分都可以在十二个月内划算地更新和改进。[^14] 鼓励甚至允许（！）劳动力移居国外，资本家怎么办？〔这声揪心的哀号，真让人想起席勒笔下那位惊呼“那我们靠什么活”的宫廷侍卫长卡尔布。〕"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch21-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch21-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.838Z"
+    },
+    {
+      "order": 59,
+      "unit_id": "ch22-s01",
+      "chapter_id": "ch22",
+      "chapter_number": 22,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "剩余价值转化为资本",
+      "section_title": "扩大规模的资本主义生产。商品生产的所有权规律怎样变成资本主义占有规律",
+      "section_number": 1,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch22s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch22-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch22-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch22s01-p0026",
+          "problem": "将双关警句中的 Erstgeburt（长子继承权 / 占了“头生、头一遭”名分的特权）生硬译作“长子身份”，造成普通读者完全摸不着头脑的阅读障碍，也磨平了反讽锋芒。西斯蒙第说工人年年都要靠新劳动换取新权利，资本家却凭“最初那一次原始劳动（un travail primitif）”一劳永逸取得了永久权利；马克思紧接着讥刺：把“头一遭”捧成世袭永久特权并不是劳动领域的专利——封建贵族的“长子继承权（Erstgeburt）”早就靠“最先出生”创造过这种不劳而获的奇迹了。译成“长子身份能够创造奇迹的领域，并不只有劳动”，普通读者看不出“最初一次劳动”与“长子继承制”之间的类比桥梁，反而困惑“在劳动领域里‘长子身份’怎么会创造奇迹？”。",
+          "suggested_fix": "众所周知，靠“占了头一遭的名分”——就像封建长子继承权那样——就能一劳永逸创造奇迹的领域，可不只有劳动这一处。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch22-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch22-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.839Z"
+    },
+    {
+      "order": 60,
+      "unit_id": "ch22-s02",
+      "chapter_id": "ch22",
+      "chapter_number": 22,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "剩余价值转化为资本",
+      "section_title": "政治经济学对扩大再生产的错误理解",
+      "section_number": 2,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch22s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch22-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch22-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch22-s02-v2",
+      "notes_path": "reader-edition/version-notes/ch22-s02-v2.json",
+      "updated_at": "2026-12-27T19:32:51.840Z"
+    },
+    {
+      "order": 61,
+      "unit_id": "ch22-s03",
+      "chapter_id": "ch22",
+      "chapter_number": 22,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "剩余价值转化为资本",
+      "section_title": "剩余价值分为资本和收入。“节欲论”",
+      "section_number": 3,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch22s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch22-s03-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch22-s03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch22s03-p0009",
+          "problem": "德语语法误读导致反讽对象与动作方向180度译反。西尼尔在法译本中刚用“从事一项产业/勤劳（übt er eine Industrie aus）”描述野蛮人造弓，紧接着宣称“社会越进步，需要的节欲越多”；马克思顺势双关反讽：是啊，“需要那些专门干着‘把别人的勤劳及其产品据为己有（sich [三格反身代词] die fremde Industrie und ihr Produkt anzueignen）’这门‘行当’的人（即资本家）付出更多节欲！”——并由此自然过渡到下一句“从此，劳动过程的一切条件都被改写成资本家的节欲”。译文漏看反身代词 sich 与定语 fremde（他人的），把主语从资本家错当成工人（“从事生产的人”），把“把他人劳动据为己有”臆译成“要克制自己，好让别人占有他们的生产活动和产品”，既颠倒了语法语义，也切断了与下一句的逻辑衔接。",
+          "suggested_fix": "“社会越进步，需要的节欲越多。”[^42] 是啊，尤其需要那些专门以“占有他人的辛勤劳动及其产品”为业的人多多“节欲”！从此，劳动过程的一切条件都被改写成资本家的节欲。"
+        },
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch22s03-p0003",
+          "problem": "静默删去利希诺夫斯基典故，并将 keinen Datum nicht hat（“没有日期”，指超越时间限制、永不过期）误译成不知所云的“没有明确起始日期的历史存在权”，破坏了与下句“暂时必要性”的反讽对比。1848年法兰克福国民议会辩论废除贵族特权时，普鲁士贵族利希诺夫斯基亲王用粗鄙的双重否定病句宣称“历史权利是没有日期的”（意指特权永恒有效、没有到期日）；马克思借这句笑柄反讽资本家的“历史存在权”，紧接着在下一句反转点破：资本家个人的暂时必要性，仅仅系于资本主义生产方式本身的暂时必要性（即恰恰是有历史期限、终将过期的）。译成“没有明确起始日期的历史存在权”既偏离德文原意，又让普通读者完全读不懂“没有明确起始日期”为何是一种权利、又为何与下句“暂时必要性”构成呼应。",
+          "suggested_fix": "资本家只有作为资本的人格化身，才具有历史价值，才享有那种——借用“才子”利希诺夫斯基那句病句来说——“不带日期的”历史存在权。也只有在这个限度内，他个人的暂时历史必要性，才包含在资本主义生产方式本身的暂时历史必要性之中。"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch22s03-p0004 (note-002)",
+          "problem": "脚注 [^34] 对马丁·路德痛斥高利贷者的著名引文进行了大幅静默删节（字数压缩比低至 0.204，多处整段删去且未加省略号），并让神话人物“卡库斯”裸奔。具体漏译包括：（1）删去“只怕他身上没那么多肉够这么多乌鸦分食”的黑色幽默，且把“与此同时却把小偷吊死（hanget）”弱化为“关押小偷”；（2）未加任何省略号，静默删去将高利贷者与“土耳其人、武士、暴君”对比的整段话（暴君尚且得让人活命并公开承认自己凶恶，高利贷者却巴不得世人饿死以独占一切）；（3）删去高利贷者“穿长袍、戴金链戒指、把嘴一抹装成虔诚善人”的伪善画像；（4）删去赫拉克勒斯听见牛群和囚徒哀号、在悬崖峭壁间搜出恶棍卡库斯夺回牛群的四句完整寓言，仅留“像卡库斯把牛倒着拖进洞穴”，而普通读者根本不知道“卡库斯”是古罗马神话里偷牛的巨怪。",
+          "suggested_fix": "补回被静默删节的路德关键对比句与赫拉克勒斯解救牛群句（若确有原书省略处严格以省略号标示），并在首次出现“卡库斯”时随文轻点身份（如“罗马神话里盗牛的恶怪卡库斯”），将“关押小偷”按原文 hanget 还原为“把小偷吊死”。"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch22s03-p0006",
+          "problem": "删去了马克思极具理论诊断力度的著名意象“浮士德式的冲突（ein faustischer Konflikt）”及同节一连串宗教反讽修辞。第15行刚引用歌德《浮士德》名句“唉，两颗灵魂住在他的胸中，彼此都想同对方分开！”（未点明出自《浮士德》），第21行原文特意用“在资本家高耸的胸膛里同时上演一场积累冲动与享乐冲动之间浮士德式的冲突”收束点题，译文却磨平为平淡的“积累欲和享受欲的冲突，也会同时出现在资本家心中”，既让普通读者看不出前文诗句的出处与呼应，也削平了核心讽刺意象；同段还漏译了“这位‘苦命的’资本家（des ‚unglücklichen‘ Kapitalisten）”，将“潜伏着最肮脏的吝啬和最战战兢兢的算计”洗淡为“总藏着吝啬和精打细算”（同节第27行还将“这就是摩西和众先知！”削平为“这就是一切法则和教诲！”，第37行删去“毗湿奴的现代苦行者”并将“从黑人奴隶身上用鞭子抽打出来的剩余产品”淡化为“从奴隶身上榨出的全部剩余产品”）。",
+          "suggested_fix": "所以，资本家的挥霍从来没有豪爽封建领主那种真心实意的挥霍气派，背后总潜伏着最肮脏的吝啬和最战战兢兢的算计。不过，他的挥霍仍会随着积累一起增长，两者不必互相妨碍。这样一来，在这位资本家高耸的胸膛里，积累欲和享受欲之间便同时上演起一场《浮士德》式的内心冲突。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch22-s03-v3",
+      "notes_path": "reader-edition/version-notes/ch22-s03-v3.json",
+      "updated_at": "2026-12-27T19:32:51.841Z"
+    },
+    {
+      "order": 62,
+      "unit_id": "ch22-s04",
+      "chapter_id": "ch22",
+      "chapter_number": 22,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "剩余价值转化为资本",
+      "section_title": "决定积累规模的其他因素",
+      "section_number": 4,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch22s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch22-s04-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch22-s04-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch22s04-p0004",
+          "problem": "跨章回指错误，把讨论“现代家庭劳动”的第十三章误指为毫不相干的“第十五章”。德文1890年版中的 (S. Kap. XV, 8, c.) 是学术界公认的沿袭法文版章次留下的未改排印疏漏（法文版将第四章拆为三章，故《机器和大工业》排为第十五章；而在德文版及本中译本中，《机器和大工业》是第十三章，其第八节 ch13-s08 第c小节正是专论“现代家庭劳动”；本分片的第十五章《劳动力价格和剩余价值怎样变化》只有四节，全文只字未提家庭劳动）。译者显然发现第十五章根本没有“第八节c”，却未核查出应为第十三章第八节，而是静默删去“8, c.”径直写成“第十五章谈家庭劳动时已经举例说明”，把读者引向完全错误的章节。",
+          "suggested_fix": "第十三章第八节谈所谓“现代家庭劳动”时已经举例说明，今天直接夺走工人必要消费基金的做法，在形成剩余价值和资本积累基金时仍有多大作用。"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch22s04-p0002 (note-001)",
+          "problem": "脚注过度删节造成上下文推理断裂、后文“前引书”悬空，且同节出现同一人物译名分裂。注 [^48]（第23行，压缩比仅 0.173）把开头李嘉图的两句原话——包括马克思插入的辛辣按语“雇佣劳动〔实即剥削劳动〕的手段”以及关键前提“一般说来，凡是肥沃土地充裕的地方，劳动生产力就最高”——整段删去，末尾却保留反驳句“但土地最肥沃的地方通常并非如此”，导致普通读者根本看不懂“怎么突然冒出土地最肥沃的地方、‘并非如此’又在反驳什么”。此外，同节注 [^54]（第35行）静默删去了帕里医生《现行谷物法必要性问题考察》（1816年）和伊登《贫民状况》的书名出处，直接导致第43行注 [^58] 写“帕里，前引书，第77、69页”时全章根本不存在任何“前引书”；第79行注 [^60] 更在同一段里前一句写“李嘉图”，下一句引萨伊法文时把 Mr. Ricardo 音译成“里嘉多先生”，令普通读者误以为是两个人（同理，John Stuart Mill 在第14章译“密尔”，第22章各节改译“穆勒”）。",
+          "suggested_fix": "注 [^48] 补齐李嘉图引文前提：“一位作者评论李嘉图说：‘李嘉图写道：“在社会的不同阶段，资本——即雇佣劳动〔实为剥削劳动〕的手段——的积累有快有慢，在任何情况下都取决于劳动生产力；一般说来，肥沃土地充裕的地方，劳动生产力最高。”如果这句话里的“劳动生产力”是指产品中分给体力劳动者的份额极小，那这句话只是同义反复，因为剩下的部分自然可以随所有者高兴拿去积累。但在土地最肥沃的地方，情况通常并非如此。’（《关于若干用语争论的考察》，第74页。）”同时在注 [^54] 补回帕里与伊登书名，将注 [^60] 的“里嘉多先生”统一为“李嘉图先生”。"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch22s04-p0016",
+          "problem": "抹平了马克思的核心物化/拜物教诊断范畴“对抗性的社会角色面具（antagonistische gesellschaftliche Charaktermaske）”、会计借贷反讽隐喻（Passivum / Aktivum）及批判锋芒（ideologische Zungendrescher）。原文指出：工人A、B、C付出劳动的“亏欠/负债项（Passivum）”总被伪装成不劳动者X名下的“资产项（Aktivum）”，而资本主义实际经营者及其“摇唇鼓舌的意识形态吹鼓手（Zungendrescher）”无法把生产资料本身同“眼下黏附在它身上的那副对抗性社会角色面具”分开来想，就像奴隶主无法把劳动者本人同奴隶身份分开一样。译文洗白为“成了不劳动的X手中的财产……替它辩护的人，无法把生产资料同它今天带有的阶级对立性质分开来理解”，把“特定历史关系像面具一样黏在机器原料等物上”的精妙拜物教诊断削成了抽象套话（第21章第7行 ökonomische Charaktermaske 也同样被淡化为“经济身份”）。",
+          "suggested_fix": "过去的劳动总是乔装成资本出现：工人A、B、C等人付出劳动的“负债项”，摇身变成了不劳动者X账上的“资产项”……资本主义生产的实际经营者和替它摇唇鼓舌的意识形态吹鼓手，根本无法把生产资料本身同眼下黏附在它身上的那副对抗性社会角色面具（即“资本”面具）分开来理解，正像奴隶主无法把劳动者本人同奴隶身份分开来理解一样。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch22-s04-v2",
+      "notes_path": "reader-edition/version-notes/ch22-s04-v2.json",
+      "updated_at": "2026-12-27T19:32:51.841Z"
+    },
+    {
+      "order": 63,
+      "unit_id": "ch22-s05",
+      "chapter_id": "ch22",
+      "chapter_number": 22,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "剩余价值转化为资本",
+      "section_title": "所谓劳动基金",
+      "section_number": 5,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch22s05/source/de-1890.txt",
+      "baseline_adopted_version": "ch22-s05-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch22-s05-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [],
+      "status": "adopted",
+      "retranslated_version_id": "ch22-s05-v3",
+      "notes_path": "reader-edition/version-notes/ch22-s05-v3.json",
+      "updated_at": "2026-12-27T19:32:51.842Z"
+    },
+    {
+      "order": 64,
+      "unit_id": "ch23-s01",
+      "chapter_id": "ch23",
+      "chapter_number": 23,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "资本主义积累的一般规律",
+      "section_title": "资本构成不变时，积累怎样增加对劳动力的需求",
+      "section_number": 1,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch23s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch23-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch23-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch23s01-p0007",
+          "problem": "把马克思所说的客观经济表现形态矮化为主观“错觉”，且专业学派名称裸奔：\n1. 原文 `So drückt sich ... aus` 说的是客观经济关系的实际表现：在危机阶段，商品价格普遍下跌，客观上确实表现为货币相对价值上升（因为同样多的货币现在能买到更多商品）；真正荒谬的不是这一客观表现，而是通货学派 `schließt daraus`（由此倒果为因地推论）说物价跌是因为流通中货币太少。译文凭空插入原书没有的一句“工业周期的危机阶段也有类似的错觉”，把“商品价格普遍下降表现为货币相对升值”本身定性为“错觉”，混淆了客观经济表象与资产阶级学派的因果倒置。\n2. “所谓通货学派”（19世纪英国把物价波动简单归结为货币发行量增减的银行货币学派）无任何落地说明，无经济学背景读者不知所指。",
+          "suggested_fix": "删去凭空添加的“错觉”定性，准确区分“客观表现”与“倒果为因的推论”，并随文点明“通货学派”：\n“这就好比在工业周期的危机阶段，商品价格普遍下跌，客观上会表现为货币相对升值；在繁荣阶段，商品价格普遍上涨，则会表现为货币相对贬值。英国所谓‘通货学派’（把物价涨跌一概归结为钞票发行多少的经济学家）竟由此倒果为因地断定：物价高是因为流通中的货币太多，物价低是因为流通中的货币太少。”"
+        },
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch23s01-p0006",
+          "problem": "关键限定词漏译造成资本主义特殊范畴退化为一般劳动常识：原文三个并列条件中，第二项是 `ihren eignen Werth als Kapital reproducirt`（把自身的价值**作为资本**重新生产出来），译文漏掉了 `als Kapital`（作为资本），只译成“能够把自身的价值重新生产出来”。即便独立小农或手工业者也会把维持自身生活的价值重新生产出来；资本主义雇佣劳动的要害恰恰在于，工人再生产出来的自身劳动力价值并不归自己，而是**作为可变资本**重新回到资本家手中、继续同工人相对立，所以下一句才能直接推出“他们都必须不断重新出卖劳动力，而财富也会作为资本不断扩大再生产”。",
+          "suggested_fix": "补回“作为资本”这一核心关系规定：“劳动力只有在以下条件下才卖得出去：它能够使生产资料继续作为资本存在，能够把自身的价值作为资本重新生产出来，还能用无偿劳动为追加资本提供源泉。[^76]”"
+        },
+        {
+          "severity": "low",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch23s01-p0004 (note-001 即注70)",
+          "problem": "第一节注70存在三处细节失真与理解障碍：\n1. 漏译开头的自引文献 `Karl Marx l. c.`（马克思《雇佣劳动与资本》，前文第二十二章已引），导致正文名言“资本积累也就是无产阶级的增加”看起来像出自后面引用的科林斯。\n2. 将 `der „Kapital“ producirt und verwerthet`（他生产“资本”本身并使之增殖——马克思特意给“资本”加引号，强调工人亲手生产出统治自己的资本关系）平淡化为“他为资本生产价值、使资本增殖”，并漏译了 `wie Pecqueur diese Person nennt`（正如佩克尔称呼这位人物那样，指“资本先生”）。\n3. 末句 `die stammverwandte Lüneburger Haide` 直译为“与他血缘相近的吕讷堡荒原”，现代普通读者无法理解一片“荒原”怎么会和一个人“血缘相近”。此处马克思一语双关：罗雪尔出生在汉诺威（毗邻荒凉贫瘠的吕讷堡荒原，即他的老家），马克思既点其籍贯，又讽刺罗雪尔贫瘠干瘪的头脑与这片荒原“同宗同源”，居然把自家门口的荒原想象成热带“原始森林”。",
+          "suggested_fix": "补回自引与佩克尔出处，恢复带引号的生产“资本”，并点透双关讽刺：\n“[^70]: 参见马克思《雇佣劳动与资本》，同前。——‘在群众受压迫程度相同的情况下……’（科林斯……）从经济学上说，‘无产者’只指雇佣工人：他生产出‘资本’并使资本增殖，而一旦对‘资本先生’（佩克尔对这位人物的称呼）的增殖需要来说变得多余，就会被抛到街头。……至于威廉·罗雪尔先生所谓的‘原始森林’，大概是指他汉诺威老家那片同他的头脑一样贫瘠的吕讷堡荒原。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch23-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch23-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.843Z"
+    },
+    {
+      "order": 65,
+      "unit_id": "ch23-s02",
+      "chapter_id": "ch23",
+      "chapter_number": 23,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "资本主义积累的一般规律",
+      "section_title": "积累怎样使可变资本所占比例下降",
+      "section_number": 2,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch23s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch23-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch23-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch23s02-p0013 (及本节标题)",
+          "problem": "ch23-s02 是全分片压缩最狠的单元（字数比仅0.223，其中本段仅0.181），过度压缩引发三处结构与概念损伤：\n1. 节标题第3行删去了 `und der sie begleitenden Koncentration`（以及伴随积累的资本积聚/集中），而本节后半部分（p0008–p0016，占全节篇幅一半以上）恰恰都在讲资本积聚与集中，删去后读者抓不住全节结构主线。\n2. 第29行将定语从句 `die Umwälzungen in der technischen Zusammensetzung des Kapitals, die dessen konstanten Theil vermehren auf Kosten seines variablen Theils`（资本技术构成上的变革——这种变革使资本的不变部分以牺牲可变部分为代价而增加）压成了冒号解释句“资本技术构成的变化：不变资本增加，可变资本相对减少”，直接把**价值构成**（不变资本与可变资本之比）等同于**技术构成**（生产资料量与活劳动量之比），与第一节刚建立的定义自相矛盾；且 `Umwälzungen`（变革/剧变）被弱化为平淡的“变化”。\n3. 同段首句删掉了马克思呼应简单再生产（圆周）与扩大再生产（螺旋）的著名几何诊断意象 `durch die aus der Kreisform in die Spirale übergehende Reproduktion`（通过由圆周运动转为螺旋式上升的再生产），削平为套话“通过不断扩大再生产”。",
+          "suggested_fix": "1. 第3行节标题补全为：`## 二、在积累及伴随积累的资本积聚进程中，可变资本所占比例怎样相对下降`（同时同步至第1行或目录）。\n2. 第29行改为：“积累靠再生产由圆周循环转为螺旋式上升，使资本一点点渐进增加，同资本集中相比实在慢得多；后者只需改变社会总资本各个组成部分的数量组合。如果必须等到积累使某些个别资本慢慢长大到足以修建铁路，世界上恐怕至今还没有铁路；资本集中却通过股份公司，转眼之间就办成了。资本集中在加强并加快积累作用的同时，也扩大并加快了资本技术构成的剧烈变革——正是这种变革使不变资本不断挤占可变资本的比重，从而压低对劳动的相对需求。”"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch23s02-p0015",
+          "problem": "漏译指代范围导致前后逻辑冲突，并削平关键生物蜕变意象：\n原文 `Die hieraus nothwendig folgende absolute Abnahme der Nachfrage nach Arbeit` 中的 `hieraus`（由此）严格限定于“原有旧资本在更新换代时（按同一资本规模改用更少人力推动更多机器原料）”所必然引起的**这部分旧资本对劳动绝对需求的下降**（即解雇原有在职工人，与下一段“追加资本少招新人、旧资本排斥老工人”一一对应）。译文简化为无主语的全称判断“这样一来，对劳动的绝对需求必然下降”，普通读者刚在第15行（p0006）读过“完全不排除可变资本的绝对数量增加（如从3000英镑增至3600英镑）”，读到此处会立刻卡住，误以为全社会对劳动的绝对需求必然下降，产生明显的逻辑打架。此外，`an Haupt und Gliedern, wo es sich häutet und ebenfalls wiedergeboren wird`（从头到脚彻头彻尾更新——蜕去旧皮，以改进后的技术形态重获新生）的生动蜕皮重生比喻也被磨平。",
+          "suggested_fix": "明确限定“这部分更新中的旧资本”，消除与前文社会总资本绝对需求可增可减的矛盾，并保留蜕皮重生的形象表达：\n“旧资本经过一段时间，也会迎来从头到脚全面更新的时刻：它蜕去旧皮，同样以改进后的技术形态重获新生，从此只需更少的劳动就能推动更多的机器和原料。这种旧资本更新必然导致它对劳动的绝对需求下降；而且经过资本集中以后，参与这种更新的资本规模越庞大，被它裁减下来的劳动需求自然也就越多。”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch23-s02-v2",
+      "notes_path": "reader-edition/version-notes/ch23-s02-v2.json",
+      "updated_at": "2026-12-27T19:32:51.844Z"
+    },
+    {
+      "order": 66,
+      "unit_id": "ch23-s03",
+      "chapter_id": "ch23",
+      "chapter_number": 23,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "资本主义积累的一般规律",
+      "section_title": "相对过剩人口或产业后备军怎样产生",
+      "section_number": 3,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch23s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch23-s03-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch23-s03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch23s03-p0006",
+          "problem": "同一句内发生一处明显误译与一处关键反讽漏译：\n1. `und zwar adäquat in der Figur einer alten Jungfer` 并非比喻“政治经济学像一个老处女”，而是指政治经济学“十分贴切地借一位老处女之口/化身于一位终身未婚的老小姐形象”——即直接指注82所引《曼彻斯特罢工》的作者哈丽雅特·马蒂诺（英国著名的终身未婚女经济学科普作家，专门写小说劝工人节制婚育）。译成“它又像一个老处女”既译错了 `in der Figur` 的语法含义，又让普通读者莫名其妙（完全看不出与注82作者马蒂诺的对应关系）。\n2. 原文 `an die durch ihre eigne Schöpfung von Zusatzkapital aufs Pflaster geworfnen „Ueberzähligen“` 指“那些因**他们自己创造出追加资本**反而被抛到街头的‘多余者’”。译文漏掉了 `durch ihre eigne Schöpfung von`（他们自己创造出来的），只译作“被追加资本抛到街头的‘多余者’”，直接抽掉了最尖锐的讽刺核心：把工人赶上街头的追加资本明明是工人自己亲手创造的，资本家却居高临下对他们宣称“我们增加资本养活你们，已经仁至义尽”！",
+          "suggested_fix": "修正 `in der Figur` 的指代并补回“他们自己创造出来的追加资本”：\n“政治经济学就这样先宣布，资本积累必须不断制造相对过剩的工人；紧接着，它又十分应景地借一位终身未婚的老小姐（即注82中的马尔萨斯派女作家马蒂诺）之笔，把下面这番话塞进它心目中模范资本家的嘴里，对那些正是因为亲手创造出追加资本才被抛到街头的‘多余者’说：……”"
+        },
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch23s03-p0016 (并见 p0012)",
+          "problem": "专业论战概念与讽刺典故未落地，且出现因果连接词失真与褒贬误译，普通读者盲读极易误解：\n1. 在第51行批判机器“补偿论”时，原文 `welche Kapital „bindet“ und eben dadurch Arbeiter „freisetzt“` 带引号的 `„bindet“` 是指原本用于发工资的可变资本被“锁定/占用”在机器等不变资本形态上，**正因如此（`und eben dadurch`）**才把工人“释放”（排挤失业）出来。译文去掉了 `„bindet“` 的引号，译成“这个过程束缚了资本，也‘释放’了工人”——在现代中文里，“束缚了资本”会被普通读者理解为“限制/阻碍了资本的发展”，意思完全走偏；同时把强因果关系 `und eben dadurch`（正因如此才）弱化成并列的“也”，使读者看不懂为何“资本被锁定”同资产阶级辩护士所谓“为工人释放了可用于再雇佣的资金”构成颠倒关系。\n2. 同段末尾 `sammt seinem gemeinplätzlichen Sancho Pansa` 中，`gemeinplätzlich` 是贬义的“满嘴陈词滥调的/老生常谈的”（来自 `Gemeinplatz` 陈词滥调），译文误译为正面色彩的“只会复述常识的”；且“桑丘·潘沙”（堂吉诃德的侍从跟班，此处讽刺政治经济学家）未点明其指代“跟班经济学家”。\n3. 此外同节第39行（p0012）末句“现在被称为‘非生产’的绝大多数工人，都必须转为‘生产’工人”未解释18—19世纪经济学中“非生产工人”（当时主要指庞大的家仆、侍从等不直接从事物质生产或资本增殖的受雇人员），普通读者极易误以为指“失业者”，从而觉得与前一句“现有工人人口根本不足”自相矛盾。",
+          "suggested_fix": "1. 第51行“补偿论”句改为：“前面（第十三章）说过，采用新机器或扩大机器使用时，原本用来发工资的一部分可变资本会变成购买机器的不变资本。这一过程把那笔资本‘锁定’在机器上，正因如此才把工人从岗位上‘释放’（赶）了出去；经济学辩护士却把事情倒过来，硬说机器为继续雇用工人‘释放’出了资本。”\n2. 第51行末句改为：“……资本连同它那满嘴陈词滥调的跟班桑丘·潘沙（政治经济学家），又会反过来造‘神圣’供求规律的反，设法动用强制手段帮它发挥作用。”\n3. 第39行末句顺手点明：“现在被称为‘非生产劳动者’的绝大多数受雇人员（如富人蓄养的大批家仆、侍从等），都必须转为直接从事生产的工人。”"
+        },
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch23s03-p0005 (并见 p0013)",
+          "problem": "擅自缩小批判对象范围，并在周期推导中压掉关键前提链与市场表象子句：\n1. 原文明确批判的是整个资产阶级 `politische Oekonomie`（政治经济学，包括古典及主流货币信用周期论者，两句后紧接着呼应 `selbst die politische Oekonomie`“就连政治经济学也不得不承认”）。译文擅自加上“庸俗”二字，改写成“庸俗政治经济学的肤浅”，替古典与主流政治经济学开脱了把信用涨落当周期原因的理论肤浅性，也切断了与两句后“就连政治经济学”的呼应。\n2. 同段前文 `Die plötzliche und ruckweise Expansion ... ist die Voraussetzung ihrer plötzlichen Kontraktion` 明确指出“生产规模突然、跳跃式的扩张，是它随后突然收缩的**前提**；后者又反过来引起前者，但前者没有随时可用的人力就根本不可能发生”——正因为突然收缩以突然扩张为前提，而突然扩张又离不开后备军，所以**整个**扩张—收缩周期都建立在后备军之上。译文压平为“会突然、跳跃式地扩大，也会突然收缩，而且二者会互相引发”，丢掉了“突然扩张是突然收缩的前提”这一环。\n3. 同节第41行（p0013）还整句漏译了说明资本涨缩如何制造市场供求假象的关键分句：`so daß der Arbeitsmarkt bald relativ untervoll erscheint, weil das Kapital sich expandirt, bald wieder übervoll, weil es sich kontrahirt`（以致劳动市场时而因资本扩张而显得供不应求，时而又因资本收缩而显得供过于求）。",
+          "suggested_fix": "1. 第13行删去擅自添加的“庸俗”，并恢复“前提”逻辑链：“现代生产的突然收缩，以生产规模突然、跳跃式的扩张为前提；收缩固然又会反过来引发新的扩张，但没有随时可用的人力、不能摆脱人口自然增长速度的限制而随时增加工人，突然扩张就根本不可能实现。……政治经济学的肤浅也表现在这里：它把信用的扩张和收缩——这不过是工业周期各阶段交替的症状——倒过来当成了周期交替的原因。”\n2. 第41行补回漏译表象分句：“……劳动供求不由资本的扩张和收缩、也就是资本当时的增殖需要来调节（以致劳动市场时而因资本扩张而显得相对缺人，时而又因资本收缩而显得人满为患），反而让资本运动去取决于人口绝对数量的变化……”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch23-s03-v2",
+      "notes_path": "reader-edition/version-notes/ch23-s03-v2.json",
+      "updated_at": "2026-12-27T19:32:51.845Z"
+    },
+    {
+      "order": 67,
+      "unit_id": "ch23-s04",
+      "chapter_id": "ch23",
+      "chapter_number": 23,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "资本主义积累的一般规律",
+      "section_title": "相对过剩人口的不同形式。资本主义积累的一般规律",
+      "section_number": 4,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch23s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch23-s04-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch23-s04-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch23s04-p0007",
+          "problem": "这是全章核心命题“资本主义积累的绝对而普遍的规律”所在段落，现行采用稿 v2 存在两处严重失真：\n1. 擅自改写核心概念 `Arbeitsqual`（劳动折磨/劳役之苦）：v2 将 `deren Elend im umgekehrten Verhältniß zu ihrer Arbeitsqual steht` 改写为“他们实际得到的劳动越少，生活就越贫困”，把“劳动折磨”偷换成“得到的就业机会”，不仅歪曲词义（同节第31行译者自己就将 `Arbeitsqual` 译为“劳动折磨”），而且与两段前（p0005）对停滞的固定过剩人口“劳动时间最长，工资最低”的界定及马克思1875年法文版亲自修订稿（`dont la misère est en raison directe du labeur imposé`，其贫困与被迫承受的繁重劳役成正比）直接冲突。\n2. 紧接下一句抹掉了马克思著名的圣经诊断意象 `die Lazarusschichte der Arbeiterklasse`（工人阶级中的“拉撒路阶层”——典出《路加福音》富人门前浑身生疮的乞丐拉撒路，精准刻画与巨额财富并存的赤贫底层），被削平为教科书套话“最贫困、最无助的阶层”。",
+          "suggested_fix": "兼顾德文第四版字面忠实、1875年法文版作者自订本意及普通读者零障碍理解，建议正文与简注配合处理，并恢复“拉撒路阶层”意象：\n“后备军相对于现役劳动军的规模越大，常年固定下来的过剩人口就越庞大；按德文原版的反讽表述，他们的贫困同他们所受的劳动折磨成反比（马克思在亲自校订的法文版中将其明确改写为：他们被迫承受的劳役越折磨人，生活反而越贫困）。最后，工人阶级中像乞丐拉撒路那样赤贫无助的底层（拉撒路阶层）越庞大，产业后备军越庞大，官方统计在册的赤贫救济人口也就越多。”"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch23s04-p0012 (及 note-007 即注90)",
+          "problem": "多处引文处理失当，静默抹除马克思在引文内用方括号插入的意识形态揭露，甚至篡改被引用者的原话，并错置反讽插话：\n1. 西斯蒙第引文（第35行）：西斯蒙第原话写的是 `die Menschen`（“人们/人类”），马克思专门用方括号插入 `❲d. h. die Nichtarbeiter❳`（［即不劳动者］），一针见血地揭露资产阶级学者如何把“不劳动者”直接冒充为“人类”。译文竟删掉“人们”和方括号，直接塞进引号内改成“如果不劳动的人也必须像工人那样持续劳动……”，仿佛西斯蒙第本人就这么写，彻底抹掉了马克思的揭露动作；且引文中 `Vervollkommnungen der Künste`（法文 *perfectionnements des arts*，19世纪指生产技艺、工艺技术的进步，与工业并列）被误译为现代狭义的“艺术进步”。\n2. 注90（第41行）存在同样硬伤：马克思在詹姆斯·斯图亚特引文中插入的三处方括号揭露 `❲für die Nichtarbeiter❳`、`❲d. h. zur Gratisarbeit für Andere❳`、`❲d. h. zur Gratisarbeit für Nichtarbeiter❳`，被译文全部去掉括号直接混入斯图亚特的引号内，变成伪造古人引文；同时整词删去了马克思讽刺汤森牧师的 `Dieser „delikate“ Pfaffe`（这位“娇贵的”牧师——反刺汤森正文中自封的“比较娇贵的人”）和 `der fette Pfründner`（那个脑满肠肥的教会领俸者）。\n3. 斯托尔希引文（第35行）：马克思的法语反讽插话 `(c’est bon!)` 紧贴在 `konventionelle`（世俗体面的/场面上的）一词之后，嘲讽上流社会所谓“品格尊严”不过是虚有其表的场面体面；译文既将 `konventionelle` 美化为“符合社会礼仪的”，又把“——说得真妙！”挪到整段引文引号之外，导致讽刺靶点完全失焦。",
+          "suggested_fix": "严格区分原作者引文与马克思的插话批注，恢复讽刺锋芒：\n1. 第35行斯托尔希句：“……从而让其他阶级获得闲暇、愉快的心情，以及场面上的（这个词用得真妙！）品格尊严。”\n2. 第35行西斯蒙第句：“按照他的说法，‘如果人们［即不劳动者］也必须像工人那样持续苦干，才能换来生产技艺的一切进步和工业为我们提供的一切享受，他们大概宁可放弃这一切……’”\n3. 第41行注90：“……这位‘娇贵的’牧师还写过一本西班牙游记……例如，斯图亚特说：‘在奴隶制下，曾有一种强迫人类［为不劳动者］辛勤劳作的暴力方法……那时，人们被迫劳动［即无偿为别人劳动］，是因为他们是别人的奴隶；如今，人们被迫劳动［即无偿为不劳动者劳动］，是因为他们是自身需要的奴隶。’但斯图亚特并没有像汤森这个脑满肠肥的教会领俸者那样得出结论，说工资工人应当永远挨饿……”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch23-s04-v4",
+      "notes_path": "reader-edition/version-notes/ch23-s04-v4.json",
+      "updated_at": "2026-12-27T19:32:51.846Z"
+    },
+    {
+      "order": 68,
+      "unit_id": "ch23-s05",
+      "chapter_id": "ch23",
+      "chapter_number": 23,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "资本主义积累的一般规律",
+      "section_title": "用事实说明资本主义积累的一般规律",
+      "section_number": 5,
+      "section_count": 5,
+      "is_front_matter": false,
+      "source_path": "chapters/ch23s05/source/de-1890.txt",
+      "baseline_adopted_version": "ch23-s05-v2",
+      "baseline_artifact_path": "reader-edition/versions/ch23-s05-v2.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch23s05-p0110 / v1-ch23s05-p0111 (MEGA II/10 p.634 notes 186b, 186c)",
+          "problem": "重大文献与脚注错位硬伤：因底本工作提取稿 de-1890.txt 受 TEI XML 行内 <ref> 标号笔误影响，误将第501页（第十八章）的注64a抓入本节，译者未核对权威 XML 底本及上下文逻辑，直接在爱尔兰一节连续两次插入完全无关的 [^64a]，并在同一 Markdown 文件第666行和第681行重复定义了两次相同的 [^64a]（“我们会在别处考察，生产率方面的哪些条件会使这条规律在个别生产部门中发生变化”），导致马克思原书真正的注186b（1851—1874年爱尔兰移民总数统计）和注186c（墨菲1870年关于爱尔兰100英亩以下与以上租佃地占比的统计）整条漏译，且读者点开注脚完全不知所云。",
+          "suggested_fix": "将第660行末的 [^64a] 改为 [^186b]，第668行“五分之四。”后的 [^64a] 改为 [^186c]，删去第666、681行两条错误的 [^64a] 定义，补回原注：\n[^186b]: 1851年至1874年，爱尔兰移居国外的总人数达2,325,922人。\n[^186c]: 第二版注。根据墨菲《爱尔兰的工业、政治与社会》（1870年）中的一张统计表，100英亩以下的租佃地占94.6%，100英亩以上的占5.4%。（按：原文作“94,6 % des Bodens［土地］”，核对第640页租佃地统计表可知实指租佃地户数占比。）"
+        },
+        {
+          "severity": "high",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch23s05-p0040 (并贯穿 p0043-p0045, p0056, p0069, p0113)",
+          "problem": "全章逾7.8万字完全未说明19世纪英国非十进制币制（1英镑=20先令，1先令=12便士），导致普通读者在第五节多处核心算账推导中根本算不出账：\n1. 在第257行北安普敦郡家庭收支账中，习惯十进制的现代读者看不懂为何“36英镑12先令5便士 - 29英镑18先令 = 6英镑14先令5便士”（需向英镑借1当20先令：12+20-18=14先令），也无法直观核验为何6英镑14先令5便士“不到工资（29英镑18先令）的四分之一”。\n2. 在第333—364行三个村庄工资表中，“扣除房租后周收入6先令 ÷ 4人 = 人均1先令6便士”“11先令6便士 - 10便士 = 10先令8便士”均依赖1先令=12便士。\n3. 在第411行（邓顿“房租一年要4—5英镑，而男子的周工资只有10先令”）和第444行（赫里福德郡“以每年3—4英镑把房子租出去，付给工人的周工资却只有9先令！”）中，读者若不知1英镑=20先令，就算不出4—5英镑等于80—100先令——即一间破屋的年房租竟吞掉了工人整整8到10周的全部工资！马克思原句感叹号背后的剥削力度完全落空。",
+          "suggested_fix": "在第五节首次出现跨单位货币核算处（或第115行、第257行）随文或加简注交代“当时英国币制为1英镑=20先令，1先令=12便士”，并在关键跨单位对比处顺手点明折算关系，例如第257行：“……总支出为36英镑12先令5便士（按当时1英镑=20先令、1先令=12便士计算，约合36.62英镑），总收入为29英镑18先令（29.9英镑），教区补足缺口6英镑14先令5便士（约6.72英镑）……”；第411行：“……房租很高，一年要4—5英镑（合80—100先令，相当于男工8—10周的全部工资），而男子的周工资只有10先令。”"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch23s05-p0125 (并关联 p0015, p0021, p0027, p0088)",
+          "problem": "将马克思充满辛辣反讽的控诉散文改写为干瘪表格，彻底切断跨章核心讽刺母题 `„Entsagung“`（“节欲”）：\n1. 在紧邻的上一章（第二十二章第三节《剩余价值分为资本和收入。“节欲论”》）中，本读者版刚将西尼尔把资本利润辩护为资本家痛苦克制享受的学说统一译为**“节欲”**。本章第五节中，马克思先后四次用带引号的 `„Entsagung“` 辛辣回扣西尼尔“节欲论”，揭露资本家的“节欲”在现实中究竟是什么：第92行（p0015）不肯付给工人活命口粮的“节欲”、第146行（p0021）房产主被征地索要高额利润补偿的“节欲”、第215行（p0027）矿主盖矿工破屋省掉一切现金支出的“节欲”，直至第721行（p0125）将爱尔兰独吞27万多英镑的三巨头讽刺为 `dieselben 3 Virtuosen der „Entsagung“`（“这三位‘节欲’大师”），并连用7次 `Plusmacher`（榨取剩余价值的老手/赚钱狂）与 `einsteckten`（塞进腰包）。\n2. 现行译文在前三处把 `„Entsagung“` 拆散译成三个普通词（“节制”“牺牲”“节省”），使读者完全看不出是在嘲讽上一章西尼尔的“节欲论”；更严重的是在第721—732行擅自把马克思的正文句子改画成一张统计表，把“这三位‘节欲’大师”和7次“榨取剩余价值的老手”、反讽副词 `nur`（“仅仅”塞进腰包262,819英镑）全部删光，改成了毫无立场的“获利者人数：3人 / 同3人 / 26人……这部分人所得利润”。（同理，第490行 p0088 讽刺路易·波拿巴式平民专制的政治隐喻 `ein demokratischer Kaiser`［“民主皇帝”］也被洗白成“一位由部下拥戴的皇帝”。）",
+          "suggested_fix": "1. 将第92、146、215行带引号的“节制”“牺牲”“节省”统一改回带引号的**“节欲”**，与第二十二章第三节“节欲论”形成一眼可见的呼应（第92行如：“所谓资本家的‘节欲’，原来就是这样：‘节制’着连维持手下工人活命所必需的食物也不肯付钱！”）。\n2. 第721—732行恢复马克思原本极具冲击力的散文排比（无需重画与表E重复的表格）：“从表E已经看到：1864年，在4,368,610英镑总利润中，3位榨取剩余价值的老手‘只’把262,819英镑塞进腰包；到了1865年，总利润为4,669,979英镑，还是这3位‘节欲’大师，塞进腰包的数额就涨到了274,528英镑。再往下看：1864年26位赚钱老手拿走646,377英镑，1865年28人拿走736,448英镑；1864年121人拿走1,076,912英镑，1865年150人拿走1,320,906英镑；1864年1,131人拿走2,150,818英镑，接近全年总利润的一半；1865年1,194人拿走2,418,833英镑，已经超过全年总利润的一半。”"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch23s05-p0005 至 p0008 及 note-007 (注100)、p0046",
+          "problem": "第五节实证部分存在三处事实性/口径性误译与漏译：\n1. 注100（第70行）作者署名张冠李戴：原文前两句（“写作此处的1867年3月……普雷斯顿两万名工人罢工。”）是马克思1867年第一版正文原注，**只有**方括号内最后一句 `❲Es war dieß das Vorspiel der Krise, die gleich darauf hereinbrach. ‒ D. H.❳` 才是恩格斯第四版补注。译文删去方括号而把“——恩格斯”放在整条注释末尾，造成“写作此处的1867年3月”整段话变成恩格斯所写。\n2. 统计口径混同（第19、35、37、47行）：马克思专门在注107（第94行）区分了三个不同统计口径——“英格兰”（含威尔士）、“大不列颠”（英格兰+威尔士+苏格兰，不含爱尔兰）、“联合王国”（大不列颠+爱尔兰）。但译文在第19行把 `Großbritannien`（大不列颠，不含爱尔兰；后文5f第626行正是用“大不列颠的增幅却是4.58%”与之对比）、第35与47行的 `des Vereinigten Königreichs`（联合王国，含爱尔兰）、第37行的 `für England (wohl aber für Irland)`（英格兰没有官方农业统计，爱尔兰却有）统统译成“英国”，不仅使第37行出现“英国没有……爱尔兰却有”的辖区矛盾，也使注107失去着落、统计分母失真。\n3. 第310行（p0046）漏译马克思特意加括号标明的 `(relativen)`（相对经营成本），译成“采用新机器后，经营成本几乎减少一半”，导致与两句后“新方法的基本条件，是每英亩投入更多资本”正面冲突（每英亩绝对投入增加了，下降一半的是相对于产出的单位/相对成本）。",
+          "suggested_fix": "1. 第70行注100用括号或破折号明确切分恩格斯补注：“……1867年，同类经营又导致普雷斯顿两万名工人罢工。（第四版补注：这是紧接着爆发的危机的前奏。——恩格斯）”\n2. 第19行“英国应税利润”改为“大不列颠应税利润”；第35、47行“英国”改为“联合王国”；第37行“英国当时没有官方农业统计”改为“英格兰当时没有官方农业统计”。\n3. 第310行补回“相对”：“皇家农业学会主席普西先生声称，采用新机器后，单位产出的相对经营成本几乎减少了一半。”"
+        },
+        {
+          "severity": "low",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch23s05-p0007, p0078/note-077, p0086, p0101, p0129",
+          "problem": "第五节多处细节对无背景普通读者造成明显阅读卡点：\n1. 第39—45行1864/1865年D类利润分布表中，连续四行平铺标注“其中”（5,702万、3,641万、2,280万、874万英镑），普通读者按中文表格习惯把四个“其中”相加会得到1.25亿英镑，反而大于总额9,584万英镑！原因在于这是**逐层向顶端收缩的嵌套高收入子集**（即30.8万纳税人中，前22,334人拿走5,702万；**这2.2万余人中**前3,619人又拿走3,641万……直至最顶端91人拿走874万），未像后文表E那样标明层级包含关系。\n2. 第458行与第464行注168a语义重复空转：原文正文保留了英格兰农村方言原句 `\"the parson and gentlefolks seem frit to death at them\"`，再在注168a给出德译解释；现译文正文已直接用标准现代汉语译出（“牧师和老爷们像是串通好了，非把我们逼死不可”），却又挂上注168a“原文脚注把这句方言解释为：‘牧师和乡绅似乎串通起来，要把他们逼死。’”，读者完全看不出“方言”何在、为何同一句话重复两遍。\n3. 度量衡与历史典故裸奔：第484行删去了马克思原本特意为读者换算面积的括号 `(1 Acre = 40,49 Aren...)` 却未补公顷/市亩换算（1英亩≈0.405公顷≈6.07市亩）；表C（第589—618行）同一作物每英亩产量用“英担”（约50.8公斤）、总产量却用“夸特”（英制谷物容积单位，约291升，折合小麦约218公斤）及“14磅制英石”（约6.35公斤），无换算提示；全章收尾最后一句（第757行）孤零零出现无出处的引文“残酷的命运逼迫着罗马人，这是手足相残的罪孽”，未点明出自古罗马诗人贺拉斯（《长短句集》第7首，以罗慕路斯杀弟的原罪诅咒罗马内战，借喻大英帝国对爱尔兰手足相残必遭历史反噬），普通读者读到最后一句话会突然一头雾水：“怎么突然冒出罗马人？”",
+          "suggested_fix": "1. 第42—45行表格左列仿照后文表E标明嵌套递进关系：`其中前22,334人（1865年为24,075人）` -> `↳ 上述人群中前3,619人（4,021人）` -> `　↳ 其中前822人（973人）` -> `　　↳ 其中最顶端91人（107人）`（或在表注一句话说明“以下各行均为上一行高收入人群中的更顶端部分”）。\n2. 第458行与注168a：正文保留方言色彩并在注168a说明原文方言及马克思原注（如注168a：“英文原文引用了北安普敦郡方言‘the parson and gentlefolks seem frit to death at them’，马克思原注将其译为：‘牧师和乡绅似乎串通起来，要把他们逼死。’”）。\n3. 首次出现“英亩”“夸特”“英担”“格令”处补一句公制折算简注；全章末句（第757行）补注或随文点明：“正如古罗马诗人贺拉斯所叹：‘残酷的命运驱赶着罗马人，这是手足相残的罪孽。’”"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch23-s05-v3",
+      "notes_path": "reader-edition/version-notes/ch23-s05-v3.json",
+      "updated_at": "2026-12-27T19:32:51.847Z"
+    },
+    {
+      "order": 69,
+      "unit_id": "ch24-s01",
+      "chapter_id": "ch24",
+      "chapter_number": 24,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "所谓原始积累",
+      "section_title": "原始积累的秘密",
+      "section_number": 1,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch24s01/source/de-1890.txt",
+      "baseline_adopted_version": "ch24-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch24-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch24s01-p0002",
+          "problem": "三处叠加造成普通读者理解卡壳与主题词断裂：（1）与前句 Gewalt（暴力）相对立的 Recht 指“合法正当手段/公道法理”，译成“致富始终只靠权利和‘劳动’”极易让现代中文读者把“权利”误听成“特权/权力”（反而像在承认不公）；（2）化用歌德诗句的反讽名言“当然，‘今年’的情况每次都要另算”未把潜台词点破，无背景读者看不懂为什么“今年”加引号、为什么要另算（意在讽刺辩护者每逢眼前当下的现实丑闻就推说“今年是例外”，而把过去统统美化成靠守法与劳动致富）；（3）末句 alles andre, nur nicht idyllisch 译成“一点也不温和”，割断了与前句“田园牧歌（Idylle）”及后文第二节末段、第六节第3段“田园诗般的手段”的贯穿反讽呼应。",
+          "suggested_fix": "然而，真实历史中的主角是征服、奴役、劫掠和杀戮，归根到底是暴力。可在温和的政治经济学里，自古以来却只有一派田园牧歌：合法公道和“劳动”向来是致富的唯一手段——当然，每当谈到眼前“今年”的现实，就每次都得算作例外。事实上，原始积累采用的手段绝不是什么田园牧歌。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch24-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch24-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.848Z"
+    },
+    {
+      "order": 70,
+      "unit_id": "ch24-s02",
+      "chapter_id": "ch24",
+      "chapter_number": 24,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "所谓原始积累",
+      "section_title": "剥夺农村人口的土地",
+      "section_number": 2,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch24s02/source/de-1890.txt",
+      "baseline_adopted_version": "ch24-s02-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch24-s02-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch24s02-p0015",
+          "problem": "跨章回指错译：德文 im vorigen Abschnitt 沿用了1867年第一版将现第二十三章与第二十四章同列为第六章下属“节（Abschnitt）”的旧称，实际指代的是前一章（第二十三章第五节e“英国农业无产阶级”，该处详尽引述亨特医生说明现代英国地主如何拆毁农业工人茅屋以逃避济贫税）。译文机械直译为“在上一节”，会让顺读读者误以为指第二十四章第一节（“原始积累的秘密”），回头翻查却根本找不到相关内容。",
+          "suggested_fix": "现代情况在上一章（第二十三章第五节）已经说明：如今，已经没有独立农民可供驱逐，“清理”便一路推进到拆毁农业工人的茅屋，使工人甚至在自己耕种的土地上也找不到容身之处。"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch24s02-p0018 (及 note-032 / 脚注219a)",
+          "problem": "正文与脚注关键词断裂及政治讽刺误译：（1）原文特意保留苏格兰将猎鹿荒山称作“森林/鹿林（Waldungen / Wildwaldungen，英文 deer forests）”的说法，这样前文“英格兰其实没有真正的森林”才自然引出苏格兰的“新林区”，也才引出脚注 [^219a] 的辛辣揭露（“苏格兰所谓‘鹿林’里连一棵树也没有……就称它为‘鹿林’，甚至连林业都没有”）。译文在正文中把所有“林区/鹿林”全改译成“猎场/猎鹿场”（还删去了“黑山这片新近人造出来的巨大荒漠”），导致“英格兰没有真正的森林”在段内悬空，且脚注 [^219a] 突然批评“就称它为‘鹿林’”与正文完全脱节；（2）把嘲讽英国贵族庄园猎物驯顺肥胖的政治双关语 konstitutionelles Hausvieh（“君主立宪制式的温顺家畜”）错译成“受到制度保护的家养动物”。",
+          "suggested_fix": "最后，一部分牧羊场又倒退回去被改成狩猎领地。众所周知，英格兰并没有真正的天然森林；权贵庄园里的猎物都是些“立宪制”式的温顺家畜，肥得像伦敦市参事。因此，苏格兰成了这种“高贵癖好”的最后避难所。萨默斯在1848年写道，苏格兰高地的所谓“林区”大大扩张了：同在一条线上的黑山，就是一片新近人造出来的巨大荒漠；从阿伯丁附近一直到奥本峭壁，已经连成一条不间断的“林带”，其他地方也新建了许多“林区”。……这种“鹿林”[^219a]和当地民众无法并存，两者必有一个让路。"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch24s02-p0011",
+          "problem": "添字改写造成单句内部逻辑自相矛盾：原文先概述伊登承认1765—1780年间农业工人工资开始跌破维持工人家庭正常生存的最低标准（unter das Minimum），不得不靠官方济贫金补足；接着直接引述伊登原话来印证这一窘境——他们的工资“顶多只够勉强买到最起码的活命必需品”（一有家口或物价波动便无法维生）。译文去掉引号并自行添加“工资本身”，拼成一长句“他们的工资开始低于最低生活所需，必须由官方救济补足，工资本身只够勉强维持最基本的生活”，让普通读者一眼读出矛盾：既然“低于最低生活所需、必须靠救济补足”，怎么同一句又说“工资本身够勉强维持最基本的生活”？",
+          "suggested_fix": "就连伊登也承认，1765—1780年间，农业工人的工资开始跌破维持家庭生存的最低标准，必须靠官方济贫金来补足。照他自己的话说，当时的工资“顶多只够勉强应付最起码的活命需要”。"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch24s02-note-003 (脚注192)",
+          "problem": "词义与讽刺靶向错译：德文“auf Kosten des Mittelalters ‚liberal‘ zu sein”承接上句“受资产阶级偏见支配的历史书”，讽刺资产阶级学者“靠抹黑、贬损中世纪来标榜自己‘开明/自由派’（liberal），实在太便宜了”。译文把形容词“liberal”（自由主义的/自由派的）错译成名词“自己的‘自由’”，又把 auf Kosten（靠贬损……作代价）硬译为“牺牲中世纪”，拼出“牺牲中世纪来表现自己的‘自由’，实在太容易了”这句令普通读者完全摸不着头脑的话。",
+          "suggested_fix": "日本实行纯粹封建的土地制度，同时发展出小农经营，因此比我们那些大多受资产阶级偏见支配的历史书，更真实地展现了欧洲中世纪的面貌。靠贬损中世纪来标榜自己“开明自由派”，未免太容易了。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch24-s02-v2",
+      "notes_path": "reader-edition/version-notes/ch24-s02-v2.json",
+      "updated_at": "2026-12-27T19:32:51.850Z"
+    },
+    {
+      "order": 71,
+      "unit_id": "ch24-s03",
+      "chapter_id": "ch24",
+      "chapter_number": 24,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "所谓原始积累",
+      "section_title": "针对被剥夺者的血腥法律。压低工资的法律",
+      "section_number": 3,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch24s03/source/de-1890.txt",
+      "baseline_adopted_version": "ch24-s03-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch24-s03-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch24s03-p0010",
+          "problem": "核心范畴“劳动对资本的形式从属”因连接词改写引发严重误读：原文用 d. h.（也就是说）直接定义技术术语 formell——所谓“形式上的从属”，就是指工人虽已受雇于资本家，但具体干活的技术和劳动组织方式仍沿用旧式手工业或小农做法，生产方式本身尚未改造成资本主义特有的形态（如分工协作工场或机器工厂）。译文把定义词 d. h. 改成因果词“因为”，使“当时劳动对资本的从属还只是形式上的”在无背景读者眼中蜕变为日常汉语的“只是表面走个形式、名义上归资本管”。此外，前句 In Land und Stadt 中的 Meister 泛指雇主/东家（在城市行会中为师傅），一概译为“师傅”会令读者困惑为何“在乡村”也有师傅。",
+          "suggested_fix": "无论在乡村还是城市，雇主（或行会师傅）同工人的社会地位都相差不远。当时劳动对资本的从属还只是“形式上的”，也就是说，工人虽已受资本雇佣，但具体生产方式本身还没有改造成资本主义特有的形态。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch24-s03-v2",
+      "notes_path": "reader-edition/version-notes/ch24-s03-v2.json",
+      "updated_at": "2026-12-27T19:32:51.850Z"
+    },
+    {
+      "order": 72,
+      "unit_id": "ch24-s04",
+      "chapter_id": "ch24",
+      "chapter_number": 24,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "所谓原始积累",
+      "section_title": "资本主义租地农场主怎样产生",
+      "section_number": 4,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch24s04/source/de-1890.txt",
+      "baseline_adopted_version": "ch24-s04-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch24-s04-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch24s04-p0003",
+          "problem": "漏译关键条件连接词并误译 gleich，造成因果断裂与句间冲突：原文“So lange..., bleiben die Umstände des Pächters und sein Produktionsfeld gleich mittelmäßig”是严格的条件制约命题——“在十五世纪，只要独立农民和兼营自有土地的雇工还能靠自己的劳动使自己富裕起来，租地农场主的家境和经营规模就两者都只能维持在平庸水平”（因为既吞并不到农民土地，也雇不到廉价无产者）。译文漏掉“只要（So lange）”，又把并列修饰“处境和经营规模二者同样平庸”的 gleich 错译成回指上句的“也同样平平”，导致上句刚说农民“都能靠自己的劳动改善生活”，下句紧接“租地农场主……也同样平平”，在中文里自相矛盾。",
+          "suggested_fix": "在十五世纪，只要独立农民和一边受雇、一边种自家土地的农工还能靠自己的劳动发家致富，租地农场主的家境和经营规模就都只能维持在平平常常的水平。"
+        },
+        {
+          "severity": "low",
+          "category": "readability_barrier",
+          "de_para_id": "v1-ch24s04-note-003 (脚注229)",
+          "problem": "单条脚注内密集出现四处无背景读者无法看懂的神学译名、未译法文与旧度量衡：（1）把与前句 Vermittler（中间人）构成词根双关的 „Mittler“（基督教中作为神人之间调停人的耶稣基督，即后半句的“好牧人”）译成生僻教会术语“中保”，普通读者既不知“中保”指基督，也看不出与“中间人”“好牧人”的衔接；（2）法文词 fermes 和 terriers 直接裸露在中文句子里未译；（3）法国旧面积单位“几阿尔邦（arpents，1阿尔邦约合5至7.5市亩/0.34至0.51公顷）”未作任何换算或量级提示，读者看不出“连几亩大的巴掌小领地都拥有司法审判权，所以全法国才有16万个法庭”这一关键对比。",
+          "suggested_fix": "在宗教领域，作为神人之间“中间人”（中保）的基督先把上帝挤到幕后，教士随后又挤到基督前面，在“好牧人”基督和他的羊群（信徒）之间充当不可缺少的中间人。（见亚历克西·蒙泰伊《各世纪手稿史料史》第234—235页。）……十四世纪出现了称为“租地”（fermes）或“领地册租地”（terriers）的租佃农场，后来增加到十万多处。……这些领地按价值和规模分为采邑、次级采邑等，有些小到只有几阿尔邦（仅合二三十市亩）。所有这些小领地都对土地上的居民享有不同等级的司法审判权，共分四级。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch24-s04-v2",
+      "notes_path": "reader-edition/version-notes/ch24-s04-v2.json",
+      "updated_at": "2026-12-27T19:32:51.851Z"
+    },
+    {
+      "order": 73,
+      "unit_id": "ch24-s05",
+      "chapter_id": "ch24",
+      "chapter_number": 24,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "所谓原始积累",
+      "section_title": "农业革命怎样影响工业并形成国内市场",
+      "section_number": 5,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch24s05/source/de-1890.txt",
+      "baseline_adopted_version": "ch24-s05-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch24-s05-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "footnote_or_number_unit_issue",
+          "de_para_id": "v1-ch24s05-p0001 (及 note-001 / 脚注230)",
+          "problem": "严重脚注错挂与张冠李戴：译者删去了正文中马克思借法国博物学家若弗鲁瓦·圣伊莱尔（以宇宙物质在一处的稀疏解释另一处的凝聚）所作的类比，却把原本紧随该类比的脚注 [^230]（《自然哲学概念》，巴黎，1838年）挪到了下一句末尾与 [^231] 并列，变成在用一部1838年自然哲学/宇宙学著作去佐证“英国土地关系变革伴随耕作改良、协作扩大及农村雇佣工人劳动被压得更紧”的农业经济史事实。此外，同段首句还删去了马克思特意加的防混淆提示“(nicht zu verwechseln mit James Anderson)”（不要同第二节刚引述过的詹姆斯·安德森混淆）。",
+          "suggested_fix": "老亚当·安德森（不要同前面提到的詹姆斯·安德森混淆）在《商业史》中甚至把这看成上天的直接安排。我们还要稍作停留，考察原始积累的这一环节。独立经营土地的农村人口变得稀疏，对应的不只是工业无产者变得密集——就像若弗鲁瓦·圣伊莱尔用宇宙物质在一处的稀疏来解释它在另一处的凝聚那样。[^230] 土地上的耕作者虽然减少，产量却没有下降，甚至还会上升。这是因为土地关系的变革伴随着耕作方法改进、协作扩大和生产资料集中等变化，农村雇佣工人的劳动也被压得更紧。[^231]"
+        },
+        {
+          "severity": "medium",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch24s05-p0002",
+          "problem": "德语熟语双关字面误译：keine Seide spinnen（字面“纺不出丝绸”）是德语固定熟语，意为“日子过得苦哈哈、捞不到什么好处/发不了财”（正呼应前文注220米拉波所述腓特烈二世治下北德农民家家熬夜纺亚麻却只够交苛税度荒）。马克思借动词 spannen（spinnen“纺”的过去式）与 Flachs（亚麻）构成双关。译文既把 spannen 误译成“织”，又按字面死译为“当时那里的农民虽然不织丝，却家家纺麻”，令中文读者莫名其妙（德国农民本来就不养蚕织丝）。",
+          "suggested_fix": "假设在腓特烈二世时期，威斯特伐利亚的农民家家户户都纺亚麻——虽说靠这根本过不上什么好日子——其中一部分人被强行夺走土地并赶走，留下的人则变成大租地农场主的日工。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch24-s05-v2",
+      "notes_path": "reader-edition/version-notes/ch24-s05-v2.json",
+      "updated_at": "2026-12-27T19:32:51.852Z"
+    },
+    {
+      "order": 74,
+      "unit_id": "ch24-s06",
+      "chapter_id": "ch24",
+      "chapter_number": 24,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "所谓原始积累",
+      "section_title": "工业资本家怎样产生",
+      "section_number": 6,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch24s06/source/de-1890.txt",
+      "baseline_adopted_version": "ch24-s06-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch24-s06-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "omission_or_mistranslation",
+          "de_para_id": "v1-ch24s06-p0010",
+          "problem": "德语语法主语误判与术语误译：原文阴性物主代词 ihren（它的）严格呼应阴性主语 Die Staatsschuld（国债），破折号内的“不论是专制的、立宪的还是共和的”只是修饰阳性名词 des Staats（国家），原意是“国债——即把国家本身（不论它是专制、立宪还是共和国家）抵押变卖掉——给资本主义时代打上了自己的烙印”。译文误把三种国家政体当成“都会给资本主义时代打上自己的烙印”的主语，颠倒了句意；同时将财政/法律意义上的 Veräußerung des Staats（把国家税收和主权抵押、变卖给债权人）直译为“国家的出卖”，极易让普通读者误解为叛国投敌意义上的“卖国”。",
+          "suggested_fix": "无论一个国家实行专制、君主立宪还是共和制度，国债——也就是把国家本身抵押和变卖给债权人——都给整个资本主义时代打上了自己的烙印。"
+        },
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch24s06-p0012",
+          "problem": "永续国债核心机制被漏译扭曲：原文 ewige Gläubigerin（永久的债权人）和 bis zum letzten gegebnen Heller（直至当初借出去的最后一文钱）揭示的是国债剥削的关键秘密——英格兰银行把自印纸币借给国家后，哪怕每年通过利息收回的钱早已超过借出总额，国家账面上的本金却分文未减，银行就其当初借出的每一文钱而言依然是整个国家永久的债主。译文漏掉 ewige 和 gegebnen，译成“它在收款的同时，直到最后一个便士都始终是国家的债权人”，普通读者顺读只会理解成“在欠款还清到最后一便士之前当然还是债主”的平庸废话。此外，同段金融术语“贴现票据”未作落地说明，无财经背景读者难以看懂银行如何用自印银行券生息。",
+          "suggested_fix": "银行可以用这些银行券收购未到期的商业汇票并扣除利息提前兑现（贴现票据）、接受商品抵押贷款和购买贵金属。……银行一只手把钱借出去，另一只手收回更多，这还不够；哪怕在源源不断收钱的同时，它当初借出去的每一分钱也分文不销，直到借出的最后一文钱都永远挂在账上，使它成为整个国家永久的债主。"
+        },
+        {
+          "severity": "medium",
+          "category": "stance_irony_metaphor_flattened",
+          "de_para_id": "v1-ch24s06-p0017 (及 note-011 / 脚注246)",
+          "problem": "核心理论诊断意象被磨平，且脚注删去防人物混淆的关键身份说明：（1）正文中呼应第八章“工作日”的核心诊断意象 Wehrwohlfsheißhunger（“这只会磨快他们狼人般的贪婪饥渴”，用以揭示资本无限吞噬童工活劳动的野兽本性）被削平为陈词滥调“欲望也随之增长”；（2）紧接的脚注 [^246] 把反讽西尼尔节欲论的 der „entsagungslustige“ Plusmacher（那位热衷于“节欲”的剩余价值榨取者）和冷酷物化用语 das Kindermaterial（儿童材料）全部洗白成“资本家便能在当地找到儿童”；（3）脚注 [^246] 还删去了马克思特意标注的两处人物身份括号，导致通读全书的读者极易把1815年提法案的老罗伯特·皮尔（棉纺厂主，首相小皮尔之父）误认为推行1844年银行法的首相皮尔，把下院议员弗朗西斯·霍纳（金块委员会核心人物、李嘉图挚友）误认为前文反复引述的工厂视察员伦纳德·霍纳（其弟）。",
+          "suggested_fix": "工厂主利润极高，但这只会磨快他们狼人般的贪婪饥渴。于是他们又开始实行夜班……（对应第65行脚注 [^246]：蒸汽机使工厂不再依赖乡村瀑布、可以搬到城市中心以后，热衷于“节欲”的资本榨取者手边就有了现成的“儿童材料”，不再需要从济贫院远距离强行运入奴隶。1815年，老罗伯特·皮尔爵士（那位花言巧语的首相之父）提交保护儿童的法案时，议会金块委员会主将、李嘉图的挚友弗朗西斯·霍纳在下院说……）"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch24-s06-v2",
+      "notes_path": "reader-edition/version-notes/ch24-s06-v2.json",
+      "updated_at": "2026-12-27T19:32:51.853Z"
+    },
+    {
+      "order": 75,
+      "unit_id": "ch24-s07",
+      "chapter_id": "ch24",
+      "chapter_number": 24,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "所谓原始积累",
+      "section_title": "资本主义积累的历史趋势",
+      "section_number": 7,
+      "section_count": 7,
+      "is_front_matter": false,
+      "source_path": "chapters/ch24s07/source/de-1890.txt",
+      "baseline_adopted_version": "ch24-s07-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch24-s07-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch24s07-p0007",
+          "problem": "全书最著名理论总纲“否定之否定/重新建立个人所有制”发生范围篡改与普通读者理解断层：（1）1890年德文第四版明确写“Diese stellt nicht das Privateigenthum wieder her”（它不是重新建立私有制——按本节第2段定义，私有制即生产资料归私人占有的制度），译文擅自添字译成“它不会恢复原来的私有制”，把对一切生产资料私有制的否定缩小成只不恢复“原来的（小生产者）私有制”；（2）漏译支配后半句的 wieder（重新恢复/重新建立个人所有制），削弱了“第一重否定→否定之否定”的辩证呼应（前句 die erste Negation 译成时间义的“第一次否定了”也模糊了结构义“第一重否定”）；（3）完全没有为无哲学和马克思主义背景的普通读者解释“否定之否定”，也没有点明这里的“个人所有制（individuelles Eigentum）”为何能建立在“共同占有土地和生产资料”之上，初读者极易觉得“不恢复私有制、实行共同占有”与“建立个人所有”自相矛盾。",
+          "suggested_fix": "资本主义生产方式产生了资本主义占有方式，也就是资本主义私有制。这是对个人的、以自身劳动为基础的私有制的第一重否定。可是，资本主义生产又会像自然过程一样，必然产生出对它自身的否定。这就是“否定之否定”。它不是重新建立私有制，而是在资本主义时代已经取得的成就基础上，重新建立个人所有制——这一基础就是协作，以及对土地和靠劳动本身创造出来的生产资料实行共同占有。〔译者注：“否定之否定”指前一次被剥夺的东西在更高阶段上以新形式重现：这里不再恢复私人独占生产资料的“私有制”，而是在全社会共同占有土地和生产资料、联合劳动的基础上，让劳动者个人重新拥有社会生产带来的生活资料与发展成果。〕"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch24-s07-v2",
+      "notes_path": "reader-edition/version-notes/ch24-s07-v2.json",
+      "updated_at": "2026-12-27T19:32:51.854Z"
+    },
+    {
+      "order": 76,
+      "unit_id": "ch25-s01",
+      "chapter_id": "ch25",
+      "chapter_number": 25,
+      "part_title": "第7篇 资本积累过程",
+      "chapter_title": "现代殖民理论",
+      "section_title": "现代殖民理论",
+      "section_number": 1,
+      "section_count": 1,
+      "is_front_matter": false,
+      "source_path": "chapters/ch25/source/de-1890.txt",
+      "baseline_adopted_version": "ch25-s01-v1",
+      "baseline_artifact_path": "reader-edition/versions/ch25-s01-v1.md",
+      "fr_source_path": null,
+      "known_audit_findings": [
+        {
+          "severity": "high",
+          "category": "concept_or_meaning_distortion",
+          "de_para_id": "v1-ch25-p0011",
+          "problem": "核心范畴反向偷换与批判力度洗白：在马克思理论中，工人确实是“劳动力（Arbeitskraft）”这种商品的所有者；而把资本称作“商品‘资本’（die Waare Kapital）”、把工人出卖的东西称作“商品‘劳动’（die Waare Arbeit，第十七章已专门揭穿这是掩盖无偿劳动的辩护论假象）”，恰恰是资产阶级经济学家在宗主国“满嘴油滑空话地撒谎编造（breimäulig umlügen）”出来的神话。译文不仅把 umlügen（撒谎篡改）洗白为“堂而皇之地说成”，还删去两个“商品”限定，擅自把庸俗经济学家的谬误概念 der Waare Arbeit“纠正”成马克思自己的科学概念“劳动力的所有者”，彻底毁掉了马克思对资产阶级概念骗局的揭露。",
+          "suggested_fix": "这是一种绝对依附关系。政治经济学家在宗主国老家可以满嘴漂亮空话，撒谎把它编造成买者和卖者之间自由订立的契约关系，仿佛双方是同样独立的商品所有者——一边拥有“资本”这种商品，另一边拥有“劳动”这种商品。"
+        },
+        {
+          "severity": "medium",
+          "category": "logic_jump_or_connector",
+          "de_para_id": "v1-ch25-p0004",
+          "problem": "对称因果结构被拆散并留下抽象谜语：（1）原文用“Dasselbe Interesse ... dasselbe Interesse treibt ihn”构成强对称因果——正是同一种资本利益，既促使政治经济学家在宗主国把资本主义说成它的反面，又驱使他在殖民地干脆摊牌。译文把“出于同一种利益”单独塞进前半句（导致读者困惑“和上文谁同一种利益？”），后半句又改写成退让转折“到了殖民地，他却不得不把实情说出来”，掩盖了“主动摊牌同样是为了资本利益（以便论证必须用人为手段剥夺殖民地劳动者）”的诊断；（2）“把资本主义生产方式说成它的反面”保留了抽象外壳，未点明“它的反面”就是第1段所说的“建立在劳动者本人劳动上的制度”；（3）den Sykophanten des Kapitals（资本的马屁精/吹鼓手）也被中性化为“替资本辩护的”。",
+          "suggested_fix": "正是同一种资本利益，在宗主国促使资本的吹鼓手——政治经济学家——从理论上把资本主义生产方式美化成它的反面（说成是靠本人劳动致富的制度）；到了殖民地，又驱使他干脆摊牌，大声宣布这两种生产方式水火不容。"
+        }
+      ],
+      "status": "adopted",
+      "retranslated_version_id": "ch25-s01-v2",
+      "notes_path": "reader-edition/version-notes/ch25-s01-v2.json",
+      "updated_at": "2026-12-27T19:32:51.855Z"
+    }
+  ]
+}

@@ -1,420 +1,353 @@
 {
   "unitId": "ch07-s03",
   "chapterId": "ch07",
-  "versionId": "ch07-s03-v1",
-  "translationSha256": "371c5783dac290778a4776be39e8c7ecd0f5ab6f55c42b0f2a13d1865b793bdc",
+  "versionId": "ch07-s03-v2",
+  "translationSha256": "d423117b8eff25b102c1d586e04dd118dcab7dc7e2b0dee9ccc03d5b29e3b313",
   "title": "西尼尔的“最后一小时”",
-  "html": "<p>1836年的一个晴朗早晨，拿骚·W·西尼尔从牛津被召到曼彻斯特。这位教授以经济学问和优美文风闻名，堪称英国经济学家中的“克劳伦”。这一次，他不是来教授政治经济学，而是来学习它。工厂主选中他充当辩护士，反对刚颁布的工厂法，也反对要求进一步实行十小时工作日的运动。他们凭惯有的实际眼光看出，这位教授“还很需要加工一番”，于是把他请到曼彻斯特。西尼尔后来把工厂主给他上的课写进一本小册子，题为《关于工厂法对棉纺业影响的书信》，1837年在伦敦出版。其中有这样一段发人深省的话：</p>\n<blockquote>\n<p>“按现行法律，任何雇用18岁以下人员的工厂，每天都不能工作超过11½小时。也就是说，一周头5天每天工作12小时，星期六工作9小时。下面的分析（！）将说明，在这样的工厂里，全部净利润都来自最后一小时。某工厂主投入10万英镑，其中8万用于厂房和机器，2万用于原料和工资。假定资本每年周转一次，毛利润率为15%，工厂每年就必须生产价值11.5万英镑的商品……每天有23个半小时，每个半小时都生产这11.5万英镑的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">1/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span></span></span></span>，也就是5000英镑。总额的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>20</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">20/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">20/23</span></span></span></span>，即10万英镑，只补回资本。在1.5万英镑毛利润（！）中，还有 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">1/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span></span></span></span>，即5000英镑，用来补偿厂房和机器的磨损。剩下的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">2/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2/23</span></span></span></span>，也就是每天最后两个半小时，生产出10%的净利润。因此，在价格不变时，如果工厂每天能工作13小时而不是11½小时，只需给流动资本增加大约2600英镑，净利润就会增加一倍以上。反过来，如果每天少工作1小时，净利润就会消失。少工作1½小时，连毛利润也会消失。”<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup></p>\n</blockquote>\n<p>教授先生竟把这叫作“分析”！如果他相信工厂主的哀叹，认为工人把一天中最宝贵的时间都浪费在补回厂房、机器、棉花、煤等的价值上，那就根本不用分析。他只要这样回答：“先生们！如果每天工作10小时而不是11½小时，其他条件不变，你们每天消耗的棉花、机器等也会减少1½小时。你们得到的补偿正好抵消损失。工人今后不过是少花1½小时替你们补回预付资本价值。”如果他不肯照单全收，认为自己作为专家确实需要分析，那么这个问题只涉及净利润同工作日长度的关系，他首先就该要求工厂主不要把厂房和机器、原料、劳动混在一起。他们应当把厂房、机器、原料等包含的不变资本列在一边，把预付工资的资本列在另一边。如果按工厂主的账，工人在两个半小时，也就是一小时内补回工资，分析就应当这样继续：</p>\n<p>“照你们的说法，工人在倒数第二小时生产出自己的工资，在最后一小时生产出你们的剩余价值，也就是净利润。相同时间内生产的价值相同，所以倒数第二小时的产品价值必然等于最后一小时。工人只有付出劳动才创造价值，劳动量则用劳动时间来衡量。据你们说，他每天劳动11½小时。其中一部分用来生产或补回工资，另一部分用来生产你们的净利润，此外什么也没有做。既然他的工资同他提供的剩余价值相等，他显然用5¾小时生产工资，再用5¾小时生产你们的净利润。两小时纱产品的价值既然等于工资与净利润之和，就必须包含11½小时劳动。因此，倒数第二小时的产品包含5¾小时劳动，最后一小时的产品也一样。现在到了关键处，请注意！倒数第二小时不过是普通的一小时，同第一小时不多不少。那么，工人怎样能在一小时内生产出包含5¾小时劳动的纱呢？他当然没有创造这种奇迹。一小时内，他生产的使用价值只是一宗确定数量的纱。这些纱的价值包含5¾小时劳动，其中4¾小时早已包含在这一小时所消耗的棉花、机器等生产资料中，工人自己只新增加1小时。工资价值由工人用5¾小时创造，而一小时纱产品的总价值也包含5¾小时劳动。因此，他在5¾小时内新创造的价值，等于一小时纱产品的总价值，并没有任何魔法。</p>\n<p>“如果你们以为，工人在工作日中哪怕花了一丁点时间去再生产或‘补回’棉花、机器等的价值，那就完全错了。他的劳动把棉花和纺锭变成纱。正因为他在纺纱，棉花和纺锭原有的价值自然转移到纱上。这取决于他的劳动是什么性质，不取决于他付出了多少劳动。他一小时转移到纱上的棉花等价值，当然比半小时更多，但这只是因为一小时加工的棉花比半小时更多。所以，你们所谓工人在倒数第二小时生产工资、在最后一小时生产净利润，意思不过是：无论取工作日开头还是末尾的两小时，这两小时生产的纱都包含11½小时劳动，恰好等于整个工作日的时数。你们所谓工人在头5¾小时生产工资、后5¾小时生产净利润，也只表示：你们支付了前5¾小时，却没有支付后5¾小时。我这里为了沿用你们的行话，说的是‘为劳动付钱’，而不是‘为劳动力付钱’。先生们，只要比较你们支付的劳动时间和没有支付的劳动时间，就会发现两者是半天对半天，比例为100%。这当然也是个相当可观的百分比。</p>\n<p>“毫无疑问，如果你们把那些‘人手’每天从11½小时压榨到13小时，并且把多出的1½小时全部变成剩余劳动——这倒很符合你们的作风——剩余劳动就会从5¾小时增至7¼小时，剩余价值率也会从100%升至 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>126</mn><mfrac><mn>2</mn><mn>23</mn></mfrac><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">126\\frac{2}{23}\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">126</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">23</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mord\">%</span></span></span></span>。但你们若指望增加1½小时就能让它从100%升到200%，甚至‘增加一倍以上’，未免乐观得发狂。反过来，人心真是奇怪，尤其当人的心长在钱袋里时。你们若害怕把工作日从11½小时缩短到10½小时会使全部净利润化为乌有，又未免悲观得发狂。绝不会。其他条件不变，剩余劳动会从5¾小时降到4¾小时，剩余价值率仍有 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>82</mn><mfrac><mn>14</mn><mn>23</mn></mfrac><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">82\\frac{14}{23}\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">82</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">23</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">14</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mord\">%</span></span></span></span>，依然十分可观。至于那‘决定命运的最后一小时’，你们为它编的故事比千年王国论者预言世界末日还多，其实‘全是胡扯’。失去这一小时，既不会让你们失去‘净利润’，也不会让你们雇用的男童女童失去‘灵魂的纯洁’。”<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup></p>\n<p>“等你们的‘最后时刻’真的到来时，别忘了那位牛津教授。至于现在，愿我们在一个更美好的世界里再多相处。再见！”<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup> 西尼尔在 1836 年提出的“最后一小时”论，后来又在 1848 年 4 月 15 日被詹姆斯·威尔逊重新吹响，用来反对十小时法案。威尔逊是当时经济学界的一位显要人物，这篇文章刊登在《伦敦经济学家》上。</p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>西尼尔，前引书，第12—13页。这里不谈那些与当前目的无关的奇谈，例如工厂主竟把补偿机器等磨损的款项，也就是补回一部分资本，算成利润，不管是毛利润还是净利润，也不管是“脏”的还是“干净”的。这里也不讨论这些数字是真是假。伦纳德·霍纳已经在《致西尼尔先生的一封信》等（伦敦，1837年）中证明，这些数字同所谓“分析”一样不值一提。霍纳是1833年工厂调查委员会委员，后来一直担任工厂视察员——实际上是工厂审查官——直到1859年。他为英国工人阶级立下了不朽功绩。他不仅同愤怒的工厂主斗争了一生，也同历届大臣斗争了一生。对那些大臣来说，计算工厂主在下院的“票数”，远比计算工厂“人手”的劳动时数重要。</p>\n<p>补充说明：即使撇开内容错误，西尼尔的说法本身也很混乱。他真正想说的是：工厂主每天雇工11½小时，也就是23个半小时。单个工作日如此，全年的劳动也由23个半小时乘以全年工作日数组成。在这个前提下，这23个半小时生产出一年价值11.5万英镑的产品。每半小时生产其中的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">1/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span></span></span></span>，即5000英镑。20个半小时生产 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>20</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>100000</mn></mrow><annotation encoding=\"application/x-tex\">20/23\\times115000=100000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">20/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">100000</span></span></span></span> 英镑，只补回预付资本。还剩3个半小时，生产 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>15000</mn></mrow><annotation encoding=\"application/x-tex\">3/23\\times115000=15000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">3/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">15000</span></span></span></span> 英镑，也就是毛利润。在这3个半小时中，一个半小时生产 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>5000</mn></mrow><annotation encoding=\"application/x-tex\">1/23\\times115000=5000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">5000</span></span></span></span> 英镑，只补偿厂房和机器的磨损。最后两个半小时，也就是最后一小时，生产 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>10000</mn></mrow><annotation encoding=\"application/x-tex\">2/23\\times115000=10000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">10000</span></span></span></span> 英镑，即净利润。西尼尔在正文里却把产品价值最后的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">2/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2/23</span></span></span></span>，直接变成了工作日本身的最后两段。 <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>西尼尔曾经“证明”，工厂主的净利润、英国棉纺业的生存和英国在世界市场上的地位，全都依赖“最后一个工作小时”。安德鲁·尤尔博士又顺手“证明”，工厂里的儿童和18岁以下的年轻人如果没有整整12小时被关在工场温暖而纯洁的道德空气中，反而提前“一小时”被赶进冷漠而轻浮的外部世界，就会因为闲散和堕落而失去灵魂得救的机会。</p>\n<p>从1848年起，工厂视察员不断在半年一期的报告中拿“最后一小时”和“决定命运的一小时”取笑工厂主。豪厄尔先生在1855年5月31日的工厂报告中写道：“如果下面这项精明的计算是正确的（他在这里引用西尼尔），那么自1850年以来，联合王国的每一家棉纺厂都一直在亏损。”（《工厂视察员报告：截至1855年4月30日的半年》，第19页。）</p>\n<p>1848年，十小时工作日法案在议会审议时，工厂主强迫多塞特郡与萨默塞特郡之间乡村纺麻厂的一些样板工人递交反对请愿书。其中写道：“你们的请愿人，也就是这些孩子的父母，认为多出一小时闲暇不会带来别的结果，只会使孩子道德败坏，因为懒惰是一切恶习的开端。”1848年10月31日的工厂报告评论说：“这些温柔而有德行的父母的孩子，就在纺麻厂的空气中工作。那里弥漫着原料产生的无数尘粒和纤维。哪怕只在纺纱间待10分钟，也极其难受，因为眼睛、耳朵、鼻孔和嘴巴会立刻被无处躲避的麻尘塞满，使人痛苦不堪。机器以发烧般的速度运转，劳动者必须一刻不停地运用技巧、不断动作，并始终保持高度注意。父母把‘懒惰’这个词用在自己的孩子身上，未免太残酷。这些孩子扣除吃饭时间后，每天整整10小时被铐在这样的工作和环境中……他们工作的时间比邻村的农业工人还长……这种关于‘闲散和恶习’的无情胡扯，必须被斥为最纯粹的假虔诚和最无耻的伪善……大约12年前，公众听到有人在权威人物支持下公开而认真地宣称，工厂主的全部‘净利润’都来自‘最后一个工作小时’，所以工作日缩短一小时就会消灭净利润，曾为这种自信而震惊。如今，同一批公众看到关于‘最后一小时’功效的原创发现已经得到改进，竟然同时包揽了‘道德’和‘利润’，恐怕不会相信自己的眼睛。照这种新说法，只要把童工时间缩短到整整10小时，孩子们的道德和雇主的净利润就会一起消失，因为两者都依赖这最后的、决定命运的一小时。”（《工厂视察员报告》，1848年10月31日，第101页。）</p>\n<p>同一份工厂报告随后还展示了这些工厂主的“道德”和“美德”：他们使用各种花招、欺骗、诱惑、威胁和造假手段，让少数处境极差的工人在这类请愿书上签名，然后把它们冒充为整个行业、整个郡的请愿书，塞给议会。</p>\n<p>所谓经济“科学”的现状有一个极有代表性的事实：无论是西尼尔本人——他后来积极支持工厂立法，这一点值得肯定——还是他早期和后来的反对者，都没有看穿这项“原创发现”的推理错误。他们只诉诸实际经验。为什么错、错在哪里，仍然是个谜。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>不过，这位教授的曼彻斯特之行确实让他学到了点东西。在《论工厂法的书信》中，工厂主的全部净收益、利润、利息，甚至“更多的东西”，全都取决于工人的一小时无偿劳动。可就在一年前，他还在为牛津学生和有教养的庸人所写的《政治经济学大纲》中，反对李嘉图用劳动时间决定价值的理论，声称利润来自资本家的劳动，利息则来自资本家的苦行，也就是“节欲”。这种说法并不新鲜，新鲜的只是“节欲”这个词。德国经济学家罗舍把它译成“克制”还算准确，那些不大懂拉丁文的德国同胞——客店老板、乡长和其他普通人——却把它贬成了“牺牲”。 <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
+  "html": "<p>上一节说过，把产品价值的各部分硬套到工作日的各个时段上，就会闹出“只有最后一小时才创造利润”的笑话。1836年的一个晴朗早晨，这一幕真在英国上演了。牛津大学教授拿骚·W·西尼尔奉召赶往棉纺织业重镇曼彻斯特。他凭着所谓“经济学问”和“漂亮文风”名噪一时，活脱脱是英国经济学家里的“克劳伦”〔译者注：19世纪德国通俗言情小说家，文风甜腻媚俗，此处讽刺西尼尔浮华讨巧〕。这一回，他不是留在牛津教政治经济学，而是去曼彻斯特向工厂主学政治经济学。工厂主挑中他充当雇佣打手，迎战刚颁布的《工厂法》和更进一步的“十小时工作日运动”。老板们凭一贯老辣的实务眼光看出，教授先生“还很欠一道精加工”，便特意传他到曼彻斯特当面调教。教授听完老板们上的课，回去便润色成一本小册子，题为《关于工厂法对棉纺织业影响的书信》，1837年在伦敦出版。书中能读到下面这段堪称奇文的“妙论”：</p>\n<blockquote>\n<p>“按现行法律，雇用未满18岁人员的工厂，平均每天工作不得超过11½小时，即前5天每天12小时，星期六9小时。下面的分析（！）表明，这类工厂的全部净利润都来自最后一小时。假定工厂主投入10万英镑，8万用于厂房和机器，2万用于原料和工资。假定资本每年周转一次，毛利润率15%，工厂全年须生产总值11.5万英镑的商品……把每天11½小时拆成23段‘半小时’，每段‘半小时’都生产这11.5万英镑的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><mi mathvariant=\"normal\">/</mi><mn>115</mn></mrow><annotation encoding=\"application/x-tex\">5/115</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">5/115</span></span></span></span>，即 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">1/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span></span></span></span>，合5000英镑。在构成全部11.5万英镑的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>23</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">23/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">23/23</span></span></span></span> 中，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>20</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">20/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">20/23</span></span></span></span>（11.5万里的10万英镑）只够补回投入的资本；在1.5万英镑毛利润（！）中，又有 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">1/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span></span></span></span>（5000英镑）用来弥补厂房和机器磨损。剩下的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">2/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2/23</span></span></span></span>，也就是每天最后两段‘半小时’（合计最后一小时），才生产出10%的净利润。因此，价格不变时，若允许工厂每天干13小时而非11½小时，只需给流动资本追加约2600英镑，净利润就会翻一番还不止。反过来，每天少干1小时，净利润就会消失；少干1½小时，连毛利润也会化为乌有。”<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup></p>\n</blockquote>\n<p>教授先生竟管这叫“分析”！要是他真信了工厂主的哭穷，以为工人一天里绝大部分时间都白费在补回厂房、机器、棉花、煤炭等本钱上，那就根本不必分析，只需顺着老板的歪理回一句：“先生们！照你们‘前10½小时的产出一分钱利润都不带、只够一比一补回本钱消耗’的说法，若每天改干10小时而非11½小时，其他条件不变，每天少开机1½小时，棉花、煤炭和机器磨损也会少耗1½小时。工人自然不用再花那1½小时替你们‘补本钱’：省下的本钱消耗跟少掉的‘补本产出’刚好两抵，产净利润的那‘最后一小时’照样还在（无非从第11½小时前移到了第10小时），你们不亏也不赚！工人今后不过每天少‘白费’1½小时替你们补预付资本罢了。”反过来，要是他没盲从老板的一面之词，觉得身为专家真要分析“净利润与工作日长短的关系”，首先就该请老板们别把厂房、机器、原料和劳动搅成一锅粥，而要把厂房、机器、原料等不变资本归在一边，把预付工资的资本单列在另一边。分清之后，假定那2万英镑里原料和工资各占1万；按老板每半小时产5000英镑的排法，把厂房、机器、磨损和原料共9.5万英镑全都归拢到前9½小时，那么紧挨最后一小时的倒数第二小时（两段“半小时”，共1小时）补回1万英镑工资，最后一小时生产1万英镑净利润。接下来分析家就该这样推算：</p>\n<p>“照你们这样排账，工人在倒数第二小时挣出全天工资，在最后一小时挣出剩余价值，即全天净利润。既然同样干1小时产出的价值相等，那就说明按你们自己的账，工人全天的工资和你们全天的净利润数额完全相等。再看：工人只有当下亲手干活付出劳动，才创造新价值，劳动量用劳动时间衡量；至于棉花和机器原有的旧价值，只是纺纱时顺带转移进棉纱，根本不占工人创造新价值的时间。工人每天干满11½小时新创造的全部价值，就只分给工资和净利润这两块，整天再没干别的事。既然工资和净利润数额相等，他显然是用5¾小时创造工资，再用另外5¾小时创造你们的净利润。把两边对起来看：‘全天工资加全天净利润’正是工人11½小时新创造的全部价值（代表11½小时劳动）；而照你们的账，2小时纺出的棉纱成品总价值（连同里头的棉花机器老本）刚好也等于‘全天工资加全天净利润’，可见这2小时棉纱的产品总价值也包含11½小时劳动；拆开看，倒数第二小时和最后一小时纺出的棉纱，各自的产品总价值都包含5¾小时劳动。</p>\n<p>“现在到了最容易绕晕的关节，请留神！倒数第二小时只是寻常一小时，跟第一小时毫无二致，不多一分，不少一秒。纺纱工怎么能在1小时里生产出包含5¾小时劳动的棉纱产品总价值呢？其实毫无奇迹。他1小时只纺出一定数量的棉纱；这批棉纱的产品总价值虽由5¾小时劳动衡量，其中4¾小时却不用他再动手，早已凝结在这1小时消耗的棉花和机器磨损等生产资料里，他自己新添的只有 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mi mathvariant=\"normal\">/</mi><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4/4</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">4/4</span></span></span></span> 小时，即整1小时劳动。可见，工人用5¾小时新创造的价值（全天工资），恰好等于1小时棉纱的产品总价值（4¾小时旧本钱加1小时新劳动），半点妖术也没有。正因为1小时棉纱成品的总卖价刚好撞上了工人半天（5¾小时）新创造的工资额，你们才把‘全天工资等于1小时棉纱总卖价’，错当成了‘工人只花1小时就挣出了工资’！</p>\n<p>“要是你们以为，工人哪怕花了一星半点时间去重造或‘补回’棉花、机器的旧价值，那就大错特错了。只要他一边损耗着纺锭、一边把棉花纺成棉纱，棉花和纺锭损耗的原有价值就会自动转进棉纱。这靠的是‘纺纱’这项具体手艺的性质，而非额外多花工时。诚然，纺1小时比纺半小时转移的棉花旧价值多，但那只是因为1小时纺掉的棉花更多。可见，所谓‘倒数第二小时产工资、最后一小时产净利润’，无非是说：任取工作日开头或末尾的两小时，纺出的棉纱产品总价值都包含11½小时劳动（9½小时旧本钱加2小时新劳动），数额刚好等于工人干满一整天（11½小时）新创造的全部价值，也就是全天工资加全天净利润；你们抹掉里头自带的9½小时棉花机器老本不算，才错以为全天工资和利润是最后两小时变出来的。同样，所谓‘前5¾小时产工资、后5¾小时产净利润’，也只是说：前5¾小时的劳动你们付了钱，后5¾小时的劳动你们白拿不付钱（顺带一提，严格讲老板买的是工人的‘劳动力’而不是‘劳动’，这里姑且顺着你们老板圈的行话说‘给劳动付钱’）。先生们比一比付钱和白拿的工时，正好半天对半天，剩余价值率高达100%，这赚头已经够肥美了。</p>\n<p>“毫无疑问，要是你们把那些被你们只当成‘一双手’使唤的工人，每天从11½小时逼着干到13小时，并照你们一贯的做派把多出的1½小时全算作无偿剩余劳动，剩余劳动就会从5¾小时增至7¼小时；由于工资基数（5¾小时、合1万英镑）不变，剩余价值率只会从100%升到 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>126</mn><mfrac><mn>2</mn><mn>23</mn></mfrac><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">126\\frac{2}{23}\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">126</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">23</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mord\">%</span></span></span></span>，即净利润只多出约四分之一（从1万涨到约1.26万英镑）。你们竟指望加1½小时就让它飙上200%、实现所谓‘翻一番还不止’，未免想美事想疯了。反过来，人心真是古怪，尤其当心长在钱袋里时：你们若怕工时从11½小时缩到10½小时会让净利润全泡汤，又未免悲观得发狂。绝无此事！其他条件不变，剩余劳动只会从5¾小时降到4¾小时，剩余价值率仍有 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>82</mn><mfrac><mn>14</mn><mn>23</mn></mfrac><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">82\\frac{14}{23}\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\">82</span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">23</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">14</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mord\">%</span></span></span></span>，依然相当丰厚。至于那决定命运的‘最后一小时’，你们编出的恐怖神话，比狂热教派渲染世界末日还要邪乎，其实统统是‘一派胡言’。丢掉这一小时，既不会断送你们的‘净利润’，也绝不会像你们假惺惺担心的那样，害得被你们当原料一样消耗的男女童工丢了‘灵魂的纯洁’<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup>。</p>\n<p>“等将来属于你们自己的‘最后时刻’真正敲响丧钟时，可别忘了那位牛津教授。眼下恕不奉陪，但愿到‘另一个更美好的世界’再领教诸位的高论吧，告辞！”<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup></p>\n<p>西尼尔在1836年靠这项“大发现”吹响的“最后一小时”救命号角，到了1848年4月15日又被人重新吹响了：当时英国经济学界的头面权威之一詹姆斯·威尔逊，在《伦敦经济学家》杂志上发文围剿《十小时工作日法》，搬出来的还是这套老调。</p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>西尼尔上引小册子，第12—13页。跟眼下主题无关的奇谈怪论这里不展开：比如西尼尔居然说，工厂主把弥补机器磨损的折旧费，即填补一部分资本老本的钱，也算进利润里，管它叫“毛”利润还是“净”利润，反正是毛是净全往利润筐里装。至于他给的数字是真是假，这里也不细究。伦纳德·霍纳已在《致西尼尔先生的一封信》（1837年伦敦版）中证明，那些数字跟这套所谓“分析”一样不值一提。霍纳曾任1833年工厂调查委员会委员，此后一直任工厂视察员直至1859年，堪称铁面无私的工厂监察官，为英国工人阶级立下不朽功绩。他一生不仅要跟恨他入骨的工厂主斗，还得跟历届大臣斗；在那些大臣眼里，数一数工厂老板在下议院握有多少张“表决票”，远比数一数车间里那些被老板只当成“一双手”的工人每天熬多少工时重要得多。</p>\n<p>补充说明：撇开内容荒谬不谈，西尼尔的表述本身也一团浆糊。他本来顶多只能这样算全年比例：每天11½小时拆成23段“半小时”，把全年所有工作日的工时累加起来，全年总工时也可平分成23等份（每份等于每天半小时乘以全年工作天数），共生产11.5万英镑年产值，每份占年产值的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">1/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span></span></span></span>（5000英镑）。其中20份全年工时，占总产值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>20</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>100000</mn></mrow><annotation encoding=\"application/x-tex\">20/23 \\times 115000 = 100000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">20/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">100000</span></span></span></span> 英镑，用来抵预付资本老本；剩下3份占 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>15000</mn></mrow><annotation encoding=\"application/x-tex\">3/23 \\times 115000 = 15000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">3/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">15000</span></span></span></span> 英镑，算作毛利润；这3份里有1份占 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>5000</mn></mrow><annotation encoding=\"application/x-tex\">1/23 \\times 115000 = 5000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">1/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">5000</span></span></span></span> 英镑，用来补厂房和机器磨损；最后占年产值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">2/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2/23</span></span></span></span> 的2份产值份额（相当于全年每天各抽1小时累加的产值），即 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn><mo>×</mo><mn>115000</mn><mo>=</mo><mn>10000</mn></mrow><annotation encoding=\"application/x-tex\">2/23 \\times 115000 = 10000</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2/23</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">115000</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">10000</span></span></span></span> 英镑，才是全年净利润。可西尼尔在正文里，既把话写成好像单单一天里的每半小时就能产5000英镑，更把全年总产值里占 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">/</mi><mn>23</mn></mrow><annotation encoding=\"application/x-tex\">2/23</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2/23</span></span></span></span> 的那份净利润份额，硬生生偷换成了每天下班前最后两段“半小时”（最后一小时）才创造利润，仿佛前10½小时一分钱利润都不产、利润全挤在每天下班前最后一小时才冒出来似的！ <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>西尼尔这边刚“证明”，工厂主的净利润、英国棉纺织业的存亡，乃至英国的世界市场霸主地位，统统悬在“最后一个工作小时”上；安德鲁·尤尔博士那边又买一送一地“证明”，工厂里的童工和未满18岁的少年若没在车间“温暖纯洁的道德空气”里关满12小时，反而提前“一小时”被赶进冷酷轻浮的外部世界，就会因游手好闲和恶习断送灵魂得救的机会。</p>\n<p>1848年法定工时缩短后，工厂视察员们在半年一期的报告里，总爱拿这“决定命运的最后一小时”打趣工厂主。视察员豪厄尔在1855年5月31日的报告里引用西尼尔那段话挖苦道：“要是下面这番精明计算当真成立，那自1850年以来，联合王国的每家棉纺厂就一直在赔本经营了。”（《工厂视察员报告：截至1855年4月30日的半年》，第19页。）</p>\n<p>1848年十小时工作日法案送审议会期间，多塞特郡与萨默塞特郡之间的乡间亚麻纺纱厂老板，硬逼几名所谓“模范工人”递交反对请愿书，称：“请愿人身为父母，深信多给孩子一小时空闲只会让孩子道德败坏，因为游手好闲是一切恶习的开端。”1848年10月31日的工厂报告批驳道：“这些慈爱又有德行的父母，让孩子在怎样的亚麻纺纱车间干活呢？空气里弥漫着无数细碎粉尘和纤维，常人哪怕待上10分钟也难受至极；漫天亚麻粉尘无处可逃，眨眼就会塞满眼、耳、鼻、口，令人痛苦不堪。机器又像发高烧般飞转，逼得人时刻绷紧神经，手脚一刻不停地配合。孩子们扣除吃饭时间，每天整整10小时被死死拴在这样的环境和苦役上，干活比邻村农场雇工还久；却让父母把‘游手好闲’扣在自己孩子头上，未免太残忍了……这种拿‘游手好闲和恶习’说事的无情鬼话，必须斥为最虚伪的假道学、最无耻的伪善……约十二年前，有人顶着权威光环公开宣称工厂主的全部‘净利润’都来自‘最后一个工作小时’，少干一小时净利润就会消失，曾让部分公众大吃一惊。如今这部分公众若看到，关于‘最后一小时’神效的独创发现竟已升级到把‘道德’和‘利润’一网打尽，恐怕不敢相信自己的眼睛：只要把童工工时缩到整10小时，孩子的道德就会跟老板的净利润一块儿完蛋，因为两者都悬在那最后的、决定命运的一小时上！”（《工厂视察员报告》，1848年10月31日，第101页。）</p>\n<p>同一份报告接着晒出了这帮工厂主老爷的“道德”与“美德”：他们使尽花招、哄骗、利诱、恐吓乃至伪造签名，逼少数穷困潦倒的工人在请愿书上画押，再冒充整个行业、整个郡的民意塞给议会。</p>\n<p>最能看清当今所谓经济学“科学”水平的是：无论西尼尔本人（他后来积极支持工厂立法，这点值得称道），还是他前后的反对者，谁都没从理论上拆穿这项“独创发现”错在哪一步推理。反对者只会拿“工时缩短后工厂照样赚钱”的现实经验反驳，至于那笔账在理论上为什么错、病根在哪儿，对他们始终是个谜。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>不过，这位教授先生去曼彻斯特走这一趟，倒也真长了点见识！在这本《关于工厂法对棉纺织业影响的书信》里，工厂主的全部净收益，包括“利润”、“利息”，甚至“更多的东西”，全都指望工人那一小时白干的无偿劳动了！要知道，仅仅一年前，他在那本专为牛津大学生和受过教育的市侩庸人编写的《政治经济学大纲》里，为了反驳李嘉图“劳动时间决定价值”的理论，还宣称自己有了一项“大发现”：利润来自资本家本人的劳动，利息则来自资本家忍住不把本钱吃光花掉的所谓“节欲”；西尼尔专门搬出源于拉丁语的英文词 abstinence（常译作“节欲”，拉丁语词根本意只是“忍住不动、自我克制”）来包装这套说辞。这套鬼话本身并不新鲜，新鲜的只是“节欲”这块新招牌。德国经济学家罗雪尔按拉丁词源本意把它译成德语“克制”，还算准确；可他那些拉丁文底子较差、连词根都没搞明白的德国同行，像姓“客店老板”的维尔特、姓“乡长”的舒尔策之流〔译者注：指19世纪德国庸俗经济学家马克斯·维尔特与舒尔策-德里奇，马克思借两人姓氏的字面意思挖苦他们见识市侩粗浅〕以及其他呆头呆脑的庸人，却给它披上修道士的外衣，硬捧成了苦行僧式的“禁欲苦修”。 <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
   "headings": [],
   "sentences": [
     {
       "id": "ch07-s03-n0001",
       "index": 0,
       "paragraphIndex": 0,
-      "text": "1836年的一个晴朗早晨，拿骚·W·西尼尔从牛津被召到曼彻斯特。"
+      "text": "上一节说过，把产品价值的各部分硬套到工作日的各个时段上，就会闹出“只有最后一小时才创造利润”的笑话。"
     },
     {
       "id": "ch07-s03-n0002",
       "index": 1,
       "paragraphIndex": 0,
-      "text": "这位教授以经济学问和优美文风闻名，堪称英国经济学家中的“克劳伦”。"
+      "text": "1836年的一个晴朗早晨，这一幕真在英国上演了。"
     },
     {
       "id": "ch07-s03-n0003",
       "index": 2,
       "paragraphIndex": 0,
-      "text": "这一次，他不是来教授政治经济学，而是来学习它。"
+      "text": "牛津大学教授拿骚·W·西尼尔奉召赶往棉纺织业重镇曼彻斯特。"
     },
     {
       "id": "ch07-s03-n0004",
       "index": 3,
       "paragraphIndex": 0,
-      "text": "工厂主选中他充当辩护士，反对刚颁布的工厂法，也反对要求进一步实行十小时工作日的运动。"
+      "text": "他凭着所谓“经济学问”和“漂亮文风”名噪一时，活脱脱是英国经济学家里的“克劳伦”〔译者注：19世纪德国通俗言情小说家，文风甜腻媚俗，此处讽刺西尼尔浮华讨巧〕。"
     },
     {
       "id": "ch07-s03-n0005",
       "index": 4,
       "paragraphIndex": 0,
-      "text": "他们凭惯有的实际眼光看出，这位教授“还很需要加工一番”，于是把他请到曼彻斯特。"
+      "text": "这一回，他不是留在牛津教政治经济学，而是去曼彻斯特向工厂主学政治经济学。"
     },
     {
       "id": "ch07-s03-n0006",
       "index": 5,
       "paragraphIndex": 0,
-      "text": "西尼尔后来把工厂主给他上的课写进一本小册子，题为《关于工厂法对棉纺业影响的书信》，1837年在伦敦出版。"
+      "text": "工厂主挑中他充当雇佣打手，迎战刚颁布的《工厂法》和更进一步的“十小时工作日运动”。"
     },
     {
       "id": "ch07-s03-n0007",
       "index": 6,
       "paragraphIndex": 0,
-      "text": "其中有这样一段发人深省的话："
+      "text": "老板们凭一贯老辣的实务眼光看出，教授先生“还很欠一道精加工”，便特意传他到曼彻斯特当面调教。"
     },
     {
       "id": "ch07-s03-n0008",
       "index": 7,
-      "paragraphIndex": 1,
-      "text": "“按现行法律，任何雇用18岁以下人员的工厂，每天都不能工作超过11½小时。"
+      "paragraphIndex": 0,
+      "text": "教授听完老板们上的课，回去便润色成一本小册子，题为《关于工厂法对棉纺织业影响的书信》，1837年在伦敦出版。"
     },
     {
       "id": "ch07-s03-n0009",
       "index": 8,
-      "paragraphIndex": 1,
-      "text": "也就是说，一周头5天每天工作12小时，星期六工作9小时。"
+      "paragraphIndex": 0,
+      "text": "书中能读到下面这段堪称奇文的“妙论”："
     },
     {
       "id": "ch07-s03-n0010",
       "index": 9,
       "paragraphIndex": 1,
-      "text": "下面的分析（！）"
+      "text": "“按现行法律，雇用未满18岁人员的工厂，平均每天工作不得超过11½小时，即前5天每天12小时，星期六9小时。"
     },
     {
       "id": "ch07-s03-n0011",
       "index": 10,
       "paragraphIndex": 1,
-      "text": "将说明，在这样的工厂里，全部净利润都来自最后一小时。"
+      "text": "下面的分析（！）"
     },
     {
       "id": "ch07-s03-n0012",
       "index": 11,
       "paragraphIndex": 1,
-      "text": "某工厂主投入10万英镑，其中8万用于厂房和机器，2万用于原料和工资。"
+      "text": "表明，这类工厂的全部净利润都来自最后一小时。"
     },
     {
       "id": "ch07-s03-n0013",
       "index": 12,
       "paragraphIndex": 1,
-      "text": "假定资本每年周转一次，毛利润率为15%，工厂每年就必须生产价值11.5万英镑的商品……每天有23个半小时，每个半小时都生产这11.5万英镑的 23分之1，也就是5000英镑。"
+      "text": "假定工厂主投入10万英镑，8万用于厂房和机器，2万用于原料和工资。"
     },
     {
       "id": "ch07-s03-n0014",
       "index": 13,
       "paragraphIndex": 1,
-      "text": "总额的 23分之20，即10万英镑，只补回资本。"
+      "text": "假定资本每年周转一次，毛利润率15%，工厂全年须生产总值11.5万英镑的商品……把每天11½小时拆成23段‘半小时’，每段‘半小时’都生产这11.5万英镑的 115分之5，即 23分之1，合5000英镑。"
     },
     {
       "id": "ch07-s03-n0015",
       "index": 14,
       "paragraphIndex": 1,
-      "text": "在1.5万英镑毛利润（！）"
+      "text": "在构成全部11.5万英镑的 23分之23 中，23分之20（11.5万里的10万英镑）只够补回投入的资本；在1.5万英镑毛利润（！）"
     },
     {
       "id": "ch07-s03-n0016",
       "index": 15,
       "paragraphIndex": 1,
-      "text": "中，还有 23分之1，即5000英镑，用来补偿厂房和机器的磨损。"
+      "text": "中，又有 23分之1（5000英镑）用来弥补厂房和机器磨损。"
     },
     {
       "id": "ch07-s03-n0017",
       "index": 16,
       "paragraphIndex": 1,
-      "text": "剩下的 23分之2，也就是每天最后两个半小时，生产出10%的净利润。"
+      "text": "剩下的 23分之2，也就是每天最后两段‘半小时’（合计最后一小时），才生产出10%的净利润。"
     },
     {
       "id": "ch07-s03-n0018",
       "index": 17,
       "paragraphIndex": 1,
-      "text": "因此，在价格不变时，如果工厂每天能工作13小时而不是11½小时，只需给流动资本增加大约2600英镑，净利润就会增加一倍以上。"
+      "text": "因此，价格不变时，若允许工厂每天干13小时而非11½小时，只需给流动资本追加约2600英镑，净利润就会翻一番还不止。"
     },
     {
       "id": "ch07-s03-n0019",
       "index": 18,
       "paragraphIndex": 1,
-      "text": "反过来，如果每天少工作1小时，净利润就会消失。"
+      "text": "反过来，每天少干1小时，净利润就会消失；少干1½小时，连毛利润也会化为乌有。”"
     },
     {
       "id": "ch07-s03-n0020",
       "index": 19,
-      "paragraphIndex": 1,
-      "text": "少工作1½小时，连毛利润也会消失。”"
+      "paragraphIndex": 2,
+      "text": "教授先生竟管这叫“分析”！"
     },
     {
       "id": "ch07-s03-n0021",
       "index": 20,
       "paragraphIndex": 2,
-      "text": "教授先生竟把这叫作“分析”！"
+      "text": "要是他真信了工厂主的哭穷，以为工人一天里绝大部分时间都白费在补回厂房、机器、棉花、煤炭等本钱上，那就根本不必分析，只需顺着老板的歪理回一句：“先生们！"
     },
     {
       "id": "ch07-s03-n0022",
       "index": 21,
       "paragraphIndex": 2,
-      "text": "如果他相信工厂主的哀叹，认为工人把一天中最宝贵的时间都浪费在补回厂房、机器、棉花、煤等的价值上，那就根本不用分析。"
+      "text": "照你们‘前10½小时的产出一分钱利润都不带、只够一比一补回本钱消耗’的说法，若每天改干10小时而非11½小时，其他条件不变，每天少开机1½小时，棉花、煤炭和机器磨损也会少耗1½小时。"
     },
     {
       "id": "ch07-s03-n0023",
       "index": 22,
       "paragraphIndex": 2,
-      "text": "他只要这样回答：“先生们！"
+      "text": "工人自然不用再花那1½小时替你们‘补本钱’：省下的本钱消耗跟少掉的‘补本产出’刚好两抵，产净利润的那‘最后一小时’照样还在（无非从第11½小时前移到了第10小时），你们不亏也不赚！"
     },
     {
       "id": "ch07-s03-n0024",
       "index": 23,
       "paragraphIndex": 2,
-      "text": "如果每天工作10小时而不是11½小时，其他条件不变，你们每天消耗的棉花、机器等也会减少1½小时。"
+      "text": "工人今后不过每天少‘白费’1½小时替你们补预付资本罢了。”"
     },
     {
       "id": "ch07-s03-n0025",
       "index": 24,
       "paragraphIndex": 2,
-      "text": "你们得到的补偿正好抵消损失。"
+      "text": "反过来，要是他没盲从老板的一面之词，觉得身为专家真要分析“净利润与工作日长短的关系”，首先就该请老板们别把厂房、机器、原料和劳动搅成一锅粥，而要把厂房、机器、原料等不变资本归在一边，把预付工资的资本单列在另一边。"
     },
     {
       "id": "ch07-s03-n0026",
       "index": 25,
       "paragraphIndex": 2,
-      "text": "工人今后不过是少花1½小时替你们补回预付资本价值。”"
+      "text": "分清之后，假定那2万英镑里原料和工资各占1万；按老板每半小时产5000英镑的排法，把厂房、机器、磨损和原料共9.5万英镑全都归拢到前9½小时，那么紧挨最后一小时的倒数第二小时（两段“半小时”，共1小时）补回1万英镑工资，最后一小时生产1万英镑净利润。"
     },
     {
       "id": "ch07-s03-n0027",
       "index": 26,
       "paragraphIndex": 2,
-      "text": "如果他不肯照单全收，认为自己作为专家确实需要分析，那么这个问题只涉及净利润同工作日长度的关系，他首先就该要求工厂主不要把厂房和机器、原料、劳动混在一起。"
+      "text": "接下来分析家就该这样推算："
     },
     {
       "id": "ch07-s03-n0028",
       "index": 27,
-      "paragraphIndex": 2,
-      "text": "他们应当把厂房、机器、原料等包含的不变资本列在一边，把预付工资的资本列在另一边。"
+      "paragraphIndex": 3,
+      "text": "“照你们这样排账，工人在倒数第二小时挣出全天工资，在最后一小时挣出剩余价值，即全天净利润。"
     },
     {
       "id": "ch07-s03-n0029",
       "index": 28,
-      "paragraphIndex": 2,
-      "text": "如果按工厂主的账，工人在两个半小时，也就是一小时内补回工资，分析就应当这样继续："
+      "paragraphIndex": 3,
+      "text": "既然同样干1小时产出的价值相等，那就说明按你们自己的账，工人全天的工资和你们全天的净利润数额完全相等。"
     },
     {
       "id": "ch07-s03-n0030",
       "index": 29,
       "paragraphIndex": 3,
-      "text": "“照你们的说法，工人在倒数第二小时生产出自己的工资，在最后一小时生产出你们的剩余价值，也就是净利润。"
+      "text": "再看：工人只有当下亲手干活付出劳动，才创造新价值，劳动量用劳动时间衡量；至于棉花和机器原有的旧价值，只是纺纱时顺带转移进棉纱，根本不占工人创造新价值的时间。"
     },
     {
       "id": "ch07-s03-n0031",
       "index": 30,
       "paragraphIndex": 3,
-      "text": "相同时间内生产的价值相同，所以倒数第二小时的产品价值必然等于最后一小时。"
+      "text": "工人每天干满11½小时新创造的全部价值，就只分给工资和净利润这两块，整天再没干别的事。"
     },
     {
       "id": "ch07-s03-n0032",
       "index": 31,
       "paragraphIndex": 3,
-      "text": "工人只有付出劳动才创造价值，劳动量则用劳动时间来衡量。"
+      "text": "既然工资和净利润数额相等，他显然是用5¾小时创造工资，再用另外5¾小时创造你们的净利润。"
     },
     {
       "id": "ch07-s03-n0033",
       "index": 32,
       "paragraphIndex": 3,
-      "text": "据你们说，他每天劳动11½小时。"
+      "text": "把两边对起来看：‘全天工资加全天净利润’正是工人11½小时新创造的全部价值（代表11½小时劳动）；而照你们的账，2小时纺出的棉纱成品总价值（连同里头的棉花机器老本）刚好也等于‘全天工资加全天净利润’，可见这2小时棉纱的产品总价值也包含11½小时劳动；拆开看，倒数第二小时和最后一小时纺出的棉纱，各自的产品总价值都包含5¾小时劳动。"
     },
     {
       "id": "ch07-s03-n0034",
       "index": 33,
-      "paragraphIndex": 3,
-      "text": "其中一部分用来生产或补回工资，另一部分用来生产你们的净利润，此外什么也没有做。"
+      "paragraphIndex": 4,
+      "text": "“现在到了最容易绕晕的关节，请留神！"
     },
     {
       "id": "ch07-s03-n0035",
       "index": 34,
-      "paragraphIndex": 3,
-      "text": "既然他的工资同他提供的剩余价值相等，他显然用5¾小时生产工资，再用5¾小时生产你们的净利润。"
+      "paragraphIndex": 4,
+      "text": "倒数第二小时只是寻常一小时，跟第一小时毫无二致，不多一分，不少一秒。"
     },
     {
       "id": "ch07-s03-n0036",
       "index": 35,
-      "paragraphIndex": 3,
-      "text": "两小时纱产品的价值既然等于工资与净利润之和，就必须包含11½小时劳动。"
+      "paragraphIndex": 4,
+      "text": "纺纱工怎么能在1小时里生产出包含5¾小时劳动的棉纱产品总价值呢？"
     },
     {
       "id": "ch07-s03-n0037",
       "index": 36,
-      "paragraphIndex": 3,
-      "text": "因此，倒数第二小时的产品包含5¾小时劳动，最后一小时的产品也一样。"
+      "paragraphIndex": 4,
+      "text": "其实毫无奇迹。"
     },
     {
       "id": "ch07-s03-n0038",
       "index": 37,
-      "paragraphIndex": 3,
-      "text": "现在到了关键处，请注意！"
+      "paragraphIndex": 4,
+      "text": "他1小时只纺出一定数量的棉纱；这批棉纱的产品总价值虽由5¾小时劳动衡量，其中4¾小时却不用他再动手，早已凝结在这1小时消耗的棉花和机器磨损等生产资料里，他自己新添的只有 4分之4 小时，即整1小时劳动。"
     },
     {
       "id": "ch07-s03-n0039",
       "index": 38,
-      "paragraphIndex": 3,
-      "text": "倒数第二小时不过是普通的一小时，同第一小时不多不少。"
+      "paragraphIndex": 4,
+      "text": "可见，工人用5¾小时新创造的价值（全天工资），恰好等于1小时棉纱的产品总价值（4¾小时旧本钱加1小时新劳动），半点妖术也没有。"
     },
     {
       "id": "ch07-s03-n0040",
       "index": 39,
-      "paragraphIndex": 3,
-      "text": "那么，工人怎样能在一小时内生产出包含5¾小时劳动的纱呢？"
+      "paragraphIndex": 4,
+      "text": "正因为1小时棉纱成品的总卖价刚好撞上了工人半天（5¾小时）新创造的工资额，你们才把‘全天工资等于1小时棉纱总卖价’，错当成了‘工人只花1小时就挣出了工资’！"
     },
     {
       "id": "ch07-s03-n0041",
       "index": 40,
-      "paragraphIndex": 3,
-      "text": "他当然没有创造这种奇迹。"
+      "paragraphIndex": 5,
+      "text": "“要是你们以为，工人哪怕花了一星半点时间去重造或‘补回’棉花、机器的旧价值，那就大错特错了。"
     },
     {
       "id": "ch07-s03-n0042",
       "index": 41,
-      "paragraphIndex": 3,
-      "text": "一小时内，他生产的使用价值只是一宗确定数量的纱。"
+      "paragraphIndex": 5,
+      "text": "只要他一边损耗着纺锭、一边把棉花纺成棉纱，棉花和纺锭损耗的原有价值就会自动转进棉纱。"
     },
     {
       "id": "ch07-s03-n0043",
       "index": 42,
-      "paragraphIndex": 3,
-      "text": "这些纱的价值包含5¾小时劳动，其中4¾小时早已包含在这一小时所消耗的棉花、机器等生产资料中，工人自己只新增加1小时。"
+      "paragraphIndex": 5,
+      "text": "这靠的是‘纺纱’这项具体手艺的性质，而非额外多花工时。"
     },
     {
       "id": "ch07-s03-n0044",
       "index": 43,
-      "paragraphIndex": 3,
-      "text": "工资价值由工人用5¾小时创造，而一小时纱产品的总价值也包含5¾小时劳动。"
+      "paragraphIndex": 5,
+      "text": "诚然，纺1小时比纺半小时转移的棉花旧价值多，但那只是因为1小时纺掉的棉花更多。"
     },
     {
       "id": "ch07-s03-n0045",
       "index": 44,
-      "paragraphIndex": 3,
-      "text": "因此，他在5¾小时内新创造的价值，等于一小时纱产品的总价值，并没有任何魔法。"
+      "paragraphIndex": 5,
+      "text": "可见，所谓‘倒数第二小时产工资、最后一小时产净利润’，无非是说：任取工作日开头或末尾的两小时，纺出的棉纱产品总价值都包含11½小时劳动（9½小时旧本钱加2小时新劳动），数额刚好等于工人干满一整天（11½小时）新创造的全部价值，也就是全天工资加全天净利润；你们抹掉里头自带的9½小时棉花机器老本不算，才错以为全天工资和利润是最后两小时变出来的。"
     },
     {
       "id": "ch07-s03-n0046",
       "index": 45,
-      "paragraphIndex": 4,
-      "text": "“如果你们以为，工人在工作日中哪怕花了一丁点时间去再生产或‘补回’棉花、机器等的价值，那就完全错了。"
+      "paragraphIndex": 5,
+      "text": "同样，所谓‘前5¾小时产工资、后5¾小时产净利润’，也只是说：前5¾小时的劳动你们付了钱，后5¾小时的劳动你们白拿不付钱（顺带一提，严格讲老板买的是工人的‘劳动力’而不是‘劳动’，这里姑且顺着你们老板圈的行话说‘给劳动付钱’）。"
     },
     {
       "id": "ch07-s03-n0047",
       "index": 46,
-      "paragraphIndex": 4,
-      "text": "他的劳动把棉花和纺锭变成纱。"
+      "paragraphIndex": 5,
+      "text": "先生们比一比付钱和白拿的工时，正好半天对半天，剩余价值率高达100%，这赚头已经够肥美了。"
     },
     {
       "id": "ch07-s03-n0048",
       "index": 47,
-      "paragraphIndex": 4,
-      "text": "正因为他在纺纱，棉花和纺锭原有的价值自然转移到纱上。"
+      "paragraphIndex": 6,
+      "text": "“毫无疑问，要是你们把那些被你们只当成‘一双手’使唤的工人，每天从11½小时逼着干到13小时，并照你们一贯的做派把多出的1½小时全算作无偿剩余劳动，剩余劳动就会从5¾小时增至7¼小时；由于工资基数（5¾小时、合1万英镑）不变，剩余价值率只会从100%升到 12623分之2百分号，即净利润只多出约四分之一（从1万涨到约1.26万英镑）。"
     },
     {
       "id": "ch07-s03-n0049",
       "index": 48,
-      "paragraphIndex": 4,
-      "text": "这取决于他的劳动是什么性质，不取决于他付出了多少劳动。"
+      "paragraphIndex": 6,
+      "text": "你们竟指望加1½小时就让它飙上200%、实现所谓‘翻一番还不止’，未免想美事想疯了。"
     },
     {
       "id": "ch07-s03-n0050",
       "index": 49,
-      "paragraphIndex": 4,
-      "text": "他一小时转移到纱上的棉花等价值，当然比半小时更多，但这只是因为一小时加工的棉花比半小时更多。"
+      "paragraphIndex": 6,
+      "text": "反过来，人心真是古怪，尤其当心长在钱袋里时：你们若怕工时从11½小时缩到10½小时会让净利润全泡汤，又未免悲观得发狂。"
     },
     {
       "id": "ch07-s03-n0051",
       "index": 50,
-      "paragraphIndex": 4,
-      "text": "所以，你们所谓工人在倒数第二小时生产工资、在最后一小时生产净利润，意思不过是：无论取工作日开头还是末尾的两小时，这两小时生产的纱都包含11½小时劳动，恰好等于整个工作日的时数。"
+      "paragraphIndex": 6,
+      "text": "绝无此事！"
     },
     {
       "id": "ch07-s03-n0052",
       "index": 51,
-      "paragraphIndex": 4,
-      "text": "你们所谓工人在头5¾小时生产工资、后5¾小时生产净利润，也只表示：你们支付了前5¾小时，却没有支付后5¾小时。"
+      "paragraphIndex": 6,
+      "text": "其他条件不变，剩余劳动只会从5¾小时降到4¾小时，剩余价值率仍有 8223分之14百分号，依然相当丰厚。"
     },
     {
       "id": "ch07-s03-n0053",
       "index": 52,
-      "paragraphIndex": 4,
-      "text": "我这里为了沿用你们的行话，说的是‘为劳动付钱’，而不是‘为劳动力付钱’。"
+      "paragraphIndex": 6,
+      "text": "至于那决定命运的‘最后一小时’，你们编出的恐怖神话，比狂热教派渲染世界末日还要邪乎，其实统统是‘一派胡言’。"
     },
     {
       "id": "ch07-s03-n0054",
       "index": 53,
-      "paragraphIndex": 4,
-      "text": "先生们，只要比较你们支付的劳动时间和没有支付的劳动时间，就会发现两者是半天对半天，比例为100%。"
+      "paragraphIndex": 6,
+      "text": "丢掉这一小时，既不会断送你们的‘净利润’，也绝不会像你们假惺惺担心的那样，害得被你们当原料一样消耗的男女童工丢了‘灵魂的纯洁’。"
     },
     {
       "id": "ch07-s03-n0055",
       "index": 54,
-      "paragraphIndex": 4,
-      "text": "这当然也是个相当可观的百分比。"
+      "paragraphIndex": 7,
+      "text": "“等将来属于你们自己的‘最后时刻’真正敲响丧钟时，可别忘了那位牛津教授。"
     },
     {
       "id": "ch07-s03-n0056",
       "index": 55,
-      "paragraphIndex": 5,
-      "text": "“毫无疑问，如果你们把那些‘人手’每天从11½小时压榨到13小时，并且把多出的1½小时全部变成剩余劳动——这倒很符合你们的作风——剩余劳动就会从5¾小时增至7¼小时，剩余价值率也会从100%升至 12623分之2百分号。"
+      "paragraphIndex": 7,
+      "text": "眼下恕不奉陪，但愿到‘另一个更美好的世界’再领教诸位的高论吧，告辞！”"
     },
     {
       "id": "ch07-s03-n0057",
       "index": 56,
-      "paragraphIndex": 5,
-      "text": "但你们若指望增加1½小时就能让它从100%升到200%，甚至‘增加一倍以上’，未免乐观得发狂。"
-    },
-    {
-      "id": "ch07-s03-n0058",
-      "index": 57,
-      "paragraphIndex": 5,
-      "text": "反过来，人心真是奇怪，尤其当人的心长在钱袋里时。"
-    },
-    {
-      "id": "ch07-s03-n0059",
-      "index": 58,
-      "paragraphIndex": 5,
-      "text": "你们若害怕把工作日从11½小时缩短到10½小时会使全部净利润化为乌有，又未免悲观得发狂。"
-    },
-    {
-      "id": "ch07-s03-n0060",
-      "index": 59,
-      "paragraphIndex": 5,
-      "text": "绝不会。"
-    },
-    {
-      "id": "ch07-s03-n0061",
-      "index": 60,
-      "paragraphIndex": 5,
-      "text": "其他条件不变，剩余劳动会从5¾小时降到4¾小时，剩余价值率仍有 8223分之14百分号，依然十分可观。"
-    },
-    {
-      "id": "ch07-s03-n0062",
-      "index": 61,
-      "paragraphIndex": 5,
-      "text": "至于那‘决定命运的最后一小时’，你们为它编的故事比千年王国论者预言世界末日还多，其实‘全是胡扯’。"
-    },
-    {
-      "id": "ch07-s03-n0063",
-      "index": 62,
-      "paragraphIndex": 5,
-      "text": "失去这一小时，既不会让你们失去‘净利润’，也不会让你们雇用的男童女童失去‘灵魂的纯洁’。”"
-    },
-    {
-      "id": "ch07-s03-n0064",
-      "index": 63,
-      "paragraphIndex": 6,
-      "text": "“等你们的‘最后时刻’真的到来时，别忘了那位牛津教授。"
-    },
-    {
-      "id": "ch07-s03-n0065",
-      "index": 64,
-      "paragraphIndex": 6,
-      "text": "至于现在，愿我们在一个更美好的世界里再多相处。"
-    },
-    {
-      "id": "ch07-s03-n0066",
-      "index": 65,
-      "paragraphIndex": 6,
-      "text": "再见！”"
-    },
-    {
-      "id": "ch07-s03-n0067",
-      "index": 66,
-      "paragraphIndex": 6,
-      "text": "西尼尔在 1836 年提出的“最后一小时”论，后来又在 1848 年 4 月 15 日被詹姆斯·威尔逊重新吹响，用来反对十小时法案。"
-    },
-    {
-      "id": "ch07-s03-n0068",
-      "index": 67,
-      "paragraphIndex": 6,
-      "text": "威尔逊是当时经济学界的一位显要人物，这篇文章刊登在《伦敦经济学家》上。"
+      "paragraphIndex": 8,
+      "text": "西尼尔在1836年靠这项“大发现”吹响的“最后一小时”救命号角，到了1848年4月15日又被人重新吹响了：当时英国经济学界的头面权威之一詹姆斯·威尔逊，在《伦敦经济学家》杂志上发文围剿《十小时工作日法》，搬出来的还是这套老调。"
     }
-  ],
-  "audioManifestPath": "/audio/ch07-s03-v1-audio-55a218d6b186/manifest.json"
+  ]
 }

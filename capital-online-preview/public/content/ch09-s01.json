@@ -1,798 +1,611 @@
 {
   "unitId": "ch09-s01",
   "chapterId": "ch09",
-  "versionId": "ch09-s01-v1",
-  "translationSha256": "0576d12ea4c0e05a9f5ed5a40394aedeb038c0d25517b6567834113767221073",
+  "versionId": "ch09-s01-v2",
+  "translationSha256": "ff37d73fdd96d85848aad9984f543633d4141c6522377c7741b96d3b26e96d26",
   "title": "剩余价值率和剩余价值量",
-  "html": "<p>本章继续采用前面的假定：劳动力的价值保持不变。也就是说，工人每天维持和再生产自己劳动力所需的劳动时间，是一个已经给定的固定量。</p>\n<p>在这个前提下，只要知道剩余价值率，就能知道一名工人在一定时期内给资本家生产多少剩余价值。例如，假定工人每天为补偿自身劳动力价值而劳动 6 小时，这 6 小时体现在 3 先令黄金中，等于 1 塔勒。那么，1 塔勒就是一份劳动力的日价值，也是资本家每天购买这份劳动力所预付的资本。如果剩余价值率是 100%，这 1 塔勒可变资本每天就会产生 1 塔勒剩余价值。换成劳动时间来说，就是工人完成 6 小时必要劳动以后，再提供 6 小时剩余劳动。</p>\n<p>不过，资本家通常会同时雇用许多工人。可变资本就是他购买全部这些劳动力所支付的价值总额，因此等于一份劳动力的平均价值乘以工人人数。在劳动力价值不变时，可变资本会随着同时雇用的工人人数按同一比例变化。假如一份劳动力每天价值 1 塔勒，那么每天雇用 100 人就要预付 100 塔勒，雇用 n 人就要预付 n 塔勒。</p>\n<p>道理同样适用于剩余价值。如果 1 塔勒可变资本每天产生 1 塔勒剩余价值，那么 100 塔勒每天产生 100 塔勒，n 塔勒每天产生 n 塔勒。一名工人每天生产的剩余价值乘以工人人数，就是资本家每天得到的剩余价值总量。前面又已经说明，在劳动力价值不变时，一名工人生产多少剩余价值取决于剩余价值率。因此可以得到第一条规律：剩余价值总量等于预付的可变资本乘以剩余价值率。换一种说法，它同时取决于两个因素：同一个资本家雇用了多少工人，以及每一份劳动力受到多大程度的榨取。</p>\n<p>为了把这条规律写成公式，先统一计算期间：以下各量都按同一段时间计算，本例按一天计算。然后约定几个符号：M 表示这段时间内的剩余价值总量，m 表示一名工人平均每天生产的剩余价值，v 表示每天购买一份劳动力所预付的可变资本，V 表示这一天预付的可变资本总额，k 表示一份平均劳动力每天的价值，a′ 表示同一工作日内的剩余劳动时间，a 表示同一工作日内的必要劳动时间，n 表示雇用的工人人数。</p>\n<p>在这里，v 和 k 指的是同一笔价值，V 则等于 k 乘以 n。一名工人的剩余价值率，既可以写成 <code>m ÷ v</code>，也可以写成 <code>a′ ÷ a</code>。所以，剩余价值总量有两种算法：</p>\n<p><code>M = (m ÷ v) × V</code></p>\n<p><code>M = k × (a′ ÷ a) × n</code></p>\n<p>这里始终假定，一份平均劳动力的价值保持不变，资本家雇用的不同工人也都可以按平均工人来计算。有些例外情况下，剩余价值总量不会同工人人数按同一比例增长，但这时劳动力价值也不再是固定的。</p>\n<p>由此可见，要生产一定总量的剩余价值，一个因素减少，可以由另一个因素增加来补偿。假如可变资本减少，而剩余价值率相应提高到足以补回这部分减少，剩余价值总量就不变。仍用前面的假定来计算：资本家要想每天雇用 100 名工人，必须预付 100 塔勒。剩余价值率如果是 50%，这 100 塔勒可变资本每天产生 50 塔勒剩余价值，也就是 100 名工人各提供 3 小时剩余劳动。现在把剩余价值率提高一倍，也就是把工作日从 6 小时必要劳动加 3 小时剩余劳动，延长为 6 小时必要劳动加 6 小时剩余劳动。即使可变资本减半到 50 塔勒，只雇用 50 名工人，每天仍会产生 50 塔勒剩余价值，也就是 50 名工人各提供 6 小时剩余劳动。因此，可变资本减少，可以由提高劳动力受榨取的程度来补偿。比如可变资本减半，就要把剩余价值率提高一倍。换成工人人数来说，少雇一些人，可以用延长工作日、增加每人提供的剩余劳动来补偿。在一定范围内，资本能够榨取多少劳动，并不取决于市场上有多少工人可供雇用。<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup> 反过来，如果剩余价值率下降，只要相应增加可变资本或工人人数，补足少掉的部分，剩余价值总量也可以保持不变。</p>\n<p>不过，用提高剩余价值率或延长工作日来弥补工人人数和可变资本的减少，有一道不可能跨越的界限。无论劳动力价值是多少，无论工人每天维持自身需要劳动 2 小时还是 10 小时，一个人一天能创造的价值都必然少于 24 小时劳动所创造的价值。假定 24 小时劳动表现为 12 先令，也就是 4 塔勒，那么一名工人每天创造的价值一定少于 4 塔勒。仍假定工人每天需要劳动 6 小时来补偿劳动力价值。500 塔勒可变资本雇用 500 名工人，实行 12 小时工作日，剩余价值率为 100%，每天就产生 500 塔勒剩余价值，也就是 500 人各提供 6 小时剩余劳动。如果把可变资本降到 100 塔勒，只雇用 100 名工人，同时把工作日延长到 18 小时，使剩余价值率提高到 200%，每天也只能产生 200 塔勒剩余价值，也就是 100 人各提供 12 小时剩余劳动。这 100 人还在必要劳动时间中新创造了 100 塔勒，用来补回预付的可变资本。加上这部分价值，他们当天新创造的价值总额是 300 塔勒，而且永远不可能达到 400 塔勒，也就是 100 人每人劳动满 24 小时所创造的价值。平均工作日受人的身体条件限制，必然短于 24 小时。这便给可变资本的减少能够由剩余价值率提高补偿到什么程度，规定了绝对上限，也给工人人数的减少能够由榨取程度提高补偿到什么程度，规定了绝对上限。这是第二条规律。它能解释后面将要分析的一种矛盾：资本总想尽量少雇工人、尽量减少转化为劳动力的可变资本，同时又想生产尽可能多的剩余价值。反过来，如果工人人数或可变资本虽然增加，却仍不足以抵消剩余价值率的下降，剩余价值总量就会减少。</p>\n<p>剩余价值总量由剩余价值率和预付可变资本共同决定，由此可以得出第三条规律。假定剩余价值率、劳动力价值和必要劳动时间都不变，可变资本越多，生产出的新价值和剩余价值就越多。工作日及其中的必要劳动时间既然已经给定，一个资本家能生产多少新价值和剩余价值，就只取决于他推动了多少劳动。按照这些假定，劳动总量取决于他雇用了多少工人，而工人人数又取决于他预付了多少可变资本。因此，在剩余价值率和劳动力价值不变时，剩余价值总量同预付可变资本成正比。我们知道，资本家把资本分成两部分。一部分用于购买生产资料，是不变资本。另一部分用于购买活劳动力，是可变资本。采用同一种生产方式时，不同行业的不变资本和可变资本比例不同。同一行业的技术基础和生产组织发生变化，这个比例也会改变。但无论一笔资本怎样分成这两部分，无论可变资本与不变资本之比是 1∶2、1∶10 还是 1∶x，都不会改变刚才的规律。原因是，不变资本的价值虽然会重新出现在产品价值中，却不会进入生产过程中新增的价值。使用 1,000 名纺纱工，当然比使用 100 名需要更多原料、纺锭和其他生产资料。不过，这些新增生产资料的价值无论高低、增减或保持不变，都不影响使用它们的劳动力怎样创造新价值。因此，第三条规律可以写成：在劳动力价值和受榨取程度相同时，不同资本生产的新价值和剩余价值总量，同各自的可变资本成正比，也就是同它们转化为活劳动力的资本部分成正比。</p>\n<p>这条规律显然同日常看到的现象相矛盾。人人都知道，按总资本的比例计算，棉纺厂使用的不变资本很多、可变资本很少，可它得到的利润或剩余价值并不比使用较多可变资本、较少不变资本的面包房低。要解释这个表面矛盾，还需要补上许多中间环节。初等代数也要经过若干步骤，才能说明 <code>0 ÷ 0</code> 可以表示一个实际的量。古典经济学虽然从未明确写出这条规律，却本能地坚持它，因为它是价值规律的必然结果。古典经济学用强行抽象的办法，试图使这条规律避开表面现象中的矛盾。以后会看到，<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup>李嘉图学派怎样在这块绊脚石上跌倒。庸俗经济学“确实什么也没有学到”，却在这里和其他地方一样，拿表面现象反对支配现象的规律。它不赞成斯宾诺莎，反而相信“无知就是充分的理由”。</p>\n<p>一个社会的总资本每天推动的全部劳动，可以看成一个总工作日。例如，社会有 100 万名工人，每人平均每天劳动 10 小时，那么社会总工作日就是 1,000 万小时。如果平均工作日的长度已经给定，无论这道界限来自身体条件还是社会规定，增加剩余价值总量的唯一办法就是增加工人人数，也就是扩大工人人口。在这个条件下，可供资本使用的工人人口能增加到多少，就给社会总资本能够生产的剩余价值规定了数学上限。反过来，如果工人人口规模已经给定，剩余价值的上限就取决于工作日最多能够延长到什么程度。<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup> 下一章会看到，这条规律只适用于我们到目前为止所分析的这种剩余价值生产方式。</p>\n<p>前面的分析还说明，不是任何一笔钱或价值都能变成资本。要完成这种转变，个人手中至少要有一定数量的钱或交换价值。可变资本的最低限度，是购买一份劳动力的费用，这份劳动力全年每天都被用来生产剩余价值。假如工人拥有自己的生产资料，并且只求维持普通工人的生活，那么他每天只要劳动足以再生产生活资料的时间，例如 8 小时，也只需要供 8 小时劳动使用的生产资料。资本家却要让工人在这 8 小时以外再劳动 4 小时，因此还要购买供这 4 小时使用的生产资料。按照这个例子，每名工人每天提供 4 小时剩余劳动。资本家必须至少雇用两名工人，才能仅靠每天占有的剩余劳动维持一名普通工人的生活。如果他想过得比普通工人好一倍，同时还把得到的剩余价值拿出一半重新转化为资本，那就得雇用 8 名工人，并把预付资本提高到最初购买一份劳动力所需最低资本的 8 倍。资本家当然也可以像工人一样亲自参加生产，但那时他只是介于资本家和工人之间的“小业主”。资本主义生产发展到一定程度以后，资本家必须能够把自己的全部时间用于占有和监督他人的劳动，并出售这些劳动生产的产品。只有这样，他才真正作为资本的人格化身发挥作用。<sup class=\"footnote-ref\"><a href=\"#fn4\" id=\"fnref4\">[4]</a></sup> 中世纪的行会制度严格限制一名师傅最多可以雇用多少工人，正是要阻止手工业师傅变成资本家。只有生产所需的最低预付资本远远超过中世纪行会允许的规模，货币或商品所有者才真正变成资本家。在这里，黑格尔在《逻辑学》中提出的规律也得到证明：单纯的数量变化达到一定程度，就会转化为性质上的差别。<sup class=\"footnote-ref\"><a href=\"#fn5\" id=\"fnref5\">[5]</a></sup></p>\n<p>个人要真正成为资本家，必须掌握的最低价值量并不是固定的。它会随着资本主义生产的发展阶段而变化，在同一发展阶段，也会因各行业的技术条件不同而不同。有些行业在资本主义发展初期就需要很大一笔最低资本，超过任何个人当时能够掌握的数量。于是，一方面，国家会向私人提供补贴，例如柯尔贝尔时代的法国，以及直到我们这个时代的一些德国国家。另一方面，会出现获得法定垄断权、经营某些工业和商业部门的公司，<sup class=\"footnote-ref\"><a href=\"#fn6\" id=\"fnref6\">[6]</a></sup>它们就是现代股份公司的先驱。</p>\n<p>生产过程中，资本家和雇佣工人的关系发生了许多变化，资本本身的含义也进一步发展。这里不再逐项讨论，只强调几个要点。</p>\n<p>在生产过程中，资本首先发展成对劳动的指挥权，也就是对正在发挥作用的劳动力、对工人本人的指挥权。资本的人格化身——资本家——负责监督工人，确保他正确地工作，并保持应有的劳动强度。</p>\n<p>资本还发展成一种强制关系，迫使工人阶级提供的劳动超过维持自身生活所需要的范围。资本制造并占有他人的辛劳，榨取剩余劳动，消耗劳动力。在这方面，它表现出的强度、无限欲望和效率，超过了以直接强迫劳动为基础的所有旧生产制度。</p>\n<p>资本起初只是在历史上已经存在的技术条件下支配劳动，并不会立刻改变生产方式。因此，我们到目前为止所分析的剩余价值生产，只靠延长工作日就能实现，并不依赖生产方式本身发生变化。无论在老式面包房，还是在现代棉纺厂，它都同样有效。</p>\n<p>如果只把生产看成劳动过程，工人面对的生产资料并不是资本，只是他进行有目的的生产活动所使用的材料和工具。例如，在制革厂里，工人处理的只是作为劳动对象的兽皮，他硝的并不是资本家的皮。可是，一旦从价值增殖过程来看生产，情况就完全不同了。生产资料立刻变成吸收他人劳动的工具。不再是工人使用生产资料，而是生产资料使用工人。它们不再作为工人生产活动的物质要素被他消耗，反而把工人作为维持自身生命的酵母加以消耗。资本的“生命”，正是价值通过不断增殖而运动。对资本家来说，熔炉和厂房如果在夜间休息，不能吸收活劳动，就是“纯粹损失”。于是，熔炉和厂房仿佛取得了要求劳动力上夜班的权利。货币只要转化成生产过程中的物质条件，也就是生产资料，这些生产资料便同时变成要求他人劳动和剩余劳动的权利凭证和强制凭证。死劳动和活劳动、已有价值和创造价值的力量之间的关系，就这样发生了资本主义特有的颠倒，甚至变得近乎疯狂。最后来看一个例子，看看这种颠倒怎样反映在资本家的头脑中。1848—1850 年英国厂主反叛期间，西苏格兰一家历史最久、声望最高的企业——佩斯利的卡莱尔父子公司——主管给 1849 年 4 月 25 日的《格拉斯哥每日邮报》写了一封信。<sup class=\"footnote-ref\"><a href=\"#fn7\" id=\"fnref7\">[7]</a></sup> 这家公司成立于 1752 年，世代由同一家族经营。这位极其聪明的先生把信题为《接力制》，其中有一段天真得荒唐的话：“现在让我们看看，把工作日从 12 小时缩短到 10 小时会造成哪些损害……它会极其严重地损害厂主的前景和财产。假如他——也就是他的‘人手’——原来劳动 12 小时，现在被限制为 10 小时，那么他的工厂每 12 台机器或纺锭就会缩成 10 台。以后出售工厂时，每 12 台也只能按 10 台估价。这样一来，全国每家工厂的价值都会减少六分之一。”<sup class=\"footnote-ref\"><a href=\"#fn8\" id=\"fnref8\">[8]</a></sup></p>\n<p>这位西苏格兰世袭资本家的头脑，已经把纺锭等生产资料本身的价值，同它们作为资本每天吸收一定数量无偿劳动的能力混为一谈。卡莱尔公司的主管竟然以为，出售工厂时，买方支付的不只是纺锭本身的价值，还要支付这些纺锭将来继续增殖的能力。换句话说，售价不仅包括制造同类纺锭所需的、已经凝结在其中的劳动，还包括这些纺锭每天帮助他从佩斯利那些老实的苏格兰工人身上榨取的剩余劳动。正因为如此，他才会认为，工作日缩短 2 小时以后，每 12 台纺纱机的售价也会缩成 10 台的售价。</p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>这个基本规律似乎不为庸俗经济学家所知。他们像倒过来的阿基米德，以为自己在劳动的市场价格由供求决定这件事上找到了一个支点，不是用来撬动世界，而是让世界停止运动。 <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>详见“第四册”。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>“劳动，也就是社会可用于经济活动的时间，是一个给定的量。例如，100 万人每天各劳动 10 小时，合计就是 1,000 万小时……资本的增长有自己的界限。在任何给定时期，这道界限都可能由实际使用的经济时间总量决定。”《论国民政治经济学》，伦敦，1821 年，第 47、49 页。 <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn4\" class=\"footnote-item\"><p>“农场主不能依靠自己的劳动。假如他这样做，我敢断定他会因此吃亏。他的工作应当是全面照管一切：打谷工必须受到监督，否则未打净的谷物很快就会使他损失相当于工资的价值。割草工、收割工等也必须受到看管。他必须不断巡视篱笆，确保没有疏忽。如果他被固定在某一个地方，这些疏忽就会发生。”《粮食价格与农场规模之间关系的研究，一位农场主著》，伦敦，1773 年，第 12 页。这本书很有意思。我们可以从中研究“资本主义农场主”或作者所说的“商业农场主”怎样产生，也可以听他怎样在只求维持生计的“小农场主”面前自我吹嘘。“资本家阶级起初会部分摆脱体力劳动的必要，最后则会完全摆脱。”理查德·琼斯牧师《国民政治经济学讲义教材》，赫里福德，1852 年，第 3 讲，第 39 页。 <a href=\"#fnref4\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn5\" class=\"footnote-item\"><p>现代化学采用的分子理论最早由洛朗和热拉尔作出科学阐述，它依据的也是这条规律。〔第三版补注〕为了向不熟悉化学的读者解释这条较难理解的脚注，这里谈的是 C. 热拉尔在 1843 年首先命名的碳氢化合物“同系列”。每个系列都有自己的代数式，例如烷烃为 <code>CₙH₂ₙ₊₂</code>，普通醇为 <code>CₙH₂ₙ₊₂O</code>，普通脂肪酸为 <code>CₙH₂ₙO₂</code>，等等。在这些例子中，分子式每增加一个 <code>CH₂</code>，都会形成一种性质不同的物质。马克思高估了洛朗和热拉尔在确认这一重要事实中的作用。参见科普《化学的发展》，慕尼黑，1873 年，第 709、716 页，以及肖莱马《有机化学的兴起和发展》，伦敦，1879 年，第 54 页。——恩格斯 <a href=\"#fnref5\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn6\" class=\"footnote-item\"><p>马丁·路德把这类机构称作“垄断公司”。 <a href=\"#fnref6\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn7\" class=\"footnote-item\"><p>《工厂视察员报告，1849 年 4 月 30 日》，第 59 页。 <a href=\"#fnref7\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn8\" class=\"footnote-item\"><p>同上，第 60 页。工厂视察员斯图亚特本人也是苏格兰人。与英格兰的工厂视察员不同，他完全接受资本家的思维方式。他把这封信收入报告时明确说，这是实行接力制的厂主所提供的“一份最有用的材料，特别适合消除人们对这项制度的偏见和疑虑”。 <a href=\"#fnref8\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
+  "html": "<p>前面几章谈了剩余价值率和工作日的长短；这一章我们进一步来算总账，看看资本家最终拿到手的“剩余价值量”是怎么决定的。跟前面一样，本章仍假定劳动力的价值保持不变，也就是工人每天为维持和恢复自身劳动力所必须干够的必要劳动时间，是一个固定的常数。</p>\n<p>有了这个前提，只要知道剩余价值率，就能算出单个工人在一定时期内给资本家提供多少剩余价值。比如，工人每天的必要劳动是 6 小时，体现在 3 先令黄金里，折合当时德国银币 1 塔勒（英国旧币 20 先令合 1 英镑）。那么，1 塔勒就是一份劳动力的日价值，也是资本家买下一份劳动力预付的资本。如果剩余价值率是 100%，这 1 塔勒可变资本每天就生出 1 塔勒剩余价值；按工时说，就是工人在 6 小时必要劳动之外，每天再提供 6 小时剩余劳动。</p>\n<p>刚才算的只是一名工人的账，而资本家在实际经营中总会同时雇用一批工人。可变资本就是他同时买下这整批劳动力所花的钱，因此等于一份劳动力的平均价值乘以雇用的工人人数。既然劳动力价值固定不变，可变资本的规模就跟同时雇用的工人人数成正比：一份劳动力的日价值是 1 塔勒，那么每天同时剥削 100 名工人就要预付 100 塔勒，同时剥削 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">n</span></span></span></span> 名工人就要预付 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">n</span></span></span></span> 塔勒。</p>\n<p>剩余价值的账也是同一个算法。买一名工人预付的 1 塔勒可变资本每天生出 1 塔勒剩余价值，那么 100 塔勒可变资本每天就生出 100 塔勒，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">n</span></span></span></span> 塔勒每天就生出 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mtext> 塔勒</mtext><mo>×</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">1\\text{ 塔勒} \\times n</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7667em;vertical-align:-0.0833em;\"></span><span class=\"mord\">1</span><span class=\"mord text\"><span class=\"mord\"> </span><span class=\"mord cjk_fallback\">塔勒</span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">n</span></span></span></span>。可见，生产出来的剩余价值总量，等于单个工人一个工作日提供的剩余价值乘以雇用的工人人数。而前面又说过，在劳动力价值不变时，单个工人生产多少剩余价值由剩余价值率决定。把这两步合起来，就得出第一条规律：生产出来的剩余价值量，等于预付的可变资本额乘以剩余价值率；换句话说，在单份劳动力价值固定的前提下，它就由同一个资本家同时雇用的工人人数，同单个劳动力受剥削的程度共同决定。</p>\n<p>用公式可以把这两种算法直观写出来。先统一按同一段时间（这里按一天）来计算，设当天的剩余价值总量为 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">M</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.109em;\">M</span></span></span></span>：按前一种算法，设 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">m</span></span></span></span> 为单个工人平均每天提供的剩余价值，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 为买一份劳动力每天预付的可变资本，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">V</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.2222em;\">V</span></span></span></span> 为当天预付的可变资本总额；按后一种算法，设 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6944em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0315em;\">k</span></span></span></span> 为一份平均劳动力的日价值，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>a</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup></mrow><annotation encoding=\"application/x-tex\">a&#x27;</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7519em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">a</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7519em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span> 和 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">a</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">a</span></span></span></span> 分别为同一工作日内的剩余劳动时间和必要劳动时间，<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">n</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">n</span></span></span></span> 为同时雇用的工人人数。在这里，买一份劳动力预付的 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi></mrow><annotation encoding=\"application/x-tex\">v</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">v</span></span></span></span> 和一份劳动力的日价值 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">k</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6944em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0315em;\">k</span></span></span></span> 指的是同一笔价值，当天可变资本总额 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">V</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.2222em;\">V</span></span></span></span> 就等于 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>×</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">k \\times n</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7778em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0315em;\">k</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">n</span></span></span></span>；单个工人的剩余价值率（受剥削程度），既可以写成 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mi>m</mi><mi>v</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{m}{v}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.0404em;vertical-align:-0.345em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.6954em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0359em;\">v</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mathnormal mtight\">m</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span>，也可以写成 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><msup><mi>a</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mi>a</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{a&#x27;}{a}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.3185em;vertical-align:-0.345em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.9735em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mathnormal mtight\">a</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\"><span class=\"mord mathnormal mtight\">a</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8278em;\"><span style=\"top:-2.931em;margin-right:0.0714em;\"><span class=\"pstrut\" style=\"height:2.5em;\"></span><span class=\"katex-sizing reset-size3 size1 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">′</span></span></span></span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span>。把这两项代入前一种算法，就得到两个完全等价的算式：</p>\n<p>[M = \\frac{m}{v} \\times V \\quad \\text{或} \\quad M = k \\times \\frac{a'}{a} \\times n]</p>\n<p>顺带说明一句，这里始终有两个前提：不仅一份平均劳动力的价值固定不变，而且资本家雇用的各色工人都已折算成标准的平均工人。现实中固然有例外情况，生产出来的剩余价值量并不按工人人数的比例增长，但那时劳动力的价值本身也就不再固定不变，不在本章的前提之内。</p>\n<p>既然剩余价值量等于可变资本乘以剩余价值率，由这两个因素相乘决定，那么要生产一定量的剩余价值，其中一个因素减少，就可以靠另一个因素增加来补齐。只要缩减可变资本的同时，按反比例相应提高剩余价值率，剩余价值总量就不变。仍按前面的假定计算：资本家每天预付 100 塔勒雇用 100 名工人，若剩余价值率是 50%，也就是每人在 6 小时必要劳动外加干 3 小时剩余劳动（工作日共 9 小时），这 100 塔勒可变资本每天就带来 50 塔勒剩余价值，合 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>100</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>300</mn></mrow><annotation encoding=\"application/x-tex\">100 \\times 3 = 300</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">100</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">3</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">300</span></span></span></span> 小时剩余劳动。要是把剩余价值率翻倍提高到 100%，也就是把工作日从原先的 9 小时（6 小时必要劳动加 3 小时剩余劳动），延长到 12 小时（6 小时必要劳动加 6 小时剩余劳动），那么就算可变资本砍掉一半降到 50 塔勒、只雇 50 名工人，每天照样能生出 50 塔勒剩余价值，合 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>50</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>300</mn></mrow><annotation encoding=\"application/x-tex\">50 \\times 6 = 300</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">50</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">6</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">300</span></span></span></span> 小时剩余劳动。可见，可变资本的缩减，可以靠按反比例提高劳动力的剥削程度来弥补；雇工人数的减少，可以靠延长工作日、成倍增加每人提供的剩余劳动来顶替。这就意味着，在一定范围内，资本能榨取的“劳动”供给可以摆脱市场上“工人”供给的限制：就算市面上招不到更多人手，只要把现成工人的工作时间拉长，照样能榨出同样多甚至更多的活来<sup class=\"footnote-ref\"><a href=\"#fn1\" id=\"fnref1\">[1]</a></sup>。反过来，如果剩余价值率下降，只要按相应比例扩大可变资本或增加雇工人数，剩余价值总量也照样不变。</p>\n<p>不过，靠提高剩余价值率或延长工作日来弥补工人人数和可变资本的缩减，有一道绝对跨不过去的界限：一天只有 24 小时。不管劳动力价值是多少，不管工人每天养活自己要干 2 小时还是 10 小时，一名工人日复一日每天创造的总价值，永远小于 24 小时劳动凝结的价值；按 24 小时合 12 先令或 4 塔勒来算，就永远少于 4 塔勒。仍按每天 6 小时必要劳动抵偿劳动力价值（1 塔勒）计算：500 塔勒可变资本雇 500 名工人，按 100% 的剩余价值率每天干 12 小时，每天产出 500 塔勒剩余价值，合 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>6</mn><mo>×</mo><mn>500</mn></mrow><annotation encoding=\"application/x-tex\">6 \\times 500</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">6</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">500</span></span></span></span> 小时剩余劳动。可要是把可变资本砍到 100 塔勒、只雇 100 名工人，就算把工作日拉长到 18 小时、让剩余价值率翻倍到 200%，每天产出的剩余价值量也只有 200 塔勒，合 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>12</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">12 \\times 100</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">12</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">100</span></span></span></span> 小时剩余劳动。而且这 100 名工人一天新创造的价值总额（含补回预付可变资本的价值加上剩余价值），日复一日永远也达不到 400 塔勒，也就是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>24</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">24 \\times 100</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">24</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">100</span></span></span></span> 小时劳动；连新创造的总价值都到不了 400 塔勒，更不可能补回先前 500 名工人创造的 500 塔勒剩余价值了。</p>\n<p>平均工作日受自然条件限制，永远短于 24 小时；这道绝对界限，也就给“靠提高剩余价值率弥补可变资本缩减”或“靠加重剥削程度弥补雇工减少”划定了绝对上限。这条浅显的第二条规律非常关键，后面我们会看到，资本身上始终拧着两股互相冲突的趋势：一面总想尽量裁减工人、压缩转化为劳动力的可变资本，另一面又总想生产尽可能多的剩余价值量；许多由此引发的现象，都要靠这条规律来解释。反过来看另一头也是同理：如果雇工人数或可变资本虽然增加了，但增加幅度抵不上剩余价值率的跌幅，生产出来的剩余价值量照样会下降。</p>\n<p>顺着第一条规律再分两步往下推，就能看清把不同总资本放到一起对比时的第三条规律。第一步先单看可变资本这一头：只要剩余价值率（剥削程度）和劳动力价值（必要劳动时间）已经给定，预付的可变资本越大，生产出来的新价值和剩余价值量自然越大。因为工作日的界限和必要劳动时间的界限既然都已定死，单个资本家能生产多少新价值和剩余价值，就完全取决于他调动了多少活劳动；而活劳动的多少取决于他剥削的工人人数，人数又由他预付的可变资本额决定。所以在剩余价值率和劳动力价值给定时，生产出来的剩余价值量同预付的可变资本额成正比。</p>\n<p>第二步再把整笔总资本搬上来对比。我们知道，资本家总是把总资本分成两部分：一部分买生产资料，是不变资本；另一部分买活劳动力，是可变资本。就算生产方式相同，不同行业里不变资本同可变资本的比例也各不相同；同一行业内部，只要技术基础和生产的社会组织方式变了，这个比例也会变。但不管一笔资本怎样拆成这两部分，不管可变资本同不变资本之比是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>:</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">1:2</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">1</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">:</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">2</span></span></span></span>、<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>:</mo><mn>10</mn></mrow><annotation encoding=\"application/x-tex\">1:10</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">1</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">:</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">10</span></span></span></span> 还是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>1</mn><mo>:</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">1:x</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">1</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">:</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">x</span></span></span></span>，刚才的规律都不受影响；因为前面已经分析过，不变资本的价值虽然会在产品总价值里重新露面，却分毫不进入当期新创造的价值。要雇用 1000 名纺纱工，当然比雇用 100 名需要更多原料和纱锭；但不管这些额外生产资料本钱是多是少、价格是涨是跌还是保持不变，对使用它们的工人能创造出多少新价值和剩余价值，都没有半点影响。因此，第三条规律就表现为：在劳动力价值给定且剥削程度相等时，不同总资本生产出来的新价值和剩余价值量，同各自的可变资本部分（转化为活劳动力的部分）直接成正比。</p>\n<p>这条规律显然同人们凭肉眼看到的日常经验唱反调。谁都知道，要是投入同样多的一笔总资本（或按总资本算利润率），棉纺厂老板花在机器原料上的不变资本占比多、发工资的可变资本占比少，面包房老板则是可变资本占比多、不变资本占比少；可棉纺厂老板赚到的利润或剩余价值，并不会因此就比面包房老板少。要解开这个表面矛盾，中间还得补上许多过渡环节（留待第三卷揭晓）；这就好比在初等代数里 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>0</mn><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{0}{0}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">0</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">0</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 毫无意义，必须一路学到微积分里的极限、补上许多中间环节，才能理解 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mfrac><mn>0</mn><mn>0</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{0}{0}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1.1901em;vertical-align:-0.345em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8451em;\"><span style=\"top:-2.655em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">0</span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.394em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">0</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.345em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span> 可以对应一个实实在在的数值。早先真正探求价值规律的古典经济学（如亚当·斯密、李嘉图等人），虽然从未明确写出这条规律，却本能地坚持它，因为它是价值规律的必然结果；只是古典经济学没找齐中间环节，企图跳过中间过程硬圆矛盾，强行把表面上的“利润”直接等同于“剩余价值”。以后会看到<sup class=\"footnote-ref\"><a href=\"#fn2\" id=\"fnref2\">[2]</a></sup>，李嘉图学派正是栽在这块绊脚石上的。至于只看市场表象的庸俗经济学，更是半点长进也没有，因此在这里也跟在别处一样，干脆死揪着日常假象来否定背后支配现象的规律。哲学家斯宾诺莎曾说“无知不是论据”，庸俗经济学却反其道而行之：只因自己想不通中间环节，就把这份“无知”当成了推翻规律的“充足理由”。</p>\n<p>把视野放大到全社会，一个社会的总资本日复一日调动的全部劳动，可以看作一个合并的“社会总工作日”。比如全社会有 100 万名工人，每人平均每天干 10 小时，社会总工作日就是 1000 万小时。只要平均工作日的长度已经定死，不管这道界限出于生理极限还是社会规定，要增加剩余价值量就只能增加工人人数，也就是扩大工人人口。在这里，人口增长成了社会总资本生产剩余价值的数学上限。反过来，如果人口规模给定，这道上限就取决于工作日最多能延长到什么地步<sup class=\"footnote-ref\"><a href=\"#fn3\" id=\"fnref3\">[3]</a></sup>。不过，到目前为止我们只讨论了单纯靠延长工作时间来榨取剩余价值，上面这条规律也只对这一种情况适用。下一章就会看到，就算人口和工时都定死了，资本家还能靠提高生产力、缩短工人养活自己的必要劳动时间，榨出更多剩余价值。</p>\n<p>从前面的考察还能看出，并不是随便一笔小钱或任意大小的价值都能变成资本；货币或商品所有者要把手里的钱变成资本，手头至少得先凑够一笔最低数额的货币或交换价值。单从理论底线算起，要想常年不间断地榨取剩余价值，可变资本起码得够常年雇上 1 名工人，支付他全年的劳动力成本。要是这名工人自己拥有生产资料，又满足于过工人的生活，那么每天只要干够再生产自身生活资料的时间就行，比方说 8 小时，因此也只需要 8 小时够用的生产资料。可资本家除了这 8 小时，还要让他再干比方说 4 小时剩余劳动，这就得额外掏一笔钱，添置这 4 小时所需的生产资料。但光雇这么 1 个人，还远远当不成真正的资本家：按这个假定，每名工人每天只替老板多创造 4 小时劳动的价值，而维持普通工人一天的生活需要 8 小时劳动创造的价值，所以他至少得雇 2 名工人，靠每天占有的剩余价值才刚够自己像普通工人那样维持生计。可要是仅仅这样，他办厂生产的目的就只是混口饭吃，而不是增加财富了；但资本主义生产恰恰是以增加财富为前提的。哪怕他只想过得比普通工人好一倍（每天消费相当于 16 小时劳动创造的价值），同时把生产出来的剩余价值拿出一半重新转化为资本（另留 16 小时劳动创造的价值用于积累，合计每天需 32 小时剩余劳动），按每人每天提供 4 小时算，他就必须雇够 8 名工人；相应地，预付总资本的最低门槛，也必须按每名工人配齐工资和 12 小时生产资料的标准，整体放大到原先雇 1 人时的 8 倍。</p>\n<p>当然，他自己也可以像手下工人一样亲自下场干活，但那样他就只是介于资本家和工人之间的中间人物，成了一名“小业主”。资本主义生产发展到一定高度后，就要求资本家彻底脱离体力劳动，能够把自己的全部时间专门用来占有并监督别人的劳动，以及售卖这些劳动的产品；只有这样，他才真正作为代表资本行事的资本家发挥作用<sup class=\"footnote-ref\"><a href=\"#fn4\" id=\"fnref4\">[4]</a></sup>。当年中世纪的行会制度为了强行阻止手工业师傅变成资本家，就把每名师傅最多准许雇用的帮工人数死死限制在极低的水平上。只有当投入生产的最低预付资本远远跨过中世纪行会的最高限额时，货币或商品所有者才真正变成了资本家。在这里，正如在自然科学里一样，黑格尔在《逻辑学》中发现的规律得到了印证：单纯数量上的变化积累到一定节点，就会发生质变，转化为性质上的差别<sup class=\"footnote-ref\"><a href=\"#fn5\" id=\"fnref5\">[5]</a></sup>。</p>\n<p>个人要变成真正的资本家所必须跨过的最低价值门槛，并不是固定不变的：在资本主义生产的不同发展阶段上高低不同；在同一发展阶段上，也会因各行业特殊的技术条件而大不相同。有些生产部门在资本主义刚起步时就需要很大一笔最低资本，超出了当时任何私人单枪匹马能掌握的数额。这一方面促成了国家对这类私人的财政补贴，比如 17 世纪财政大臣柯尔贝尔时期的法国，以及一直延续到我们这个时代的某些德意志邦国；另一方面也促成了享有法定垄断权、专门经营某些工商业部门的特权公司<sup class=\"footnote-ref\"><a href=\"#fn6\" id=\"fnref6\">[6]</a></sup>，它们正是现代股份公司的先驱。</p>\n<p>到这里，我们从第五章起对“绝对剩余价值生产”的考察就要告一段落了。回顾整个生产过程，资本家和雇佣工人的关系发生了许多变化，资本本身的特征也进一步展开；这里不纠缠细节，只重点总结几条主线。</p>\n<p>第一，在生产过程内部，资本发展成了对劳动的指挥权，也就是对正在干活的劳动力、对工人本人的直接管辖。站在资本位置上行事的资本家时刻盯着工人，督促他把活干得规规矩矩，并保持应有的劳动强度。</p>\n<p>第二，资本还发展成了一种强制关系，逼着工人阶级干出远超自身狭小生活需要所规定的活来。资本在逼迫别人卖命干活、榨取剩余劳动和剥削劳动力上，论狠劲、贪婪无度和实际效率，全都远远超过了奴隶制、农奴制等过去一切靠直接强迫劳动运转的旧生产制度。</p>\n<p>第三，资本起初只是按历史上现成的技术条件把劳动收归自己支配，并没有立刻改造生产方式本身。因此，我们到目前为止考察的这种单纯靠延长工作日来生产剩余价值的办法，看起来并不依赖生产方式本身的变革：不管在老派的手工面包房里，还是在现代的机器棉纺厂里，它都同样管用。</p>\n<p>第四，只要把视角从“劳动过程”切到“价值增殖过程”，人和物的关系就彻底颠倒了过来。早先单从劳动过程看生产时，工人面对的生产资料并不是资本，纯粹只是他开展生产活动的工具和材料。比如在制革厂里，工人只把兽皮当作加工对象，他揉搓制革的只是普通兽皮，当然不是在剥资本家的皮。可一旦从价值增殖过程来看，画面顿时翻了个个儿：生产资料立刻变成了吸食别人劳动的工具。不再是工人使用生产资料，反倒是生产资料在驱使工人；它们不再作为生产活动的物质材料被工人消耗，反过来把工人当成催动自身“生命过程”的酵母来吞噬消耗，而资本的生命过程无非就是价值不断自我增殖的运动。熔炉和厂房要是夜里停火歇着、吸不到活劳动，对资本家来说就是“纯粹损失”；于是熔炉和厂房就仿佛拥有了“要求工人上夜班的权利”。货币只要转化成生产资料，这些死物就摇身变成了支配和强迫别人提供劳动与剩余劳动的权利凭证和强制凭证。</p>\n<p>死劳动同活劳动、已有价值同创造价值的活力量之间，就这样发生了资本主义特有的颠倒，甚至颠倒到了近乎疯魔的地步。最后看一个真实案例，瞧瞧这种颠倒在资本家脑子里会折射出怎样荒唐的画面。1848—1850 年英国厂主抗拒十小时工作日的风波期间，西苏格兰佩斯利镇有家亚麻和棉纺企业叫卡莱尔父子公司，按官方报告的吹捧，这是“西苏格兰历史最久、最体面的老字号之一，1752 年创立以来世代由同一家族执掌”。公司掌门人这位“绝顶聪明”的绅士，在 1849 年 4 月 25 日《格拉斯哥每日邮报》上发表了一封题为《接力制》的公开信<sup class=\"footnote-ref\"><a href=\"#fn7\" id=\"fnref7\">[7]</a></sup>。所谓“接力制”，就是厂主让工人分批轮班换人、好让机器突破十小时限制连轴转的排班制度；信里顺嘴冒出了下面这段荒唐得近乎天真的奇谈：“现在让我们看看，把工作时间从 12 小时减到 10 小时会带来哪些祸害吧……这些祸害‘总计起来’，就是对厂主的前途和财产造成最严重的损害。假如他〔瞧，厂主竟大言不惭地说成是‘他自己’干 12 小时，其实卖命干活的是他雇的工人，也就是厂主们平日嘴里的‘人手’〕原本每天开工 12 小时，现在被限制到 10 小时，那么他厂里每 12 台机器或纱锭就会缩水成 10 台；将来要是卖掉工厂，每 12 台机器也只能按 10 台估价，这样一来，全国每家工厂的价值都会被削掉六分之一。”<sup class=\"footnote-ref\"><a href=\"#fn8\" id=\"fnref8\">[8]</a></sup></p>\n<p>瞧瞧这位西苏格兰世袭老板的祖传资本脑袋！在他脑子里，纱锭等生产资料自身的价值，早已同它们充当资本、每天吞食一定量无偿劳动的增殖属性搅成了一团浆糊。卡莱尔公司的掌门人居然当真以为，卖工厂时，买主付给他的不只是纱锭本身的价值，还得外加纱锭替他增殖的本事；换句话说，买主不光要付造出同类纱锭所耗费、凝结在纱锭里的劳动，还得把这些纱锭每天帮他从佩斯利老实的西苏格兰工人身上榨出来的剩余劳动也一并买下！正因如此，他才认定：只要工作日缩短两小时，每 12 台纺纱机的卖价就会缩水成 10 台的价钱！</p>\n<hr class=\"footnotes-sep\">\n<section class=\"footnotes\">\n<ol class=\"footnotes-list\">\n<li id=\"fn1\" class=\"footnote-item\"><p>那些只看市场表象、专替资本辩护的庸俗经济学家先生们，显然连这条最基本的规律都不懂。他们总把“劳动的市场价格全由供求决定”当成替现行秩序辩护的万能挡箭牌，宣称工人争权益或限制工时都没用；却看不见（或者装作看不见）资本家只要拉长现成工人的工时，不用多招一个人就能凭空榨出更多“劳动供给”，反过来压低对工人的需求，所谓供求关系本来就能被资本家自己操纵。古希腊科学家阿基米德曾说“给我一个支点，我就能撬动地球”；他们却像反过来的阿基米德，自以为在供求决定工资里找到了支点，不是用来撬动世界，而是想让整个社会停在原地不动。 <a href=\"#fnref1\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn2\" class=\"footnote-item\"><p>详细分析见《资本论》“第四册”，也就是后来整理出版的《剩余价值理论》。 <a href=\"#fnref2\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn3\" class=\"footnote-item\"><p>“社会的劳动，也就是全社会可用于经济活动的时间，是一个给定的总量，比如说 100 万人每天各干 10 小时，合起来就是 1000 万小时……资本的增长是有界限的。在任何特定时期，实际投入使用的经济时间总量达到多少，这道界限就落在哪里。”（《论国民政治经济学》，伦敦，1821 年，第 47、49 页。） <a href=\"#fnref3\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn4\" class=\"footnote-item\"><p>“农场主绝不能指望靠自己亲手干活；要是那样做，我敢断定他准得赔本。他的本职应当是统揽全局：打谷工必须有人盯着，不然麦穗没打干净，漏在麦秆里的粮食很快就会让他把付出去的工钱亏掉；割草工、收割工等等也必须有人看管；他必须不断巡查自家的围栏，确保处处没有疏漏；可要是他自己被拴在某一个干活点上，这些疏漏就免不了要发生。”（《粮食价格与农场规模关系的研究》，一位农场主著，伦敦，1773 年，第 12 页。）这本小册子非常有意思，从中既能看清“资本主义农场主”（书中明确称作“商人农场主”）是怎么一步步产生的，又能听到他站在只求养家糊口的“小农场主”面前怎样洋洋得意地自我吹嘘。“资本家阶级起初是部分摆脱亲手干体力活的必要，到最后则是彻彻底底摆脱。”（理查德·琼斯牧师：《国民政治经济学讲义教材》，赫里福德，1852 年，第 3 讲，第 39 页。） <a href=\"#fnref4\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn5\" class=\"footnote-item\"><p>现代化学所采用的、最早由洛朗和热拉尔从科学上建立起来的分子理论，依据的正是同一条量变引起质变的规律。〔第三版补注〕对于不熟悉化学的读者来说，上面这条简短原注不太好懂，这里补充说明一下：作者指的是法国化学家热拉尔在 1843 年首次命名的碳氢化合物“同系列”（如今有机化学称作“同系物”系列），其中每一个系列都有自己固定的代数通式。例如烷烃系列是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi mathvariant=\"normal\">C</mi><mi>n</mi></msub><msub><mi mathvariant=\"normal\">H</mi><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>2</mn></mrow></msub></mrow><annotation encoding=\"application/x-tex\">\\mathrm{C}_n\\mathrm{H}_{2n+2}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8917em;vertical-align:-0.2083em;\"></span><span class=\"mord\"><span class=\"mord mathrm\">C</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">n</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathrm\">H</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span><span class=\"mord mathnormal mtight\">n</span><span class=\"mbin mtight\">+</span><span class=\"mord mtight\">2</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2083em;\"><span></span></span></span></span></span></span></span></span></span>，普通醇系列是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi mathvariant=\"normal\">C</mi><mi>n</mi></msub><msub><mi mathvariant=\"normal\">H</mi><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>2</mn></mrow></msub><mi mathvariant=\"normal\">O</mi></mrow><annotation encoding=\"application/x-tex\">\\mathrm{C}_n\\mathrm{H}_{2n+2}\\mathrm{O}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8917em;vertical-align:-0.2083em;\"></span><span class=\"mord\"><span class=\"mord mathrm\">C</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">n</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathrm\">H</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span><span class=\"mord mathnormal mtight\">n</span><span class=\"mbin mtight\">+</span><span class=\"mord mtight\">2</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2083em;\"><span></span></span></span></span></span></span><span class=\"mord mathrm\">O</span></span></span></span>，普通脂肪酸系列是 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi mathvariant=\"normal\">C</mi><mi>n</mi></msub><msub><mi mathvariant=\"normal\">H</mi><mrow><mn>2</mn><mi>n</mi></mrow></msub><msub><mi mathvariant=\"normal\">O</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">\\mathrm{C}_n\\mathrm{H}_{2n}\\mathrm{O}_2</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8333em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathrm\">C</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">n</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathrm\">H</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">2</span><span class=\"mord mathnormal mtight\">n</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathrm\">O</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span>，等等。在这些例子里，分子式上每单纯增加一个 <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">H</mi></mrow><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">\\mathrm{CH}_2</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8333em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathrm\">CH</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"katex-sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span> 的数量，每次都会生成一种性质截然不同的新物质。至于洛朗和热拉尔在确立这一重要科学事实上的功劳，马克思有所高估，具体可参见科普《化学的发展》（慕尼黑，1873 年，第 709、716 页）以及肖莱马《有机化学的兴起和发展》（伦敦，1879 年，第 54 页）。——恩格斯 <a href=\"#fnref5\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn6\" class=\"footnote-item\"><p>宗教改革家马丁·路德当年曾毫不留情地痛斥这类打着特许招牌的机构，直斥它们就是独霸敛财的“垄断公司”。 <a href=\"#fnref6\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn7\" class=\"footnote-item\"><p>见《截至 1849 年 4 月 30 日工厂视察员报告》，第 59 页。 <a href=\"#fnref7\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n<li id=\"fn8\" class=\"footnote-item\"><p>同上书，第 60 页。负责苏格兰辖区的工厂视察员斯图亚特本人就是苏格兰人，跟英格兰那些敢于揭露弊病的工厂视察员截然不同，他满脑子都是资本家的思维方式。他把这封信收进自己的官方报告时特意声明，这是实行接力制的厂主们所提供的“最有用的一份材料，最适合用来打消外界对这套制度的偏见和顾虑”。 <a href=\"#fnref8\" class=\"footnote-backref\">↩︎</a></p>\n</li>\n</ol>\n</section>\n",
   "headings": [],
   "sentences": [
     {
       "id": "ch09-s01-n0001",
       "index": 0,
       "paragraphIndex": 0,
-      "text": "本章继续采用前面的假定：劳动力的价值保持不变。"
+      "text": "前面几章谈了剩余价值率和工作日的长短；这一章我们进一步来算总账，看看资本家最终拿到手的“剩余价值量”是怎么决定的。"
     },
     {
       "id": "ch09-s01-n0002",
       "index": 1,
       "paragraphIndex": 0,
-      "text": "也就是说，工人每天维持和再生产自己劳动力所需的劳动时间，是一个已经给定的固定量。"
+      "text": "跟前面一样，本章仍假定劳动力的价值保持不变，也就是工人每天为维持和恢复自身劳动力所必须干够的必要劳动时间，是一个固定的常数。"
     },
     {
       "id": "ch09-s01-n0003",
       "index": 2,
       "paragraphIndex": 1,
-      "text": "在这个前提下，只要知道剩余价值率，就能知道一名工人在一定时期内给资本家生产多少剩余价值。"
+      "text": "有了这个前提，只要知道剩余价值率，就能算出单个工人在一定时期内给资本家提供多少剩余价值。"
     },
     {
       "id": "ch09-s01-n0004",
       "index": 3,
       "paragraphIndex": 1,
-      "text": "例如，假定工人每天为补偿自身劳动力价值而劳动 6 小时，这 6 小时体现在 3 先令黄金中，等于 1 塔勒。"
+      "text": "比如，工人每天的必要劳动是 6 小时，体现在 3 先令黄金里，折合当时德国银币 1 塔勒（英国旧币 20 先令合 1 英镑）。"
     },
     {
       "id": "ch09-s01-n0005",
       "index": 4,
       "paragraphIndex": 1,
-      "text": "那么，1 塔勒就是一份劳动力的日价值，也是资本家每天购买这份劳动力所预付的资本。"
+      "text": "那么，1 塔勒就是一份劳动力的日价值，也是资本家买下一份劳动力预付的资本。"
     },
     {
       "id": "ch09-s01-n0006",
       "index": 5,
       "paragraphIndex": 1,
-      "text": "如果剩余价值率是 100%，这 1 塔勒可变资本每天就会产生 1 塔勒剩余价值。"
+      "text": "如果剩余价值率是 100%，这 1 塔勒可变资本每天就生出 1 塔勒剩余价值；按工时说，就是工人在 6 小时必要劳动之外，每天再提供 6 小时剩余劳动。"
     },
     {
       "id": "ch09-s01-n0007",
       "index": 6,
-      "paragraphIndex": 1,
-      "text": "换成劳动时间来说，就是工人完成 6 小时必要劳动以后，再提供 6 小时剩余劳动。"
+      "paragraphIndex": 2,
+      "text": "刚才算的只是一名工人的账，而资本家在实际经营中总会同时雇用一批工人。"
     },
     {
       "id": "ch09-s01-n0008",
       "index": 7,
       "paragraphIndex": 2,
-      "text": "不过，资本家通常会同时雇用许多工人。"
+      "text": "可变资本就是他同时买下这整批劳动力所花的钱，因此等于一份劳动力的平均价值乘以雇用的工人人数。"
     },
     {
       "id": "ch09-s01-n0009",
       "index": 8,
       "paragraphIndex": 2,
-      "text": "可变资本就是他购买全部这些劳动力所支付的价值总额，因此等于一份劳动力的平均价值乘以工人人数。"
+      "text": "既然劳动力价值固定不变，可变资本的规模就跟同时雇用的工人人数成正比：一份劳动力的日价值是 1 塔勒，那么每天同时剥削 100 名工人就要预付 100 塔勒，同时剥削 n 名工人就要预付 n 塔勒。"
     },
     {
       "id": "ch09-s01-n0010",
       "index": 9,
-      "paragraphIndex": 2,
-      "text": "在劳动力价值不变时，可变资本会随着同时雇用的工人人数按同一比例变化。"
+      "paragraphIndex": 3,
+      "text": "剩余价值的账也是同一个算法。"
     },
     {
       "id": "ch09-s01-n0011",
       "index": 10,
-      "paragraphIndex": 2,
-      "text": "假如一份劳动力每天价值 1 塔勒，那么每天雇用 100 人就要预付 100 塔勒，雇用 n 人就要预付 n 塔勒。"
+      "paragraphIndex": 3,
+      "text": "买一名工人预付的 1 塔勒可变资本每天生出 1 塔勒剩余价值，那么 100 塔勒可变资本每天就生出 100 塔勒，n 塔勒每天就生出 1 塔勒 乘以 n。"
     },
     {
       "id": "ch09-s01-n0012",
       "index": 11,
       "paragraphIndex": 3,
-      "text": "道理同样适用于剩余价值。"
+      "text": "可见，生产出来的剩余价值总量，等于单个工人一个工作日提供的剩余价值乘以雇用的工人人数。"
     },
     {
       "id": "ch09-s01-n0013",
       "index": 12,
       "paragraphIndex": 3,
-      "text": "如果 1 塔勒可变资本每天产生 1 塔勒剩余价值，那么 100 塔勒每天产生 100 塔勒，n 塔勒每天产生 n 塔勒。"
+      "text": "而前面又说过，在劳动力价值不变时，单个工人生产多少剩余价值由剩余价值率决定。"
     },
     {
       "id": "ch09-s01-n0014",
       "index": 13,
       "paragraphIndex": 3,
-      "text": "一名工人每天生产的剩余价值乘以工人人数，就是资本家每天得到的剩余价值总量。"
+      "text": "把这两步合起来，就得出第一条规律：生产出来的剩余价值量，等于预付的可变资本额乘以剩余价值率；换句话说，在单份劳动力价值固定的前提下，它就由同一个资本家同时雇用的工人人数，同单个劳动力受剥削的程度共同决定。"
     },
     {
       "id": "ch09-s01-n0015",
       "index": 14,
-      "paragraphIndex": 3,
-      "text": "前面又已经说明，在劳动力价值不变时，一名工人生产多少剩余价值取决于剩余价值率。"
+      "paragraphIndex": 4,
+      "text": "用公式可以把这两种算法直观写出来。"
     },
     {
       "id": "ch09-s01-n0016",
       "index": 15,
-      "paragraphIndex": 3,
-      "text": "因此可以得到第一条规律：剩余价值总量等于预付的可变资本乘以剩余价值率。"
+      "paragraphIndex": 4,
+      "text": "先统一按同一段时间（这里按一天）来计算，设当天的剩余价值总量为 M：按前一种算法，设 m 为单个工人平均每天提供的剩余价值，v 为买一份劳动力每天预付的可变资本，V 为当天预付的可变资本总额；按后一种算法，设 k 为一份平均劳动力的日价值，a' 和 a 分别为同一工作日内的剩余劳动时间和必要劳动时间，n 为同时雇用的工人人数。"
     },
     {
       "id": "ch09-s01-n0017",
       "index": 16,
-      "paragraphIndex": 3,
-      "text": "换一种说法，它同时取决于两个因素：同一个资本家雇用了多少工人，以及每一份劳动力受到多大程度的榨取。"
+      "paragraphIndex": 4,
+      "text": "在这里，买一份劳动力预付的 v 和一份劳动力的日价值 k 指的是同一笔价值，当天可变资本总额 V 就等于 k 乘以 n；单个工人的剩余价值率（受剥削程度），既可以写成 v分之m，也可以写成 a分之a'。"
     },
     {
       "id": "ch09-s01-n0018",
       "index": 17,
       "paragraphIndex": 4,
-      "text": "为了把这条规律写成公式，先统一计算期间：以下各量都按同一段时间计算，本例按一天计算。"
+      "text": "把这两项代入前一种算法，就得到两个完全等价的算式："
     },
     {
       "id": "ch09-s01-n0019",
       "index": 18,
-      "paragraphIndex": 4,
-      "text": "然后约定几个符号：M 表示这段时间内的剩余价值总量，m 表示一名工人平均每天生产的剩余价值，v 表示每天购买一份劳动力所预付的可变资本，V 表示这一天预付的可变资本总额，k 表示一份平均劳动力每天的价值，a′ 表示同一工作日内的剩余劳动时间，a 表示同一工作日内的必要劳动时间，n 表示雇用的工人人数。"
+      "paragraphIndex": 5,
+      "text": "[M = \\frac{m}{v} \\times V \\quad \\text{或} \\quad M = k \\times \\frac{a'}{a} \\times n]"
     },
     {
       "id": "ch09-s01-n0020",
       "index": 19,
-      "paragraphIndex": 5,
-      "text": "在这里，v 和 k 指的是同一笔价值，V 则等于 k 乘以 n。"
+      "paragraphIndex": 6,
+      "text": "顺带说明一句，这里始终有两个前提：不仅一份平均劳动力的价值固定不变，而且资本家雇用的各色工人都已折算成标准的平均工人。"
     },
     {
       "id": "ch09-s01-n0021",
       "index": 20,
-      "paragraphIndex": 5,
-      "text": "一名工人的剩余价值率，既可以写成 m ÷ v，也可以写成 a′ ÷ a。"
+      "paragraphIndex": 6,
+      "text": "现实中固然有例外情况，生产出来的剩余价值量并不按工人人数的比例增长，但那时劳动力的价值本身也就不再固定不变，不在本章的前提之内。"
     },
     {
       "id": "ch09-s01-n0022",
       "index": 21,
-      "paragraphIndex": 5,
-      "text": "所以，剩余价值总量有两种算法："
+      "paragraphIndex": 7,
+      "text": "既然剩余价值量等于可变资本乘以剩余价值率，由这两个因素相乘决定，那么要生产一定量的剩余价值，其中一个因素减少，就可以靠另一个因素增加来补齐。"
     },
     {
       "id": "ch09-s01-n0023",
       "index": 22,
-      "paragraphIndex": 6,
-      "text": "M = (m ÷ v) × V"
+      "paragraphIndex": 7,
+      "text": "只要缩减可变资本的同时，按反比例相应提高剩余价值率，剩余价值总量就不变。"
     },
     {
       "id": "ch09-s01-n0024",
       "index": 23,
       "paragraphIndex": 7,
-      "text": "M = k × (a′ ÷ a) × n"
+      "text": "仍按前面的假定计算：资本家每天预付 100 塔勒雇用 100 名工人，若剩余价值率是 50%，也就是每人在 6 小时必要劳动外加干 3 小时剩余劳动（工作日共 9 小时），这 100 塔勒可变资本每天就带来 50 塔勒剩余价值，合 100 乘以 3 = 300 小时剩余劳动。"
     },
     {
       "id": "ch09-s01-n0025",
       "index": 24,
-      "paragraphIndex": 8,
-      "text": "这里始终假定，一份平均劳动力的价值保持不变，资本家雇用的不同工人也都可以按平均工人来计算。"
+      "paragraphIndex": 7,
+      "text": "要是把剩余价值率翻倍提高到 100%，也就是把工作日从原先的 9 小时（6 小时必要劳动加 3 小时剩余劳动），延长到 12 小时（6 小时必要劳动加 6 小时剩余劳动），那么就算可变资本砍掉一半降到 50 塔勒、只雇 50 名工人，每天照样能生出 50 塔勒剩余价值，合 50 乘以 6 = 300 小时剩余劳动。"
     },
     {
       "id": "ch09-s01-n0026",
       "index": 25,
-      "paragraphIndex": 8,
-      "text": "有些例外情况下，剩余价值总量不会同工人人数按同一比例增长，但这时劳动力价值也不再是固定的。"
+      "paragraphIndex": 7,
+      "text": "可见，可变资本的缩减，可以靠按反比例提高劳动力的剥削程度来弥补；雇工人数的减少，可以靠延长工作日、成倍增加每人提供的剩余劳动来顶替。"
     },
     {
       "id": "ch09-s01-n0027",
       "index": 26,
-      "paragraphIndex": 9,
-      "text": "由此可见，要生产一定总量的剩余价值，一个因素减少，可以由另一个因素增加来补偿。"
+      "paragraphIndex": 7,
+      "text": "这就意味着，在一定范围内，资本能榨取的“劳动”供给可以摆脱市场上“工人”供给的限制：就算市面上招不到更多人手，只要把现成工人的工作时间拉长，照样能榨出同样多甚至更多的活来。"
     },
     {
       "id": "ch09-s01-n0028",
       "index": 27,
-      "paragraphIndex": 9,
-      "text": "假如可变资本减少，而剩余价值率相应提高到足以补回这部分减少，剩余价值总量就不变。"
+      "paragraphIndex": 7,
+      "text": "反过来，如果剩余价值率下降，只要按相应比例扩大可变资本或增加雇工人数，剩余价值总量也照样不变。"
     },
     {
       "id": "ch09-s01-n0029",
       "index": 28,
-      "paragraphIndex": 9,
-      "text": "仍用前面的假定来计算：资本家要想每天雇用 100 名工人，必须预付 100 塔勒。"
+      "paragraphIndex": 8,
+      "text": "不过，靠提高剩余价值率或延长工作日来弥补工人人数和可变资本的缩减，有一道绝对跨不过去的界限：一天只有 24 小时。"
     },
     {
       "id": "ch09-s01-n0030",
       "index": 29,
-      "paragraphIndex": 9,
-      "text": "剩余价值率如果是 50%，这 100 塔勒可变资本每天产生 50 塔勒剩余价值，也就是 100 名工人各提供 3 小时剩余劳动。"
+      "paragraphIndex": 8,
+      "text": "不管劳动力价值是多少，不管工人每天养活自己要干 2 小时还是 10 小时，一名工人日复一日每天创造的总价值，永远小于 24 小时劳动凝结的价值；按 24 小时合 12 先令或 4 塔勒来算，就永远少于 4 塔勒。"
     },
     {
       "id": "ch09-s01-n0031",
       "index": 30,
-      "paragraphIndex": 9,
-      "text": "现在把剩余价值率提高一倍，也就是把工作日从 6 小时必要劳动加 3 小时剩余劳动，延长为 6 小时必要劳动加 6 小时剩余劳动。"
+      "paragraphIndex": 8,
+      "text": "仍按每天 6 小时必要劳动抵偿劳动力价值（1 塔勒）计算：500 塔勒可变资本雇 500 名工人，按 100% 的剩余价值率每天干 12 小时，每天产出 500 塔勒剩余价值，合 6 乘以 500 小时剩余劳动。"
     },
     {
       "id": "ch09-s01-n0032",
       "index": 31,
-      "paragraphIndex": 9,
-      "text": "即使可变资本减半到 50 塔勒，只雇用 50 名工人，每天仍会产生 50 塔勒剩余价值，也就是 50 名工人各提供 6 小时剩余劳动。"
+      "paragraphIndex": 8,
+      "text": "可要是把可变资本砍到 100 塔勒、只雇 100 名工人，就算把工作日拉长到 18 小时、让剩余价值率翻倍到 200%，每天产出的剩余价值量也只有 200 塔勒，合 12 乘以 100 小时剩余劳动。"
     },
     {
       "id": "ch09-s01-n0033",
       "index": 32,
-      "paragraphIndex": 9,
-      "text": "因此，可变资本减少，可以由提高劳动力受榨取的程度来补偿。"
+      "paragraphIndex": 8,
+      "text": "而且这 100 名工人一天新创造的价值总额（含补回预付可变资本的价值加上剩余价值），日复一日永远也达不到 400 塔勒，也就是 24 乘以 100 小时劳动；连新创造的总价值都到不了 400 塔勒，更不可能补回先前 500 名工人创造的 500 塔勒剩余价值了。"
     },
     {
       "id": "ch09-s01-n0034",
       "index": 33,
       "paragraphIndex": 9,
-      "text": "比如可变资本减半，就要把剩余价值率提高一倍。"
+      "text": "平均工作日受自然条件限制，永远短于 24 小时；这道绝对界限，也就给“靠提高剩余价值率弥补可变资本缩减”或“靠加重剥削程度弥补雇工减少”划定了绝对上限。"
     },
     {
       "id": "ch09-s01-n0035",
       "index": 34,
       "paragraphIndex": 9,
-      "text": "换成工人人数来说，少雇一些人，可以用延长工作日、增加每人提供的剩余劳动来补偿。"
+      "text": "这条浅显的第二条规律非常关键，后面我们会看到，资本身上始终拧着两股互相冲突的趋势：一面总想尽量裁减工人、压缩转化为劳动力的可变资本，另一面又总想生产尽可能多的剩余价值量；许多由此引发的现象，都要靠这条规律来解释。"
     },
     {
       "id": "ch09-s01-n0036",
       "index": 35,
       "paragraphIndex": 9,
-      "text": "在一定范围内，资本能够榨取多少劳动，并不取决于市场上有多少工人可供雇用。"
+      "text": "反过来看另一头也是同理：如果雇工人数或可变资本虽然增加了，但增加幅度抵不上剩余价值率的跌幅，生产出来的剩余价值量照样会下降。"
     },
     {
       "id": "ch09-s01-n0037",
       "index": 36,
-      "paragraphIndex": 9,
-      "text": "反过来，如果剩余价值率下降，只要相应增加可变资本或工人人数，补足少掉的部分，剩余价值总量也可以保持不变。"
+      "paragraphIndex": 10,
+      "text": "顺着第一条规律再分两步往下推，就能看清把不同总资本放到一起对比时的第三条规律。"
     },
     {
       "id": "ch09-s01-n0038",
       "index": 37,
       "paragraphIndex": 10,
-      "text": "不过，用提高剩余价值率或延长工作日来弥补工人人数和可变资本的减少，有一道不可能跨越的界限。"
+      "text": "第一步先单看可变资本这一头：只要剩余价值率（剥削程度）和劳动力价值（必要劳动时间）已经给定，预付的可变资本越大，生产出来的新价值和剩余价值量自然越大。"
     },
     {
       "id": "ch09-s01-n0039",
       "index": 38,
       "paragraphIndex": 10,
-      "text": "无论劳动力价值是多少，无论工人每天维持自身需要劳动 2 小时还是 10 小时，一个人一天能创造的价值都必然少于 24 小时劳动所创造的价值。"
+      "text": "因为工作日的界限和必要劳动时间的界限既然都已定死，单个资本家能生产多少新价值和剩余价值，就完全取决于他调动了多少活劳动；而活劳动的多少取决于他剥削的工人人数，人数又由他预付的可变资本额决定。"
     },
     {
       "id": "ch09-s01-n0040",
       "index": 39,
       "paragraphIndex": 10,
-      "text": "假定 24 小时劳动表现为 12 先令，也就是 4 塔勒，那么一名工人每天创造的价值一定少于 4 塔勒。"
+      "text": "所以在剩余价值率和劳动力价值给定时，生产出来的剩余价值量同预付的可变资本额成正比。"
     },
     {
       "id": "ch09-s01-n0041",
       "index": 40,
-      "paragraphIndex": 10,
-      "text": "仍假定工人每天需要劳动 6 小时来补偿劳动力价值。"
+      "paragraphIndex": 11,
+      "text": "第二步再把整笔总资本搬上来对比。"
     },
     {
       "id": "ch09-s01-n0042",
       "index": 41,
-      "paragraphIndex": 10,
-      "text": "500 塔勒可变资本雇用 500 名工人，实行 12 小时工作日，剩余价值率为 100%，每天就产生 500 塔勒剩余价值，也就是 500 人各提供 6 小时剩余劳动。"
+      "paragraphIndex": 11,
+      "text": "我们知道，资本家总是把总资本分成两部分：一部分买生产资料，是不变资本；另一部分买活劳动力，是可变资本。"
     },
     {
       "id": "ch09-s01-n0043",
       "index": 42,
-      "paragraphIndex": 10,
-      "text": "如果把可变资本降到 100 塔勒，只雇用 100 名工人，同时把工作日延长到 18 小时，使剩余价值率提高到 200%，每天也只能产生 200 塔勒剩余价值，也就是 100 人各提供 12 小时剩余劳动。"
+      "paragraphIndex": 11,
+      "text": "就算生产方式相同，不同行业里不变资本同可变资本的比例也各不相同；同一行业内部，只要技术基础和生产的社会组织方式变了，这个比例也会变。"
     },
     {
       "id": "ch09-s01-n0044",
       "index": 43,
-      "paragraphIndex": 10,
-      "text": "这 100 人还在必要劳动时间中新创造了 100 塔勒，用来补回预付的可变资本。"
+      "paragraphIndex": 11,
+      "text": "但不管一笔资本怎样拆成这两部分，不管可变资本同不变资本之比是 1:2、1:10 还是 1:x，刚才的规律都不受影响；因为前面已经分析过，不变资本的价值虽然会在产品总价值里重新露面，却分毫不进入当期新创造的价值。"
     },
     {
       "id": "ch09-s01-n0045",
       "index": 44,
-      "paragraphIndex": 10,
-      "text": "加上这部分价值，他们当天新创造的价值总额是 300 塔勒，而且永远不可能达到 400 塔勒，也就是 100 人每人劳动满 24 小时所创造的价值。"
+      "paragraphIndex": 11,
+      "text": "要雇用 1000 名纺纱工，当然比雇用 100 名需要更多原料和纱锭；但不管这些额外生产资料本钱是多是少、价格是涨是跌还是保持不变，对使用它们的工人能创造出多少新价值和剩余价值，都没有半点影响。"
     },
     {
       "id": "ch09-s01-n0046",
       "index": 45,
-      "paragraphIndex": 10,
-      "text": "平均工作日受人的身体条件限制，必然短于 24 小时。"
+      "paragraphIndex": 11,
+      "text": "因此，第三条规律就表现为：在劳动力价值给定且剥削程度相等时，不同总资本生产出来的新价值和剩余价值量，同各自的可变资本部分（转化为活劳动力的部分）直接成正比。"
     },
     {
       "id": "ch09-s01-n0047",
       "index": 46,
-      "paragraphIndex": 10,
-      "text": "这便给可变资本的减少能够由剩余价值率提高补偿到什么程度，规定了绝对上限，也给工人人数的减少能够由榨取程度提高补偿到什么程度，规定了绝对上限。"
+      "paragraphIndex": 12,
+      "text": "这条规律显然同人们凭肉眼看到的日常经验唱反调。"
     },
     {
       "id": "ch09-s01-n0048",
       "index": 47,
-      "paragraphIndex": 10,
-      "text": "这是第二条规律。"
+      "paragraphIndex": 12,
+      "text": "谁都知道，要是投入同样多的一笔总资本（或按总资本算利润率），棉纺厂老板花在机器原料上的不变资本占比多、发工资的可变资本占比少，面包房老板则是可变资本占比多、不变资本占比少；可棉纺厂老板赚到的利润或剩余价值，并不会因此就比面包房老板少。"
     },
     {
       "id": "ch09-s01-n0049",
       "index": 48,
-      "paragraphIndex": 10,
-      "text": "它能解释后面将要分析的一种矛盾：资本总想尽量少雇工人、尽量减少转化为劳动力的可变资本，同时又想生产尽可能多的剩余价值。"
+      "paragraphIndex": 12,
+      "text": "要解开这个表面矛盾，中间还得补上许多过渡环节（留待第三卷揭晓）；这就好比在初等代数里 0分之0 毫无意义，必须一路学到微积分里的极限、补上许多中间环节，才能理解 0分之0 可以对应一个实实在在的数值。"
     },
     {
       "id": "ch09-s01-n0050",
       "index": 49,
-      "paragraphIndex": 10,
-      "text": "反过来，如果工人人数或可变资本虽然增加，却仍不足以抵消剩余价值率的下降，剩余价值总量就会减少。"
+      "paragraphIndex": 12,
+      "text": "早先真正探求价值规律的古典经济学（如亚当·斯密、李嘉图等人），虽然从未明确写出这条规律，却本能地坚持它，因为它是价值规律的必然结果；只是古典经济学没找齐中间环节，企图跳过中间过程硬圆矛盾，强行把表面上的“利润”直接等同于“剩余价值”。"
     },
     {
       "id": "ch09-s01-n0051",
       "index": 50,
-      "paragraphIndex": 11,
-      "text": "剩余价值总量由剩余价值率和预付可变资本共同决定，由此可以得出第三条规律。"
+      "paragraphIndex": 12,
+      "text": "以后会看到，李嘉图学派正是栽在这块绊脚石上的。"
     },
     {
       "id": "ch09-s01-n0052",
       "index": 51,
-      "paragraphIndex": 11,
-      "text": "假定剩余价值率、劳动力价值和必要劳动时间都不变，可变资本越多，生产出的新价值和剩余价值就越多。"
+      "paragraphIndex": 12,
+      "text": "至于只看市场表象的庸俗经济学，更是半点长进也没有，因此在这里也跟在别处一样，干脆死揪着日常假象来否定背后支配现象的规律。"
     },
     {
       "id": "ch09-s01-n0053",
       "index": 52,
-      "paragraphIndex": 11,
-      "text": "工作日及其中的必要劳动时间既然已经给定，一个资本家能生产多少新价值和剩余价值，就只取决于他推动了多少劳动。"
+      "paragraphIndex": 12,
+      "text": "哲学家斯宾诺莎曾说“无知不是论据”，庸俗经济学却反其道而行之：只因自己想不通中间环节，就把这份“无知”当成了推翻规律的“充足理由”。"
     },
     {
       "id": "ch09-s01-n0054",
       "index": 53,
-      "paragraphIndex": 11,
-      "text": "按照这些假定，劳动总量取决于他雇用了多少工人，而工人人数又取决于他预付了多少可变资本。"
+      "paragraphIndex": 13,
+      "text": "把视野放大到全社会，一个社会的总资本日复一日调动的全部劳动，可以看作一个合并的“社会总工作日”。"
     },
     {
       "id": "ch09-s01-n0055",
       "index": 54,
-      "paragraphIndex": 11,
-      "text": "因此，在剩余价值率和劳动力价值不变时，剩余价值总量同预付可变资本成正比。"
+      "paragraphIndex": 13,
+      "text": "比如全社会有 100 万名工人，每人平均每天干 10 小时，社会总工作日就是 1000 万小时。"
     },
     {
       "id": "ch09-s01-n0056",
       "index": 55,
-      "paragraphIndex": 11,
-      "text": "我们知道，资本家把资本分成两部分。"
+      "paragraphIndex": 13,
+      "text": "只要平均工作日的长度已经定死，不管这道界限出于生理极限还是社会规定，要增加剩余价值量就只能增加工人人数，也就是扩大工人人口。"
     },
     {
       "id": "ch09-s01-n0057",
       "index": 56,
-      "paragraphIndex": 11,
-      "text": "一部分用于购买生产资料，是不变资本。"
+      "paragraphIndex": 13,
+      "text": "在这里，人口增长成了社会总资本生产剩余价值的数学上限。"
     },
     {
       "id": "ch09-s01-n0058",
       "index": 57,
-      "paragraphIndex": 11,
-      "text": "另一部分用于购买活劳动力，是可变资本。"
+      "paragraphIndex": 13,
+      "text": "反过来，如果人口规模给定，这道上限就取决于工作日最多能延长到什么地步。"
     },
     {
       "id": "ch09-s01-n0059",
       "index": 58,
-      "paragraphIndex": 11,
-      "text": "采用同一种生产方式时，不同行业的不变资本和可变资本比例不同。"
+      "paragraphIndex": 13,
+      "text": "不过，到目前为止我们只讨论了单纯靠延长工作时间来榨取剩余价值，上面这条规律也只对这一种情况适用。"
     },
     {
       "id": "ch09-s01-n0060",
       "index": 59,
-      "paragraphIndex": 11,
-      "text": "同一行业的技术基础和生产组织发生变化，这个比例也会改变。"
+      "paragraphIndex": 13,
+      "text": "下一章就会看到，就算人口和工时都定死了，资本家还能靠提高生产力、缩短工人养活自己的必要劳动时间，榨出更多剩余价值。"
     },
     {
       "id": "ch09-s01-n0061",
       "index": 60,
-      "paragraphIndex": 11,
-      "text": "但无论一笔资本怎样分成这两部分，无论可变资本与不变资本之比是 1∶2、1∶10 还是 1∶x，都不会改变刚才的规律。"
+      "paragraphIndex": 14,
+      "text": "从前面的考察还能看出，并不是随便一笔小钱或任意大小的价值都能变成资本；货币或商品所有者要把手里的钱变成资本，手头至少得先凑够一笔最低数额的货币或交换价值。"
     },
     {
       "id": "ch09-s01-n0062",
       "index": 61,
-      "paragraphIndex": 11,
-      "text": "原因是，不变资本的价值虽然会重新出现在产品价值中，却不会进入生产过程中新增的价值。"
+      "paragraphIndex": 14,
+      "text": "单从理论底线算起，要想常年不间断地榨取剩余价值，可变资本起码得够常年雇上 1 名工人，支付他全年的劳动力成本。"
     },
     {
       "id": "ch09-s01-n0063",
       "index": 62,
-      "paragraphIndex": 11,
-      "text": "使用 1,000 名纺纱工，当然比使用 100 名需要更多原料、纺锭和其他生产资料。"
+      "paragraphIndex": 14,
+      "text": "要是这名工人自己拥有生产资料，又满足于过工人的生活，那么每天只要干够再生产自身生活资料的时间就行，比方说 8 小时，因此也只需要 8 小时够用的生产资料。"
     },
     {
       "id": "ch09-s01-n0064",
       "index": 63,
-      "paragraphIndex": 11,
-      "text": "不过，这些新增生产资料的价值无论高低、增减或保持不变，都不影响使用它们的劳动力怎样创造新价值。"
+      "paragraphIndex": 14,
+      "text": "可资本家除了这 8 小时，还要让他再干比方说 4 小时剩余劳动，这就得额外掏一笔钱，添置这 4 小时所需的生产资料。"
     },
     {
       "id": "ch09-s01-n0065",
       "index": 64,
-      "paragraphIndex": 11,
-      "text": "因此，第三条规律可以写成：在劳动力价值和受榨取程度相同时，不同资本生产的新价值和剩余价值总量，同各自的可变资本成正比，也就是同它们转化为活劳动力的资本部分成正比。"
+      "paragraphIndex": 14,
+      "text": "但光雇这么 1 个人，还远远当不成真正的资本家：按这个假定，每名工人每天只替老板多创造 4 小时劳动的价值，而维持普通工人一天的生活需要 8 小时劳动创造的价值，所以他至少得雇 2 名工人，靠每天占有的剩余价值才刚够自己像普通工人那样维持生计。"
     },
     {
       "id": "ch09-s01-n0066",
       "index": 65,
-      "paragraphIndex": 12,
-      "text": "这条规律显然同日常看到的现象相矛盾。"
+      "paragraphIndex": 14,
+      "text": "可要是仅仅这样，他办厂生产的目的就只是混口饭吃，而不是增加财富了；但资本主义生产恰恰是以增加财富为前提的。"
     },
     {
       "id": "ch09-s01-n0067",
       "index": 66,
-      "paragraphIndex": 12,
-      "text": "人人都知道，按总资本的比例计算，棉纺厂使用的不变资本很多、可变资本很少，可它得到的利润或剩余价值并不比使用较多可变资本、较少不变资本的面包房低。"
+      "paragraphIndex": 14,
+      "text": "哪怕他只想过得比普通工人好一倍（每天消费相当于 16 小时劳动创造的价值），同时把生产出来的剩余价值拿出一半重新转化为资本（另留 16 小时劳动创造的价值用于积累，合计每天需 32 小时剩余劳动），按每人每天提供 4 小时算，他就必须雇够 8 名工人；相应地，预付总资本的最低门槛，也必须按每名工人配齐工资和 12 小时生产资料的标准，整体放大到原先雇 1 人时的 8 倍。"
     },
     {
       "id": "ch09-s01-n0068",
       "index": 67,
-      "paragraphIndex": 12,
-      "text": "要解释这个表面矛盾，还需要补上许多中间环节。"
+      "paragraphIndex": 15,
+      "text": "当然，他自己也可以像手下工人一样亲自下场干活，但那样他就只是介于资本家和工人之间的中间人物，成了一名“小业主”。"
     },
     {
       "id": "ch09-s01-n0069",
       "index": 68,
-      "paragraphIndex": 12,
-      "text": "初等代数也要经过若干步骤，才能说明 0 ÷ 0 可以表示一个实际的量。"
+      "paragraphIndex": 15,
+      "text": "资本主义生产发展到一定高度后，就要求资本家彻底脱离体力劳动，能够把自己的全部时间专门用来占有并监督别人的劳动，以及售卖这些劳动的产品；只有这样，他才真正作为代表资本行事的资本家发挥作用。"
     },
     {
       "id": "ch09-s01-n0070",
       "index": 69,
-      "paragraphIndex": 12,
-      "text": "古典经济学虽然从未明确写出这条规律，却本能地坚持它，因为它是价值规律的必然结果。"
+      "paragraphIndex": 15,
+      "text": "当年中世纪的行会制度为了强行阻止手工业师傅变成资本家，就把每名师傅最多准许雇用的帮工人数死死限制在极低的水平上。"
     },
     {
       "id": "ch09-s01-n0071",
       "index": 70,
-      "paragraphIndex": 12,
-      "text": "古典经济学用强行抽象的办法，试图使这条规律避开表面现象中的矛盾。"
+      "paragraphIndex": 15,
+      "text": "只有当投入生产的最低预付资本远远跨过中世纪行会的最高限额时，货币或商品所有者才真正变成了资本家。"
     },
     {
       "id": "ch09-s01-n0072",
       "index": 71,
-      "paragraphIndex": 12,
-      "text": "以后会看到，李嘉图学派怎样在这块绊脚石上跌倒。"
+      "paragraphIndex": 15,
+      "text": "在这里，正如在自然科学里一样，黑格尔在《逻辑学》中发现的规律得到了印证：单纯数量上的变化积累到一定节点，就会发生质变，转化为性质上的差别。"
     },
     {
       "id": "ch09-s01-n0073",
       "index": 72,
-      "paragraphIndex": 12,
-      "text": "庸俗经济学“确实什么也没有学到”，却在这里和其他地方一样，拿表面现象反对支配现象的规律。"
+      "paragraphIndex": 16,
+      "text": "个人要变成真正的资本家所必须跨过的最低价值门槛，并不是固定不变的：在资本主义生产的不同发展阶段上高低不同；在同一发展阶段上，也会因各行业特殊的技术条件而大不相同。"
     },
     {
       "id": "ch09-s01-n0074",
       "index": 73,
-      "paragraphIndex": 12,
-      "text": "它不赞成斯宾诺莎，反而相信“无知就是充分的理由”。"
+      "paragraphIndex": 16,
+      "text": "有些生产部门在资本主义刚起步时就需要很大一笔最低资本，超出了当时任何私人单枪匹马能掌握的数额。"
     },
     {
       "id": "ch09-s01-n0075",
       "index": 74,
-      "paragraphIndex": 13,
-      "text": "一个社会的总资本每天推动的全部劳动，可以看成一个总工作日。"
+      "paragraphIndex": 16,
+      "text": "这一方面促成了国家对这类私人的财政补贴，比如 17 世纪财政大臣柯尔贝尔时期的法国，以及一直延续到我们这个时代的某些德意志邦国；另一方面也促成了享有法定垄断权、专门经营某些工商业部门的特权公司，它们正是现代股份公司的先驱。"
     },
     {
       "id": "ch09-s01-n0076",
       "index": 75,
-      "paragraphIndex": 13,
-      "text": "例如，社会有 100 万名工人，每人平均每天劳动 10 小时，那么社会总工作日就是 1,000 万小时。"
+      "paragraphIndex": 17,
+      "text": "到这里，我们从第五章起对“绝对剩余价值生产”的考察就要告一段落了。"
     },
     {
       "id": "ch09-s01-n0077",
       "index": 76,
-      "paragraphIndex": 13,
-      "text": "如果平均工作日的长度已经给定，无论这道界限来自身体条件还是社会规定，增加剩余价值总量的唯一办法就是增加工人人数，也就是扩大工人人口。"
+      "paragraphIndex": 17,
+      "text": "回顾整个生产过程，资本家和雇佣工人的关系发生了许多变化，资本本身的特征也进一步展开；这里不纠缠细节，只重点总结几条主线。"
     },
     {
       "id": "ch09-s01-n0078",
       "index": 77,
-      "paragraphIndex": 13,
-      "text": "在这个条件下，可供资本使用的工人人口能增加到多少，就给社会总资本能够生产的剩余价值规定了数学上限。"
+      "paragraphIndex": 18,
+      "text": "第一，在生产过程内部，资本发展成了对劳动的指挥权，也就是对正在干活的劳动力、对工人本人的直接管辖。"
     },
     {
       "id": "ch09-s01-n0079",
       "index": 78,
-      "paragraphIndex": 13,
-      "text": "反过来，如果工人人口规模已经给定，剩余价值的上限就取决于工作日最多能够延长到什么程度。"
+      "paragraphIndex": 18,
+      "text": "站在资本位置上行事的资本家时刻盯着工人，督促他把活干得规规矩矩，并保持应有的劳动强度。"
     },
     {
       "id": "ch09-s01-n0080",
       "index": 79,
-      "paragraphIndex": 13,
-      "text": "下一章会看到，这条规律只适用于我们到目前为止所分析的这种剩余价值生产方式。"
+      "paragraphIndex": 19,
+      "text": "第二，资本还发展成了一种强制关系，逼着工人阶级干出远超自身狭小生活需要所规定的活来。"
     },
     {
       "id": "ch09-s01-n0081",
       "index": 80,
-      "paragraphIndex": 14,
-      "text": "前面的分析还说明，不是任何一笔钱或价值都能变成资本。"
+      "paragraphIndex": 19,
+      "text": "资本在逼迫别人卖命干活、榨取剩余劳动和剥削劳动力上，论狠劲、贪婪无度和实际效率，全都远远超过了奴隶制、农奴制等过去一切靠直接强迫劳动运转的旧生产制度。"
     },
     {
       "id": "ch09-s01-n0082",
       "index": 81,
-      "paragraphIndex": 14,
-      "text": "要完成这种转变，个人手中至少要有一定数量的钱或交换价值。"
+      "paragraphIndex": 20,
+      "text": "第三，资本起初只是按历史上现成的技术条件把劳动收归自己支配，并没有立刻改造生产方式本身。"
     },
     {
       "id": "ch09-s01-n0083",
       "index": 82,
-      "paragraphIndex": 14,
-      "text": "可变资本的最低限度，是购买一份劳动力的费用，这份劳动力全年每天都被用来生产剩余价值。"
+      "paragraphIndex": 20,
+      "text": "因此，我们到目前为止考察的这种单纯靠延长工作日来生产剩余价值的办法，看起来并不依赖生产方式本身的变革：不管在老派的手工面包房里，还是在现代的机器棉纺厂里，它都同样管用。"
     },
     {
       "id": "ch09-s01-n0084",
       "index": 83,
-      "paragraphIndex": 14,
-      "text": "假如工人拥有自己的生产资料，并且只求维持普通工人的生活，那么他每天只要劳动足以再生产生活资料的时间，例如 8 小时，也只需要供 8 小时劳动使用的生产资料。"
+      "paragraphIndex": 21,
+      "text": "第四，只要把视角从“劳动过程”切到“价值增殖过程”，人和物的关系就彻底颠倒了过来。"
     },
     {
       "id": "ch09-s01-n0085",
       "index": 84,
-      "paragraphIndex": 14,
-      "text": "资本家却要让工人在这 8 小时以外再劳动 4 小时，因此还要购买供这 4 小时使用的生产资料。"
+      "paragraphIndex": 21,
+      "text": "早先单从劳动过程看生产时，工人面对的生产资料并不是资本，纯粹只是他开展生产活动的工具和材料。"
     },
     {
       "id": "ch09-s01-n0086",
       "index": 85,
-      "paragraphIndex": 14,
-      "text": "按照这个例子，每名工人每天提供 4 小时剩余劳动。"
+      "paragraphIndex": 21,
+      "text": "比如在制革厂里，工人只把兽皮当作加工对象，他揉搓制革的只是普通兽皮，当然不是在剥资本家的皮。"
     },
     {
       "id": "ch09-s01-n0087",
       "index": 86,
-      "paragraphIndex": 14,
-      "text": "资本家必须至少雇用两名工人，才能仅靠每天占有的剩余劳动维持一名普通工人的生活。"
+      "paragraphIndex": 21,
+      "text": "可一旦从价值增殖过程来看，画面顿时翻了个个儿：生产资料立刻变成了吸食别人劳动的工具。"
     },
     {
       "id": "ch09-s01-n0088",
       "index": 87,
-      "paragraphIndex": 14,
-      "text": "如果他想过得比普通工人好一倍，同时还把得到的剩余价值拿出一半重新转化为资本，那就得雇用 8 名工人，并把预付资本提高到最初购买一份劳动力所需最低资本的 8 倍。"
+      "paragraphIndex": 21,
+      "text": "不再是工人使用生产资料，反倒是生产资料在驱使工人；它们不再作为生产活动的物质材料被工人消耗，反过来把工人当成催动自身“生命过程”的酵母来吞噬消耗，而资本的生命过程无非就是价值不断自我增殖的运动。"
     },
     {
       "id": "ch09-s01-n0089",
       "index": 88,
-      "paragraphIndex": 14,
-      "text": "资本家当然也可以像工人一样亲自参加生产，但那时他只是介于资本家和工人之间的“小业主”。"
+      "paragraphIndex": 21,
+      "text": "熔炉和厂房要是夜里停火歇着、吸不到活劳动，对资本家来说就是“纯粹损失”；于是熔炉和厂房就仿佛拥有了“要求工人上夜班的权利”。"
     },
     {
       "id": "ch09-s01-n0090",
       "index": 89,
-      "paragraphIndex": 14,
-      "text": "资本主义生产发展到一定程度以后，资本家必须能够把自己的全部时间用于占有和监督他人的劳动，并出售这些劳动生产的产品。"
+      "paragraphIndex": 21,
+      "text": "货币只要转化成生产资料，这些死物就摇身变成了支配和强迫别人提供劳动与剩余劳动的权利凭证和强制凭证。"
     },
     {
       "id": "ch09-s01-n0091",
       "index": 90,
-      "paragraphIndex": 14,
-      "text": "只有这样，他才真正作为资本的人格化身发挥作用。"
+      "paragraphIndex": 22,
+      "text": "死劳动同活劳动、已有价值同创造价值的活力量之间，就这样发生了资本主义特有的颠倒，甚至颠倒到了近乎疯魔的地步。"
     },
     {
       "id": "ch09-s01-n0092",
       "index": 91,
-      "paragraphIndex": 14,
-      "text": "中世纪的行会制度严格限制一名师傅最多可以雇用多少工人，正是要阻止手工业师傅变成资本家。"
+      "paragraphIndex": 22,
+      "text": "最后看一个真实案例，瞧瞧这种颠倒在资本家脑子里会折射出怎样荒唐的画面。"
     },
     {
       "id": "ch09-s01-n0093",
       "index": 92,
-      "paragraphIndex": 14,
-      "text": "只有生产所需的最低预付资本远远超过中世纪行会允许的规模，货币或商品所有者才真正变成资本家。"
+      "paragraphIndex": 22,
+      "text": "1848—1850 年英国厂主抗拒十小时工作日的风波期间，西苏格兰佩斯利镇有家亚麻和棉纺企业叫卡莱尔父子公司，按官方报告的吹捧，这是“西苏格兰历史最久、最体面的老字号之一，1752 年创立以来世代由同一家族执掌”。"
     },
     {
       "id": "ch09-s01-n0094",
       "index": 93,
-      "paragraphIndex": 14,
-      "text": "在这里，黑格尔在《逻辑学》中提出的规律也得到证明：单纯的数量变化达到一定程度，就会转化为性质上的差别。"
+      "paragraphIndex": 22,
+      "text": "公司掌门人这位“绝顶聪明”的绅士，在 1849 年 4 月 25 日《格拉斯哥每日邮报》上发表了一封题为《接力制》的公开信。"
     },
     {
       "id": "ch09-s01-n0095",
       "index": 94,
-      "paragraphIndex": 15,
-      "text": "个人要真正成为资本家，必须掌握的最低价值量并不是固定的。"
+      "paragraphIndex": 22,
+      "text": "所谓“接力制”，就是厂主让工人分批轮班换人、好让机器突破十小时限制连轴转的排班制度；信里顺嘴冒出了下面这段荒唐得近乎天真的奇谈：“现在让我们看看，把工作时间从 12 小时减到 10 小时会带来哪些祸害吧……这些祸害‘总计起来’，就是对厂主的前途和财产造成最严重的损害。"
     },
     {
       "id": "ch09-s01-n0096",
       "index": 95,
-      "paragraphIndex": 15,
-      "text": "它会随着资本主义生产的发展阶段而变化，在同一发展阶段，也会因各行业的技术条件不同而不同。"
+      "paragraphIndex": 22,
+      "text": "假如他〔瞧，厂主竟大言不惭地说成是‘他自己’干 12 小时，其实卖命干活的是他雇的工人，也就是厂主们平日嘴里的‘人手’〕原本每天开工 12 小时，现在被限制到 10 小时，那么他厂里每 12 台机器或纱锭就会缩水成 10 台；将来要是卖掉工厂，每 12 台机器也只能按 10 台估价，这样一来，全国每家工厂的价值都会被削掉六分之一。”"
     },
     {
       "id": "ch09-s01-n0097",
       "index": 96,
-      "paragraphIndex": 15,
-      "text": "有些行业在资本主义发展初期就需要很大一笔最低资本，超过任何个人当时能够掌握的数量。"
+      "paragraphIndex": 23,
+      "text": "瞧瞧这位西苏格兰世袭老板的祖传资本脑袋！"
     },
     {
       "id": "ch09-s01-n0098",
       "index": 97,
-      "paragraphIndex": 15,
-      "text": "于是，一方面，国家会向私人提供补贴，例如柯尔贝尔时代的法国，以及直到我们这个时代的一些德国国家。"
+      "paragraphIndex": 23,
+      "text": "在他脑子里，纱锭等生产资料自身的价值，早已同它们充当资本、每天吞食一定量无偿劳动的增殖属性搅成了一团浆糊。"
     },
     {
       "id": "ch09-s01-n0099",
       "index": 98,
-      "paragraphIndex": 15,
-      "text": "另一方面，会出现获得法定垄断权、经营某些工业和商业部门的公司，它们就是现代股份公司的先驱。"
+      "paragraphIndex": 23,
+      "text": "卡莱尔公司的掌门人居然当真以为，卖工厂时，买主付给他的不只是纱锭本身的价值，还得外加纱锭替他增殖的本事；换句话说，买主不光要付造出同类纱锭所耗费、凝结在纱锭里的劳动，还得把这些纱锭每天帮他从佩斯利老实的西苏格兰工人身上榨出来的剩余劳动也一并买下！"
     },
     {
       "id": "ch09-s01-n0100",
       "index": 99,
-      "paragraphIndex": 16,
-      "text": "生产过程中，资本家和雇佣工人的关系发生了许多变化，资本本身的含义也进一步发展。"
-    },
-    {
-      "id": "ch09-s01-n0101",
-      "index": 100,
-      "paragraphIndex": 16,
-      "text": "这里不再逐项讨论，只强调几个要点。"
-    },
-    {
-      "id": "ch09-s01-n0102",
-      "index": 101,
-      "paragraphIndex": 17,
-      "text": "在生产过程中，资本首先发展成对劳动的指挥权，也就是对正在发挥作用的劳动力、对工人本人的指挥权。"
-    },
-    {
-      "id": "ch09-s01-n0103",
-      "index": 102,
-      "paragraphIndex": 17,
-      "text": "资本的人格化身——资本家——负责监督工人，确保他正确地工作，并保持应有的劳动强度。"
-    },
-    {
-      "id": "ch09-s01-n0104",
-      "index": 103,
-      "paragraphIndex": 18,
-      "text": "资本还发展成一种强制关系，迫使工人阶级提供的劳动超过维持自身生活所需要的范围。"
-    },
-    {
-      "id": "ch09-s01-n0105",
-      "index": 104,
-      "paragraphIndex": 18,
-      "text": "资本制造并占有他人的辛劳，榨取剩余劳动，消耗劳动力。"
-    },
-    {
-      "id": "ch09-s01-n0106",
-      "index": 105,
-      "paragraphIndex": 18,
-      "text": "在这方面，它表现出的强度、无限欲望和效率，超过了以直接强迫劳动为基础的所有旧生产制度。"
-    },
-    {
-      "id": "ch09-s01-n0107",
-      "index": 106,
-      "paragraphIndex": 19,
-      "text": "资本起初只是在历史上已经存在的技术条件下支配劳动，并不会立刻改变生产方式。"
-    },
-    {
-      "id": "ch09-s01-n0108",
-      "index": 107,
-      "paragraphIndex": 19,
-      "text": "因此，我们到目前为止所分析的剩余价值生产，只靠延长工作日就能实现，并不依赖生产方式本身发生变化。"
-    },
-    {
-      "id": "ch09-s01-n0109",
-      "index": 108,
-      "paragraphIndex": 19,
-      "text": "无论在老式面包房，还是在现代棉纺厂，它都同样有效。"
-    },
-    {
-      "id": "ch09-s01-n0110",
-      "index": 109,
-      "paragraphIndex": 20,
-      "text": "如果只把生产看成劳动过程，工人面对的生产资料并不是资本，只是他进行有目的的生产活动所使用的材料和工具。"
-    },
-    {
-      "id": "ch09-s01-n0111",
-      "index": 110,
-      "paragraphIndex": 20,
-      "text": "例如，在制革厂里，工人处理的只是作为劳动对象的兽皮，他硝的并不是资本家的皮。"
-    },
-    {
-      "id": "ch09-s01-n0112",
-      "index": 111,
-      "paragraphIndex": 20,
-      "text": "可是，一旦从价值增殖过程来看生产，情况就完全不同了。"
-    },
-    {
-      "id": "ch09-s01-n0113",
-      "index": 112,
-      "paragraphIndex": 20,
-      "text": "生产资料立刻变成吸收他人劳动的工具。"
-    },
-    {
-      "id": "ch09-s01-n0114",
-      "index": 113,
-      "paragraphIndex": 20,
-      "text": "不再是工人使用生产资料，而是生产资料使用工人。"
-    },
-    {
-      "id": "ch09-s01-n0115",
-      "index": 114,
-      "paragraphIndex": 20,
-      "text": "它们不再作为工人生产活动的物质要素被他消耗，反而把工人作为维持自身生命的酵母加以消耗。"
-    },
-    {
-      "id": "ch09-s01-n0116",
-      "index": 115,
-      "paragraphIndex": 20,
-      "text": "资本的“生命”，正是价值通过不断增殖而运动。"
-    },
-    {
-      "id": "ch09-s01-n0117",
-      "index": 116,
-      "paragraphIndex": 20,
-      "text": "对资本家来说，熔炉和厂房如果在夜间休息，不能吸收活劳动，就是“纯粹损失”。"
-    },
-    {
-      "id": "ch09-s01-n0118",
-      "index": 117,
-      "paragraphIndex": 20,
-      "text": "于是，熔炉和厂房仿佛取得了要求劳动力上夜班的权利。"
-    },
-    {
-      "id": "ch09-s01-n0119",
-      "index": 118,
-      "paragraphIndex": 20,
-      "text": "货币只要转化成生产过程中的物质条件，也就是生产资料，这些生产资料便同时变成要求他人劳动和剩余劳动的权利凭证和强制凭证。"
-    },
-    {
-      "id": "ch09-s01-n0120",
-      "index": 119,
-      "paragraphIndex": 20,
-      "text": "死劳动和活劳动、已有价值和创造价值的力量之间的关系，就这样发生了资本主义特有的颠倒，甚至变得近乎疯狂。"
-    },
-    {
-      "id": "ch09-s01-n0121",
-      "index": 120,
-      "paragraphIndex": 20,
-      "text": "最后来看一个例子，看看这种颠倒怎样反映在资本家的头脑中。"
-    },
-    {
-      "id": "ch09-s01-n0122",
-      "index": 121,
-      "paragraphIndex": 20,
-      "text": "1848—1850 年英国厂主反叛期间，西苏格兰一家历史最久、声望最高的企业——佩斯利的卡莱尔父子公司——主管给 1849 年 4 月 25 日的《格拉斯哥每日邮报》写了一封信。"
-    },
-    {
-      "id": "ch09-s01-n0123",
-      "index": 122,
-      "paragraphIndex": 20,
-      "text": "这家公司成立于 1752 年，世代由同一家族经营。"
-    },
-    {
-      "id": "ch09-s01-n0124",
-      "index": 123,
-      "paragraphIndex": 20,
-      "text": "这位极其聪明的先生把信题为《接力制》，其中有一段天真得荒唐的话：“现在让我们看看，把工作日从 12 小时缩短到 10 小时会造成哪些损害……它会极其严重地损害厂主的前景和财产。"
-    },
-    {
-      "id": "ch09-s01-n0125",
-      "index": 124,
-      "paragraphIndex": 20,
-      "text": "假如他——也就是他的‘人手’——原来劳动 12 小时，现在被限制为 10 小时，那么他的工厂每 12 台机器或纺锭就会缩成 10 台。"
-    },
-    {
-      "id": "ch09-s01-n0126",
-      "index": 125,
-      "paragraphIndex": 20,
-      "text": "以后出售工厂时，每 12 台也只能按 10 台估价。"
-    },
-    {
-      "id": "ch09-s01-n0127",
-      "index": 126,
-      "paragraphIndex": 20,
-      "text": "这样一来，全国每家工厂的价值都会减少六分之一。”"
-    },
-    {
-      "id": "ch09-s01-n0128",
-      "index": 127,
-      "paragraphIndex": 21,
-      "text": "这位西苏格兰世袭资本家的头脑，已经把纺锭等生产资料本身的价值，同它们作为资本每天吸收一定数量无偿劳动的能力混为一谈。"
-    },
-    {
-      "id": "ch09-s01-n0129",
-      "index": 128,
-      "paragraphIndex": 21,
-      "text": "卡莱尔公司的主管竟然以为，出售工厂时，买方支付的不只是纺锭本身的价值，还要支付这些纺锭将来继续增殖的能力。"
-    },
-    {
-      "id": "ch09-s01-n0130",
-      "index": 129,
-      "paragraphIndex": 21,
-      "text": "换句话说，售价不仅包括制造同类纺锭所需的、已经凝结在其中的劳动，还包括这些纺锭每天帮助他从佩斯利那些老实的苏格兰工人身上榨取的剩余劳动。"
-    },
-    {
-      "id": "ch09-s01-n0131",
-      "index": 130,
-      "paragraphIndex": 21,
-      "text": "正因为如此，他才会认为，工作日缩短 2 小时以后，每 12 台纺纱机的售价也会缩成 10 台的售价。"
+      "paragraphIndex": 23,
+      "text": "正因如此，他才认定：只要工作日缩短两小时，每 12 台纺纱机的卖价就会缩水成 10 台的价钱！"
     }
-  ],
-  "audioManifestPath": "/audio/ch09-s01-v1-audio-a7cc47d68445/manifest.json"
+  ]
 }

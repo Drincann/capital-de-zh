@@ -7,9 +7,15 @@ import test from "node:test";
 import { setAdoptedVersion } from "../scripts/adoption-state.mjs";
 import { setAdoptedAudioVersion } from "../scripts/audio-adoption-state.mjs";
 import {
+  addUserFeedback,
+  readUserFeedback,
+  resolveUserFeedback,
+} from "../scripts/feedback-state.mjs";
+import {
   audioStateFor,
   collapseIdenticalVersions,
   createProgressState,
+  isRetranslationRecord,
 } from "../scripts/progress-state.mjs";
 
 const projectRoot = fileURLToPath(
@@ -395,7 +401,7 @@ test("chapter and section state reflects current review tasks and saved versions
       )
   );
   assert.match(labourProcess.preview, /## 一、劳动过程/);
-  assert.match(labourProcess.preview, /劳动力的实际使用，就是劳动/);
+  assert.match(labourProcess.preview, /(?:劳动力的实际使用|把劳动力实际用起来).*就是.*劳动/);
   assert.ok(
     ["source_ready", "in_progress", "completed"].includes(valorization.status)
   );
@@ -432,12 +438,12 @@ test("chapter and section state reflects current review tasks and saved versions
   const voiced = chapters
     .flatMap((chapter) => chapter.sections)
     .find((section) => section.unit_id === "ch07-s04");
-  assert.equal(voiced.adoptedVersionId, "ch07-s04-v1");
-  assert.equal(voiced.audio.status, "ready");
-  assert.equal(voiced.audio.exact, true);
+  assert.equal(voiced.adoptedVersionId, "ch07-s04-v2");
   assert.equal(voiced.audio.canGenerate, true);
   assert.equal(voiced.audio.models.find((model) => model.id === "seed-tts-2.0").canGenerate, true);
-  assert.equal(voiced.audio.chunkCount, 2);
+  const legacyVoiced = voiced.versions.find((v) => v.id === "ch07-s04-v1");
+  assert.equal(legacyVoiced.audio.status, "ready");
+  assert.equal(legacyVoiced.audio.chunkCount, 2);
 });
 
 test("adoption marker validates the unit and persists locally", async () => {
@@ -548,6 +554,97 @@ test("audio adoption is independent and validates the adopted translation", asyn
       setAdoptedAudioVersion(root, "unit-a", "unit-a-v2", "audio-2"),
       /当前采用的译文/,
     );
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+test("retranslation lineage, dual-column alignment, and feedback metadata work cleanly", async () => {
+  assert.equal(
+    isRetranslationRecord({ edition_lineage: "carbon-retranslation-v22" }),
+    true
+  );
+  assert.equal(
+    isRetranslationRecord({ standard_version: "reader-edition-v18" }),
+    false
+  );
+
+  const html = await readFile(
+    new URL("../public/index.html", import.meta.url),
+    "utf8"
+  );
+  assert.match(html, /data-diff-mode="split"/);
+  assert.match(html, /\/api\/feedback/);
+  assert.match(html, /notes-summary/);
+  assert.match(html, /split-sheet/);
+  assert.doesNotMatch(html, /retranslation-bar/);
+  assert.doesNotMatch(html, /border-left:\s*2px\s+solid/);
+
+  const helperSlice = html.match(
+    /function escapeHtml[\s\S]*?(?=\n\s*function renderVersionDiff)/
+  )?.[0];
+  assert.ok(helperSlice);
+  const alignComparisonBlocks = new Function(
+    `${helperSlice}; const model = { showTranslationNotes: true }; return alignComparisonBlocks;`
+  )();
+
+  const oldMd = [
+    "# 第一章",
+    "",
+    "资本主义生产方式统治的社会财富表现为庞大商品堆积[^25]。单个商品是它的元素形式，因此我们的研究从分析商品开始。",
+    "",
+    "商品首先是一个外在于人的对象。",
+    "",
+    "[^25]: 参见《政治经济学批判》第1页。",
+  ].join("\n");
+
+  const newMd = [
+    "# 第一章",
+    "",
+    "在资本主义生产方式占统治地位的社会里，财富总是呈现为庞大的商品堆积[^25]。",
+    "",
+    "而单个商品就是这种财富的基本元素形式，所以我们的研究就从分析商品开始[^36]。",
+    "",
+    "商品首先是一件外在于我们的物品，靠自己的属性来满足人的某种需要。",
+    "",
+    "[^25]: 卡尔·马克思：《政治经济学批判》，柏林1859年版，第3页。",
+    "",
+    "[^36]: 补回原采用版在跨章页界丢失的第36条脚注。",
+  ].join("\n");
+
+  const rows = alignComparisonBlocks(oldMd, newMd);
+  const splitRow = rows.find((r) => r.state === "split");
+  assert.ok(splitRow, "should detect 1:2 split paragraph alignment");
+  assert.equal(splitRow.leftBlocks.length, 1);
+  assert.equal(splitRow.rightBlocks.length, 2);
+
+  const restoredFootnote = rows.find(
+    (r) => r.section === "footnote" && r.footnoteKey === "36"
+  );
+  assert.ok(restoredFootnote, "should detect restored missing footnote [^36]");
+  assert.equal(restoredFootnote.state, "added");
+
+  const root = await mkdtemp(path.join(os.tmpdir(), "capital-feedback-"));
+  try {
+    await mkdir(path.join(root, "manifests"), { recursive: true });
+    await writeFile(
+      path.join(root, "manifests", "work-units.jsonl"),
+      `${JSON.stringify({ unit_id: "ch01-s01" })}\n`,
+      "utf8"
+    );
+    const created = await addUserFeedback(root, {
+      unitId: "ch01-s01",
+      versionId: "ch01-s01-v7",
+      anchorText: "呈现为庞大的商品堆积",
+      comment: "这里“呈现为”比“表现为”更清楚，建议全书保持统一。",
+    });
+    assert.equal(created.status, "open");
+    const list = await readUserFeedback(root);
+    assert.equal(list.length, 1);
+    assert.equal(list[0].version_id, "ch01-s01-v7");
+
+    const resolved = await resolveUserFeedback(root, { feedbackId: created.id });
+    assert.equal(resolved.status, "resolved");
   } finally {
     await rm(root, { recursive: true, force: true });
   }

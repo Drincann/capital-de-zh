@@ -215,13 +215,31 @@ export function audioStateFor(
   };
 }
 
+export const RETRANSLATION_LINEAGE = "carbon-retranslation-v22";
+export const RETRANSLATION_STANDARD = "reader-edition-v22";
+
+export function isRetranslationRecord(version = {}) {
+  return (
+    version.edition_lineage === RETRANSLATION_LINEAGE ||
+    version.standard_version === RETRANSLATION_STANDARD ||
+    version.isRetranslation === true
+  );
+}
+
 export function collapseIdenticalVersions(versions) {
   const distinct = new Map();
   versions.forEach((version) => {
     const normalized = version.preview.replace(/\r\n/g, "\n").trim();
     const key = normalized || `missing:${version.id}`;
     const existing = distinct.get(key);
-    if (!existing || (!existing.adopted && version.adopted)) {
+    if (
+      !existing ||
+      (!existing.adopted && version.adopted) ||
+      (!existing.adopted &&
+        !version.adopted &&
+        !existing.isRetranslation &&
+        version.isRetranslation)
+    ) {
       distinct.set(key, version);
     }
   });
@@ -246,7 +264,18 @@ async function optionalMtime(file) {
 
 function projectFile(root, file) {
   if (!file) return "";
-  return path.isAbsolute(file) ? file : path.join(root, file);
+  const normalized = String(file).replace(
+    /^[A-Za-z]:[/\\].*?outputs[/\\]capital-volume1-de-zh-new[/\\]/,
+    ""
+  );
+  const resolved = path.isAbsolute(normalized)
+    ? path.resolve(normalized)
+    : path.resolve(root, normalized);
+  const rootPrefix = root.endsWith(path.sep) ? root : `${root}${path.sep}`;
+  if (resolved !== root && !resolved.startsWith(rootPrefix)) {
+    return "";
+  }
+  return resolved;
 }
 
 function timeValue(value) {
@@ -330,6 +359,16 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
     "unit-versions.jsonl"
   );
   const adoptionsPath = path.join(root, "manifests", "adoptions.json");
+  const retranslationQueuePath = path.join(
+    root,
+    "manifests",
+    "retranslation-queue.json"
+  );
+  const userFeedbackPath = path.join(
+    root,
+    "manifests",
+    "user-feedback.jsonl"
+  );
   const releasesPath = path.join(root, "manifests", "releases.jsonl");
   const eventsPath = path.join(root, "progress", "events.jsonl");
   const audioIndexPath = path.join(root, "audio", "index.json");
@@ -345,6 +384,8 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
     tasksText,
     unitVersionsText,
     adoptionsText,
+    retranslationQueueText,
+    userFeedbackText,
     releasesText,
     eventsText,
     audioIndexText,
@@ -359,6 +400,8 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
     readFile(tasksPath, "utf8"),
     optionalText(unitVersionsPath),
     optionalText(adoptionsPath),
+    optionalText(retranslationQueuePath),
+    optionalText(userFeedbackPath),
     optionalText(releasesPath),
     readFile(eventsPath, "utf8"),
     optionalText(audioIndexPath),
@@ -374,6 +417,29 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
   const allTasks = parseJsonl(tasksText);
   const unitVersions = parseJsonl(unitVersionsText);
   const adoptions = adoptionsText.trim() ? JSON.parse(adoptionsText) : {};
+  const retranslationQueue = retranslationQueueText.trim()
+    ? JSON.parse(retranslationQueueText)
+    : { units: [] };
+  const queueByUnitId = new Map(
+    (retranslationQueue.units || []).map((item) => [item.unit_id, item])
+  );
+  const allFeedbacks = parseJsonl(userFeedbackText);
+  const feedbacksByUnitId = new Map();
+  for (const item of allFeedbacks) {
+    if (!item?.unit_id) continue;
+    const list = feedbacksByUnitId.get(item.unit_id) || [];
+    list.push({
+      id: item.id,
+      unitId: item.unit_id,
+      versionId: item.version_id || "",
+      anchorText: item.anchor_text || "",
+      comment: item.comment || "",
+      status: item.status || "open",
+      createdAt: item.created_at || "",
+      resolvedAt: item.resolved_at || "",
+    });
+    feedbacksByUnitId.set(item.unit_id, list);
+  }
   const releases = parseJsonl(releasesText);
   const events = parseJsonl(eventsText);
   const audioIndex = audioIndexText.trim()
@@ -440,10 +506,56 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
           const artifact = await optionalText(
             projectFile(root, version.artifact_path)
           );
+          const isRetranslation = isRetranslationRecord(version);
+          const translatorLabel = isRetranslation ? "新译" : "原译";
+          const notesRelPath =
+            version.notes_path ||
+            path.join(
+              "reader-edition",
+              "version-notes",
+              `${version.version_id}.json`
+            );
+          const notesRaw = await optionalText(projectFile(root, notesRelPath));
+          let translationNotes = null;
+          if (notesRaw.trim()) {
+            try {
+              const parsed = JSON.parse(notesRaw);
+              translationNotes = {
+                overview: String(parsed.overview || "").trim(),
+                highlights: Array.isArray(parsed.highlights)
+                  ? parsed.highlights
+                  : [],
+                comparedAgainst: String(parsed.compared_against || ""),
+                notes: Array.isArray(parsed.notes)
+                  ? parsed.notes.map((note, idx) => ({
+                      id: String(note.id || `n${idx + 1}`),
+                      category: String(note.category || "重译说明"),
+                      title: String(note.title || ""),
+                      anchorText: String(note.anchor_text || ""),
+                      oldText: String(note.old_text || ""),
+                      sourceRef: String(note.source_ref || ""),
+                      why: String(note.why || ""),
+                    }))
+                  : [],
+              };
+            } catch {
+              translationNotes = null;
+            }
+          }
+          const number = Number(version.number);
           const base = {
             id: version.version_id,
-            number: Number(version.number),
-            label: `第 ${Number(version.number)} 版`,
+            number,
+            label: `第 ${number} 版`,
+            displayLabel: `第 ${number} 版 · ${translatorLabel}`,
+            isRetranslation,
+            editionLineage:
+              version.edition_lineage ||
+              (isRetranslation ? RETRANSLATION_LINEAGE : "legacy-gpt"),
+            translatorLabel,
+            comparedVersionId: version.compared_version_id || "",
+            translationNotes,
+            noteCount: translationNotes?.notes?.length || 0,
             status:
               adoptions[definition.unit_id] === version.version_id
                 ? "已采用"
@@ -476,6 +588,41 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
       const current =
         versions.find((version) => version.id === adoptedVersionId) ||
         versions[0];
+      const latestRetranslation = versions.find(
+        (version) => version.isRetranslation
+      );
+      const latestLegacy = versions.find(
+        (version) => !version.isRetranslation
+      );
+      const hasRetranslation = Boolean(latestRetranslation);
+      const retranslationAdopted = Boolean(
+        adoptedVersionId &&
+          versions.find((version) => version.id === adoptedVersionId)
+            ?.isRetranslation
+      );
+      const queueItem = queueByUnitId.get(definition.unit_id);
+      const unitFeedbacks = (
+        feedbacksByUnitId.get(definition.unit_id) || []
+      ).sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)));
+      const openFeedbackCount = unitFeedbacks.filter(
+        (item) => item.status === "open"
+      ).length;
+      const retranslationStatus = openFeedbackCount
+        ? "feedback_open"
+        : retranslationAdopted
+          ? "adopted"
+          : hasRetranslation
+            ? "ready_for_review"
+            : queueItem?.status === "translating"
+              ? "translating"
+              : "pending";
+      const retranslationStatusLabels = {
+        feedback_open: `${openFeedbackCount}条反馈待改`,
+        adopted: "已采纳重译",
+        ready_for_review: "重译待审",
+        translating: "重译中",
+        pending: "待重译",
+      };
       const taskSummaries = await Promise.all(
         tasks.map(async (task) => {
           const state = taskState(task.status);
@@ -504,7 +651,18 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
         currentVersion: current?.number || 0,
         currentVersionId: current?.id || "",
         adoptedVersionId,
-        updatedAt: controller?.last_updated || "",
+        latestRetranslationVersionId: latestRetranslation?.id || "",
+        latestRetranslationNumber: latestRetranslation?.number || 0,
+        latestLegacyVersionId: latestLegacy?.id || "",
+        hasRetranslation,
+        retranslationAdopted,
+        retranslationStatus,
+        retranslationStatusLabel:
+          retranslationStatusLabels[retranslationStatus] || "待重译",
+        feedbacks: unitFeedbacks,
+        openFeedbackCount,
+        updatedAt:
+          latestRetranslation?.updatedAt || controller?.last_updated || "",
         preview: current?.preview || fallbackPreview.trim(),
         taskCount: taskSummaries.length,
         approvedTaskCount: approvedTasks,
@@ -556,6 +714,11 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
       versionCount: active.versionCount,
       completedSections: active.status === "completed" ? 1 : 0,
       totalSections: 1,
+      retranslatedSections: active.hasRetranslation ? 1 : 0,
+      adoptedRetranslationSections: active.retranslationAdopted ? 1 : 0,
+      translatingSections:
+        active.retranslationStatus === "translating" ? 1 : 0,
+      openFeedbackCount: active.openFeedbackCount || 0,
       progress: active.progress,
       sections: [active],
     };
@@ -626,6 +789,19 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
         0,
         ...activeForChapter.map((unit) => unit.versionCount)
       );
+      const retranslatedSections = activeForChapter.filter(
+        (unit) => unit.hasRetranslation
+      ).length;
+      const adoptedRetranslationSections = activeForChapter.filter(
+        (unit) => unit.retranslationAdopted
+      ).length;
+      const translatingSections = activeForChapter.filter(
+        (unit) => unit.retranslationStatus === "translating"
+      ).length;
+      const openFeedbackCount = activeForChapter.reduce(
+        (sum, unit) => sum + Number(unit.openFeedbackCount || 0),
+        0
+      );
 
       return {
         id: definition.chapter_id,
@@ -637,6 +813,10 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
         versionCount,
         completedSections,
         totalSections,
+        retranslatedSections,
+        adoptedRetranslationSections,
+        translatingSections,
+        openFeedbackCount,
         progress: Math.round((completedSections / totalSections) * 100),
         sections,
       };
@@ -654,6 +834,22 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
   const completedUnits = activeUnits.filter(
     (unit) => unit.status === "completed"
   ).length;
+  const retranslatedUnits = activeUnits.filter(
+    (unit) => unit.hasRetranslation
+  ).length;
+  const adoptedRetranslationUnits = activeUnits.filter(
+    (unit) => unit.retranslationAdopted
+  ).length;
+  const readyForReviewUnits = activeUnits.filter(
+    (unit) => unit.hasRetranslation && !unit.retranslationAdopted
+  ).length;
+  const translatingUnits = activeUnits.filter(
+    (unit) => unit.retranslationStatus === "translating"
+  ).length;
+  const openFeedbackTotal = activeUnits.reduce(
+    (sum, unit) => sum + Number(unit.openFeedbackCount || 0),
+    0
+  );
   const versionCount = activeUnits.reduce(
     (sum, unit) => sum + unit.versionCount,
     0
@@ -667,6 +863,8 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
     releasesPath,
     unitVersionsPath,
     adoptionsPath,
+    retranslationQueuePath,
+    userFeedbackPath,
     eventsPath,
     audioIndexPath,
     audioModelsPath,
@@ -679,7 +877,11 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
     ...unitVersions.map((version) =>
       projectFile(root, version.artifact_path)
     ),
-  ];
+    ...unitVersions
+      .map((version) => version.notes_path)
+      .filter(Boolean)
+      .map((file) => projectFile(root, file)),
+  ].filter(Boolean);
   const mtimes = await Promise.all(trackedPaths.map(optionalMtime));
   const latest =
     Math.max(
@@ -710,6 +912,12 @@ export async function createProgressState(projectRoot = DEFAULT_PROJECT_ROOT) {
         (chapter) => chapter.status === "source_ready"
       ).length,
       completedUnitCount: completedUnits,
+      totalUnitCount: activeUnits.length,
+      retranslatedUnitCount: retranslatedUnits,
+      adoptedRetranslationCount: adoptedRetranslationUnits,
+      readyForReviewUnitCount: readyForReviewUnits,
+      translatingUnitCount: translatingUnits,
+      openFeedbackCount: openFeedbackTotal,
       versionCount,
       readyAudioCount: audioVersions.filter((item) => item.status === "ready")
         .length,

@@ -34,6 +34,7 @@ await cp(
   path.join(root, "dist", "scripts", "adoption-state.mjs")
 );
 for (const file of [
+  "feedback-state.mjs",
   "audio-adoption-state.mjs",
   "audio-files.mjs",
   "audio-generation-queue.mjs",
