@@ -15,7 +15,7 @@ test("公开页面只呈现阅读界面", async () => {
     readFile(new URL("worker/index.ts", appRoot), "utf8"),
   ]);
   assert.match(layout, /《资本论》第一卷/);
-  assert.match(reader, /ChatGPT 译/);
+  assert.match(reader, /Gemini Carbon 译/);
   assert.match(reader, /目录/);
   assert.match(reader, /cache:\s*"no-store"/);
   assert.doesNotMatch(reader, /cache:\s*"force-cache"/);
@@ -132,16 +132,14 @@ test("发布快照只包含正式采用的版本", async () => {
     await readFile(new URL("public/content/translator-preface.json", appRoot)),
   );
   assert.equal(preface.unitId, manifest.preface.id);
-  assert.doesNotMatch(preface.html, /答案有时走在问题前面/);
-  assert.match(preface.html, /一个连续底本和三个参校版本/);
+  assert.match(preface.html, /MEGA II\/10/);
   assert.match(preface.html, /1890年德文第四版/);
-  assert.match(preface.html, /1872—1875年的法文版/);
-  assert.doesNotMatch(preface.html, /现成中译本不作为这一版的改写底稿/);
-  assert.doesNotMatch(preface.html, /内部留下版本记录/);
-  assert.equal(preface.versionId, "translator-preface-v2");
+  assert.match(preface.html, /1872—1875年法文版/);
+  assert.doesNotMatch(preface.html, /；/);
+  assert.equal(preface.versionId, "translator-preface-v3");
   assert.match(preface.html, /class="translator-signature"/);
-  assert.match(preface.html, /<strong>ChatGPT<\/strong>/);
-  assert.match(preface.html, /datetime="2026-07">2026年7月/);
+  assert.match(preface.html, /<strong>Gemini Carbon<\/strong>/);
+  assert.match(preface.html, /datetime="2026-12">2026年12月/);
 
   assert.deepEqual(
     manifest.frontMatter.map((item) => item.title),

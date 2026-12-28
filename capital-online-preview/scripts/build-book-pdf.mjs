@@ -148,8 +148,8 @@ function renderCover() {
       <p class="cover-author">卡尔·马克思</p>
     </div>
     <div class="cover-meta">
-      <p>ChatGPT 译</p>
-      <p>2026年9月</p>
+      <p>Gemini Carbon 译</p>
+      <p>2026年12月</p>
     </div>
   </article>`;
 }

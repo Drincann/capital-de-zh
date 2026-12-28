@@ -690,7 +690,7 @@ export function ReaderApp({
           }}
         >
           <span>{release.title}</span>
-          <small>ChatGPT 译</small>
+          <small>Gemini Carbon 译</small>
         </a>
         <div className="reading-tools">
           {notesEnabled ? (

@@ -641,7 +641,7 @@ export function AudioReader({
     if (!("mediaSession" in navigator)) return;
     navigator.mediaSession.metadata = new MediaMetadata({
       title,
-      artist: "《资本论》第一卷 · ChatGPT 译",
+      artist: "《资本论》第一卷 · Gemini Carbon 译",
       album: "语音阅读",
     });
     navigator.mediaSession.setActionHandler("play", () => void openAndResume());

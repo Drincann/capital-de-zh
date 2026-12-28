@@ -246,8 +246,8 @@ const prefaceMarkdown = stripLeadingDocumentHeadings(
 const renderedPreface = renderWithHeadings(prefaceMarkdown, "translator-preface");
 const prefaceHtml = renderedPreface.html
   .replace(
-    /<p>ChatGPT<\/p>\s*$/,
-    '<footer class="translator-signature"><strong>ChatGPT</strong><time datetime="2026-07">2026年7月</time></footer>',
+    /<p>Gemini Carbon<\/p>\s*$/,
+    '<footer class="translator-signature"><strong>Gemini Carbon</strong><time datetime="2026-12">2026年12月</time></footer>',
   );
 const prefaceSentences = extractNarrationSentences(
   prefaceMarkdown,
@@ -259,7 +259,7 @@ const preface = {
   id: "translator-preface",
   number: 0,
   title: "译者序",
-  versionId: "translator-preface-v2",
+  versionId: "translator-preface-v3",
   contentPath: "/content/translator-preface.json",
   headings: renderedPreface.headings,
 };
@@ -447,7 +447,7 @@ for (const part of outline.parts || []) {
 
 const manifest = {
   title: outline.title_zh || "《资本论》第一卷",
-  editionTitle: "ChatGPT 译",
+  editionTitle: "Gemini Carbon 译",
   generatedAt: new Date().toISOString(),
   partCount: parts.length,
   chapterCount: parts.reduce((total, part) => total + part.chapters.length, 0),

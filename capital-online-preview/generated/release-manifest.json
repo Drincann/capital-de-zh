@@ -1,7 +1,7 @@
 {
   "title": "《资本论》第一卷",
-  "editionTitle": "ChatGPT 译",
-  "generatedAt": "2026-12-27T19:34:41.621Z",
+  "editionTitle": "Gemini Carbon 译",
+  "generatedAt": "2026-12-28T07:46:00.949Z",
   "partCount": 7,
   "chapterCount": 25,
   "publishedChapterCount": 25,
@@ -10,7 +10,7 @@
     "id": "translator-preface",
     "number": 0,
     "title": "译者序",
-    "versionId": "translator-preface-v2",
+    "versionId": "translator-preface-v3",
     "contentPath": "/content/translator-preface.json",
     "headings": []
   },
